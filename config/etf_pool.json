@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "version": "2026.12",
+    "baseline_report_period": "2025年报 / 2026中报校准",
+    "description": "国家队（中央汇金投资、中央汇金资管、汇金单一资管计划、国新投资、中国诚通）重点参与及观察的核心宽基 ETF 池。可自由增删标的。",
+    "sources": [
+      "公募基金定期报告（前十名持有人及机构持有比例）",
+      "上交所 / 深交所每日官方 ETF 份额披露",
+      "腾讯财经 / 新浪财经日线行情与成交明细"
+    ]
+  },
+  "etfs": [
+    {
+      "code": "510300",
+      "name": "华泰柏瑞沪深300ETF",
+      "exchange": "sh",
+      "index_group": "沪深300",
+      "tier": "core_flagship",
+      "baseline_nt_ratio": 0.782,
+      "baseline_report_shares_yi": 736.0,
+      "holder_entities": ["中央汇金投资", "中央汇金资管"],
+      "note": "国家队头号压舱石，汇金投资+汇金资管历史合计持仓占比约78%~83%"
+    },
+    {
+      "code": "510310",
+      "name": "易方达沪深300ETF",
+      "exchange": "sh",
+      "index_group": "沪深300",
+      "tier": "core_flagship",
+      "baseline_nt_ratio": 0.765,
+      "baseline_report_shares_yi": 547.0,
+      "holder_entities": ["中央汇金投资", "中央汇金资管"],
+      "note": "汇金前二大重仓宽基，承担大盘蓝筹主力稳市职能"
+    },
+    {
+      "code": "510330",
+      "name": "华夏沪深300ETF",
+      "exchange": "sh",
+      "index_group": "沪深300",
+      "tier": "core_flagship",
+      "baseline_nt_ratio": 0.795,
+      "baseline_report_shares_yi": 365.0,
+      "holder_entities": ["中央汇金投资", "中央汇金资管"],
+      "note": "汇金系高占比持有品种，机构持仓集中度极高"
+    },
+    {
+      "code": "159919",
+      "name": "嘉实沪深300ETF",
+      "exchange": "sz",
+      "index_group": "沪深300",
+      "tier": "core_flagship",
+      "baseline_nt_ratio": 0.710,
+      "baseline_report_shares_yi": 296.0,
+      "holder_entities": ["中央汇金投资", "中央汇金资管"],
+      "note": "深市沪深300核心载体，汇金系长期重仓超70%"
+    },
+    {
+      "code": "510050",
+      "name": "华夏上证50ETF",
+      "exchange": "sh",
+      "index_group": "上证50/180",
+      "tier": "core_flagship",
+      "baseline_nt_ratio": 0.745,
+      "baseline_report_shares_yi": 405.0,
+      "holder_entities": ["中央汇金投资", "中央汇金资管"],
+      "note": "金融与超大盘权重护盘核心工具，汇金前五大重仓"
+    },
+    {
+      "code": "510180",
+      "name": "华安上证180ETF",
+      "exchange": "sh",
+      "index_group": "上证50/180",
+      "tier": "core_holding",
+      "baseline_nt_ratio": 0.720,
+      "baseline_report_shares_yi": 51.5,
+      "holder_entities": ["中央汇金投资"],
+      "note": "汇金投资传统底仓宽基品种，筹码高度锁定"
+    },
+    {
+      "code": "510500",
+      "name": "南方中证500ETF",
+      "exchange": "sh",
+      "index_group": "中证500",
+      "tier": "core_flagship",
+      "baseline_nt_ratio": 0.665,
+      "baseline_report_shares_yi": 152.0,
+      "holder_entities": ["中央汇金投资", "中央汇金资管"],
+      "note": "中盘蓝筹核心代表，汇金投资与汇金资管双重仓"
+    },
+    {
+      "code": "512500",
+      "name": "华夏中证500ETF",
+      "exchange": "sh",
+      "index_group": "中证500",
+      "tier": "core_holding",
+      "baseline_nt_ratio": 0.520,
+      "baseline_report_shares_yi": 28.5,
+      "holder_entities": ["中央汇金资管", "华夏-汇金单一资管计划"],
+      "note": "汇金资管及单一资管计划重点增持中盘品种"
+    },
+    {
+      "code": "159922",
+      "name": "嘉实中证500ETF",
+      "exchange": "sz",
+      "index_group": "中证500",
+      "tier": "core_holding",
+      "baseline_nt_ratio": 0.480,
+      "baseline_report_shares_yi": 26.0,
+      "holder_entities": ["中央汇金投资", "中央汇金资管"],
+      "note": "深市中证500代表，配合沪市500ETF联动护盘"
+    },
+    {
+      "code": "512100",
+      "name": "南方中证1000ETF",
+      "exchange": "sh",
+      "index_group": "中证1000",
+      "tier": "core_flagship",
+      "baseline_nt_ratio": 0.640,
+      "baseline_report_shares_yi": 225.0,
+      "holder_entities": ["中央汇金投资", "中央汇金资管"],
+      "note": "中小盘流动性核心锚点，市场情绪走弱时常现午后放量"
+    },
+    {
+      "code": "159845",
+      "name": "华夏中证1000ETF",
+      "exchange": "sz",
+      "index_group": "中证1000",
+      "tier": "core_holding",
+      "baseline_nt_ratio": 0.610,
+      "baseline_report_shares_yi": 92.0,
+      "holder_entities": ["中央汇金资管"],
+      "note": "汇金资管增持中小盘三大主力工具之一"
+    },
+    {
+      "code": "560010",
+      "name": "广发中证1000ETF",
+      "exchange": "sh",
+      "index_group": "中证1000",
+      "tier": "core_holding",
+      "baseline_nt_ratio": 0.585,
+      "baseline_report_shares_yi": 78.0,
+      "holder_entities": ["中央汇金资管"],
+      "note": "沪市中证1000第二梯队主力，近期申赎弹性显著"
+    },
+    {
+      "code": "159629",
+      "name": "富国中证1000ETF",
+      "exchange": "sz",
+      "index_group": "中证1000",
+      "tier": "core_holding",
+      "baseline_nt_ratio": 0.450,
+      "baseline_report_shares_yi": 21.0,
+      "holder_entities": ["中央汇金资管"],
+      "note": "深市中证1000配套持仓品种"
+    },
+    {
+      "code": "159915",
+      "name": "易方达创业板ETF",
+      "exchange": "sz",
+      "index_group": "创业板",
+      "tier": "core_flagship",
+      "baseline_nt_ratio": 0.465,
+      "baseline_report_shares_yi": 285.0,
+      "holder_entities": ["中央汇金投资", "中央汇金资管"],
+      "note": "双创成长头号风向标，尾盘脉冲放量频度居前"
+    },
+    {
+      "code": "159977",
+      "name": "天弘创业板ETF",
+      "exchange": "sz",
+      "index_group": "创业板",
+      "tier": "core_holding",
+      "baseline_nt_ratio": 0.540,
+      "baseline_report_shares_yi": 41.5,
+      "holder_entities": ["中央汇金投资"],
+      "note": "汇金投资直接持有并逆势加仓的创业板品种"
+    },
+    {
+      "code": "588000",
+      "name": "华夏科创50ETF",
+      "exchange": "sh",
+      "index_group": "科创50",
+      "tier": "core_flagship",
+      "baseline_nt_ratio": 0.380,
+      "baseline_report_shares_yi": 360.0,
+      "holder_entities": ["中央汇金资管", "国新投资"],
+      "note": "硬科技流动性最大载体，近期增量资金流入核心品种"
+    },
+    {
+      "code": "588080",
+      "name": "易方达科创50ETF",
+      "exchange": "sh",
+      "index_group": "科创50",
+      "tier": "core_flagship",
+      "baseline_nt_ratio": 0.495,
+      "baseline_report_shares_yi": 385.0,
+      "holder_entities": ["中央汇金投资", "中央汇金资管"],
+      "note": "汇金系科创板核心持仓品种，近期获百亿级净申购"
+    },
+    {
+      "code": "159338",
+      "name": "国泰中证A500ETF",
+      "exchange": "sz",
+      "index_group": "中证A500",
+      "tier": "watch_new_broad",
+      "baseline_nt_ratio": 0.250,
+      "baseline_report_shares_yi": 55.0,
+      "holder_entities": ["险资/长线机构观察", "稳市资金潜在扩展池"],
+      "note": "新一代核心宽基龙头，作为国家队配置扩展方向观察哨"
+    }
+  ]
+}

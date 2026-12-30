@@ -1,0 +1,34 @@
+{
+  "volume_surge": {
+    "warning_ratio_20d": 1.8,
+    "critical_ratio_20d": 2.8,
+    "min_turnover_yi": 8.0,
+    "mega_single_turnover_yi": 80.0
+  },
+  "daily_flow": {
+    "warning_net_flow_yi": 8.0,
+    "critical_net_flow_yi": 20.0,
+    "warning_share_change_pct": 2.0,
+    "critical_share_change_pct": 4.5
+  },
+  "five_day_trend": {
+    "warning_5d_flow_yi": 25.0,
+    "critical_5d_flow_yi": 60.0,
+    "sustained_inflow_days": 3
+  },
+  "intraday_support": {
+    "min_dip_pct": -0.6,
+    "min_rebound_ratio": 0.55,
+    "min_vol_ratio_20d": 1.4
+  },
+  "market_resonance": {
+    "pool_daily_flow_warning_yi": 50.0,
+    "pool_daily_flow_critical_yi": 120.0,
+    "pool_5d_flow_critical_yi": 300.0,
+    "simultaneous_surge_count": 4
+  },
+  "notification": {
+    "create_github_issue_on": ["CRITICAL", "WARNING"],
+    "webhook_min_level": "WARNING"
+  }
+}
