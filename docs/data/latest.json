@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 00:27:15",
+  "updated_at": "2027-01-01 04:55:10",
   "meta": {
     "version": "2026.12",
     "baseline_report_period": "2025年报 / 2026中报校准",
@@ -66,23 +66,23 @@
     "late_session_date": "2026-12-31",
     "futures_data_date": "2026-12-31",
     "etf_count": 18,
-    "total_aum_yi": 14252.2,
-    "total_shares_yi": 5595.12,
+    "total_aum_yi": 14252.09,
+    "total_shares_yi": 5595.02,
     "total_amount_1d_yi": 703.0,
     "pool_vol_ratio_20d": 1.25,
     "total_late_30m_yi": 195.9,
     "pool_late_30m_ratio_pct": 27.87,
-    "total_flow_1d_yi": 237.84,
-    "total_flow_5d_yi": 514.32,
-    "total_flow_20d_yi": 2030.9,
-    "nt_total_value_yi": 8636.18,
+    "total_flow_1d_yi": 237.72,
+    "total_flow_5d_yi": 514.2,
+    "total_flow_20d_yi": 2030.78,
+    "nt_total_value_yi": 8636.12,
     "nt_total_value_range_yi": [
       7599.7,
-      9672.7
+      9672.6
     ],
     "nt_pool_share_pct": 60.6,
-    "nt_total_flow_1d_yi": 179.2,
-    "nt_total_flow_5d_yi": 379.0,
+    "nt_total_flow_1d_yi": 179.17,
+    "nt_total_flow_5d_yi": 378.97,
     "futures": {
       "trade_date": "2026-12-31",
       "products": {
@@ -459,12 +459,12 @@
         "vol_ratio_20d": 0.82,
         "late_30m_amount_yi": 9.03,
         "late_30m_ratio_pct": 10.7,
-        "total_aum_yi": 1644.06,
-        "nt_est_value_yi": 758.22,
-        "net_flow_1d_yi": 22.96,
-        "net_flow_5d_yi": 114.1,
-        "net_flow_20d_yi": 277.61,
-        "nt_est_flow_5d_yi": 63.05
+        "total_aum_yi": 1643.95,
+        "nt_est_value_yi": 758.16,
+        "net_flow_1d_yi": 22.84,
+        "net_flow_5d_yi": 113.98,
+        "net_flow_20d_yi": 277.49,
+        "nt_est_flow_5d_yi": 63.02
       },
       {
         "index_group": "中证500",
@@ -657,16 +657,16 @@
       {
         "date": "2026-12-30",
         "amount_yi": 457.77,
-        "net_flow_yi": 96.27,
-        "cum_net_flow_yi": 1872.31,
-        "aum_yi": 13916.85
+        "net_flow_yi": 96.15,
+        "cum_net_flow_yi": 1872.19,
+        "aum_yi": 13916.73
       },
       {
         "date": "2026-12-31",
         "amount_yi": 703.0,
         "net_flow_yi": 158.59,
-        "cum_net_flow_yi": 2030.9,
-        "aum_yi": 14252.2
+        "cum_net_flow_yi": 2030.78,
+        "aum_yi": 14252.08
       }
     ]
   },
@@ -677,10 +677,10 @@
       "category": "5日资金共振",
       "code": "POOL",
       "name": "国家队核心宽基池",
-      "title": "近5日宽基池持续重仓扫货，累计净申赎 +514.3 亿元",
-      "detail": "近5个交易日核心宽基池累计资金净变动 +514.32 亿元，预计国家队5日净增减约 +379.00 亿元。",
+      "title": "近5日宽基池持续重仓扫货，累计净申赎 +514.2 亿元",
+      "detail": "近5个交易日核心宽基池累计资金净变动 +514.20 亿元，预计国家队5日净增减约 +378.97 亿元。",
       "metrics": {
-        "pool_flow_5d_yi": 514.32
+        "pool_flow_5d_yi": 514.2
       }
     },
     {
@@ -689,10 +689,10 @@
       "category": "全市场共振",
       "code": "POOL",
       "name": "国家队核心宽基池",
-      "title": "核心宽基池单日大规模净申购流入 +237.8 亿元",
-      "detail": "监控池 18 只 ETF 单日合计净申赎 +237.84 亿元，预计国家队单日边际净变动约 +179.20 亿元。",
+      "title": "核心宽基池单日大规模净申购流入 +237.7 亿元",
+      "detail": "监控池 18 只 ETF 单日合计净申赎 +237.72 亿元，预计国家队单日边际净变动约 +179.17 亿元。",
       "metrics": {
-        "pool_flow_1d_yi": 237.84,
+        "pool_flow_1d_yi": 237.72,
         "pool_vol_ratio_20d": 1.25
       }
     },
@@ -5710,36 +5710,36 @@
       "change_5d_pct": -0.51,
       "amount_5d_total_yi": 22.1,
       "amount_5d_vs_20d_pct": 8.7,
-      "latest_shares_yi": 77.16,
-      "total_aum_yi": 89.81,
-      "share_change_1d_yi": 0.38,
-      "share_change_1d_pct": 0.49,
-      "net_flow_1d_yi": 0.44,
-      "share_change_5d_yi": 4.36,
-      "share_change_5d_pct": 5.99,
-      "net_flow_5d_yi": 5.03,
-      "share_change_20d_yi": 11.31,
-      "net_flow_20d_yi": 13.31,
+      "latest_shares_yi": 77.06,
+      "total_aum_yi": 89.7,
+      "share_change_1d_yi": 0.28,
+      "share_change_1d_pct": 0.36,
+      "net_flow_1d_yi": 0.32,
+      "share_change_5d_yi": 4.26,
+      "share_change_5d_pct": 5.85,
+      "net_flow_5d_yi": 4.91,
+      "share_change_20d_yi": 11.21,
+      "net_flow_20d_yi": 13.19,
       "consecutive_flow_days": 7,
       "baseline_nt_ratio_pct": 54.0,
       "disclosed_inst_ratio_pct": 17.8,
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 39.5,
-      "nt_est_shares_yi": 30.49,
-      "nt_est_value_yi": 35.49,
+      "nt_est_shares_yi": 30.44,
+      "nt_est_value_yi": 35.43,
       "nt_est_value_range_yi": [
         31.2,
-        39.8
+        39.7
       ],
-      "nt_est_flow_1d_yi": 0.12,
-      "nt_est_flow_5d_yi": 1.43,
+      "nt_est_flow_1d_yi": 0.09,
+      "nt_est_flow_5d_yi": 1.4,
       "linked_futures": "IM",
       "futures_citic_ns_chg_1d": -388,
       "futures_citic_ns_chg_5d": 220,
       "arb_offset_ratio_pct": 0.4,
       "nt_purity_pct": 99.6,
       "nt_purity_tag": "常态低套利噪音",
-      "nt_activity_score": 34,
+      "nt_activity_score": 33,
       "nt_action_tag": "底仓锁仓观望",
       "chart_20d": [
         {
@@ -5926,9 +5926,9 @@
           "date": "2026-12-30",
           "close": 1.147,
           "amount_yi": 4.89,
-          "shares_yi": 77.16,
-          "share_delta_yi": 0.38,
-          "net_flow_yi": 0.44,
+          "shares_yi": 77.06,
+          "share_delta_yi": 0.28,
+          "net_flow_yi": 0.32,
           "late_30m_ratio_pct": 5.83,
           "late_30m_amount_yi": 0.28
         },
@@ -5936,7 +5936,7 @@
           "date": "2026-12-31",
           "close": 1.164,
           "amount_yi": 4.27,
-          "shares_yi": 77.16,
+          "shares_yi": 77.06,
           "share_delta_yi": 0.0,
           "net_flow_yi": 0.0,
           "late_30m_ratio_pct": 6.55,
