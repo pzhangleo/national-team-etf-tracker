@@ -1,0 +1,1175 @@
+{
+  "daily": {
+    "2026-12-22": {
+      "IH": {
+        "date": "2026-12-22",
+        "product": "IH",
+        "citic_long": 11497,
+        "citic_long_chg": 971,
+        "citic_short": 18768,
+        "citic_short_chg": 1315,
+        "citic_net_short": 7271,
+        "citic_net_short_chg": 344,
+        "top20_net_short": 12153,
+        "top20_net_short_chg": 53,
+        "contracts": [
+          {
+            "contract": "IH2701",
+            "citic_long": 4110,
+            "citic_long_chg": 340,
+            "citic_short": 3386,
+            "citic_short_chg": 437,
+            "citic_net_short": -724,
+            "citic_net_short_chg": 97
+          },
+          {
+            "contract": "IH2703",
+            "citic_long": 6235,
+            "citic_long_chg": 326,
+            "citic_short": 11941,
+            "citic_short_chg": 586,
+            "citic_net_short": 5706,
+            "citic_net_short_chg": 260
+          },
+          {
+            "contract": "IH2706",
+            "citic_long": 1152,
+            "citic_long_chg": 305,
+            "citic_short": 3441,
+            "citic_short_chg": 292,
+            "citic_net_short": 2289,
+            "citic_net_short_chg": -13
+          }
+        ]
+      },
+      "IM": {
+        "date": "2026-12-22",
+        "product": "IM",
+        "citic_long": 76152,
+        "citic_long_chg": -49,
+        "citic_short": 106545,
+        "citic_short_chg": -479,
+        "citic_net_short": 30393,
+        "citic_net_short_chg": -430,
+        "top20_net_short": 42415,
+        "top20_net_short_chg": -6871,
+        "contracts": [
+          {
+            "contract": "IM2701",
+            "citic_long": 17936,
+            "citic_long_chg": 18,
+            "citic_short": 27485,
+            "citic_short_chg": -542,
+            "citic_net_short": 9549,
+            "citic_net_short_chg": -560
+          },
+          {
+            "contract": "IM2703",
+            "citic_long": 46314,
+            "citic_long_chg": -687,
+            "citic_short": 54427,
+            "citic_short_chg": -1022,
+            "citic_net_short": 8113,
+            "citic_net_short_chg": -335
+          },
+          {
+            "contract": "IM2706",
+            "citic_long": 11902,
+            "citic_long_chg": 620,
+            "citic_short": 24633,
+            "citic_short_chg": 1085,
+            "citic_net_short": 12731,
+            "citic_net_short_chg": 465
+          }
+        ]
+      },
+      "IF": {
+        "date": "2026-12-22",
+        "product": "IF",
+        "citic_long": 35493,
+        "citic_long_chg": 2425,
+        "citic_short": 54865,
+        "citic_short_chg": 2292,
+        "citic_net_short": 19372,
+        "citic_net_short_chg": -133,
+        "top20_net_short": 19168,
+        "top20_net_short_chg": -488,
+        "contracts": [
+          {
+            "contract": "IF2701",
+            "citic_long": 12080,
+            "citic_long_chg": 600,
+            "citic_short": 8706,
+            "citic_short_chg": 6,
+            "citic_net_short": -3374,
+            "citic_net_short_chg": -594
+          },
+          {
+            "contract": "IF2703",
+            "citic_long": 17943,
+            "citic_long_chg": 1570,
+            "citic_short": 29490,
+            "citic_short_chg": 1897,
+            "citic_net_short": 11547,
+            "citic_net_short_chg": 327
+          },
+          {
+            "contract": "IF2706",
+            "citic_long": 5470,
+            "citic_long_chg": 255,
+            "citic_short": 16669,
+            "citic_short_chg": 389,
+            "citic_net_short": 11199,
+            "citic_net_short_chg": 134
+          }
+        ]
+      },
+      "IC": {
+        "date": "2026-12-22",
+        "product": "IC",
+        "citic_long": 43163,
+        "citic_long_chg": 1768,
+        "citic_short": 60573,
+        "citic_short_chg": 197,
+        "citic_net_short": 17410,
+        "citic_net_short_chg": -1571,
+        "top20_net_short": 13331,
+        "top20_net_short_chg": -2121,
+        "contracts": [
+          {
+            "contract": "IC2701",
+            "citic_long": 12054,
+            "citic_long_chg": 859,
+            "citic_short": 14622,
+            "citic_short_chg": -466,
+            "citic_net_short": 2568,
+            "citic_net_short_chg": -1325
+          },
+          {
+            "contract": "IC2703",
+            "citic_long": 23158,
+            "citic_long_chg": 484,
+            "citic_short": 30504,
+            "citic_short_chg": -84,
+            "citic_net_short": 7346,
+            "citic_net_short_chg": -568
+          },
+          {
+            "contract": "IC2706",
+            "citic_long": 7951,
+            "citic_long_chg": 425,
+            "citic_short": 15447,
+            "citic_short_chg": 747,
+            "citic_net_short": 7496,
+            "citic_net_short_chg": 322
+          }
+        ]
+      }
+    },
+    "2026-12-23": {
+      "IF": {
+        "date": "2026-12-23",
+        "product": "IF",
+        "citic_long": 34260,
+        "citic_long_chg": -1233,
+        "citic_short": 54166,
+        "citic_short_chg": -699,
+        "citic_net_short": 19906,
+        "citic_net_short_chg": 534,
+        "top20_net_short": 17982,
+        "top20_net_short_chg": -429,
+        "contracts": [
+          {
+            "contract": "IF2701",
+            "citic_long": 12376,
+            "citic_long_chg": 296,
+            "citic_short": 9301,
+            "citic_short_chg": 595,
+            "citic_net_short": -3075,
+            "citic_net_short_chg": 299
+          },
+          {
+            "contract": "IF2703",
+            "citic_long": 16588,
+            "citic_long_chg": -1355,
+            "citic_short": 28368,
+            "citic_short_chg": -1122,
+            "citic_net_short": 11780,
+            "citic_net_short_chg": 233
+          },
+          {
+            "contract": "IF2706",
+            "citic_long": 5296,
+            "citic_long_chg": -174,
+            "citic_short": 16497,
+            "citic_short_chg": -172,
+            "citic_net_short": 11201,
+            "citic_net_short_chg": 2
+          }
+        ]
+      },
+      "IH": {
+        "date": "2026-12-23",
+        "product": "IH",
+        "citic_long": 11222,
+        "citic_long_chg": -275,
+        "citic_short": 18210,
+        "citic_short_chg": -558,
+        "citic_net_short": 6988,
+        "citic_net_short_chg": -283,
+        "top20_net_short": 12206,
+        "top20_net_short_chg": 118,
+        "contracts": [
+          {
+            "contract": "IH2701",
+            "citic_long": 3848,
+            "citic_long_chg": -262,
+            "citic_short": 3118,
+            "citic_short_chg": -268,
+            "citic_net_short": -730,
+            "citic_net_short_chg": -6
+          },
+          {
+            "contract": "IH2703",
+            "citic_long": 6169,
+            "citic_long_chg": -66,
+            "citic_short": 11570,
+            "citic_short_chg": -371,
+            "citic_net_short": 5401,
+            "citic_net_short_chg": -305
+          },
+          {
+            "contract": "IH2706",
+            "citic_long": 1205,
+            "citic_long_chg": 53,
+            "citic_short": 3522,
+            "citic_short_chg": 81,
+            "citic_net_short": 2317,
+            "citic_net_short_chg": 28
+          }
+        ]
+      },
+      "IM": {
+        "date": "2026-12-23",
+        "product": "IM",
+        "citic_long": 80479,
+        "citic_long_chg": 4327,
+        "citic_short": 109793,
+        "citic_short_chg": 3248,
+        "citic_net_short": 29314,
+        "citic_net_short_chg": -1079,
+        "top20_net_short": 39488,
+        "top20_net_short_chg": -2882,
+        "contracts": [
+          {
+            "contract": "IM2701",
+            "citic_long": 18662,
+            "citic_long_chg": 726,
+            "citic_short": 27753,
+            "citic_short_chg": 268,
+            "citic_net_short": 9091,
+            "citic_net_short_chg": -458
+          },
+          {
+            "contract": "IM2703",
+            "citic_long": 50086,
+            "citic_long_chg": 3772,
+            "citic_short": 57607,
+            "citic_short_chg": 3180,
+            "citic_net_short": 7521,
+            "citic_net_short_chg": -592
+          },
+          {
+            "contract": "IM2706",
+            "citic_long": 11731,
+            "citic_long_chg": -171,
+            "citic_short": 24433,
+            "citic_short_chg": -200,
+            "citic_net_short": 12702,
+            "citic_net_short_chg": -29
+          }
+        ]
+      },
+      "IC": {
+        "date": "2026-12-23",
+        "product": "IC",
+        "citic_long": 43638,
+        "citic_long_chg": 475,
+        "citic_short": 61588,
+        "citic_short_chg": 1015,
+        "citic_net_short": 17950,
+        "citic_net_short_chg": 540,
+        "top20_net_short": 13292,
+        "top20_net_short_chg": -538,
+        "contracts": [
+          {
+            "contract": "IC2701",
+            "citic_long": 12333,
+            "citic_long_chg": 279,
+            "citic_short": 14988,
+            "citic_short_chg": 366,
+            "citic_net_short": 2655,
+            "citic_net_short_chg": 87
+          },
+          {
+            "contract": "IC2703",
+            "citic_long": 23836,
+            "citic_long_chg": 678,
+            "citic_short": 31532,
+            "citic_short_chg": 1028,
+            "citic_net_short": 7696,
+            "citic_net_short_chg": 350
+          },
+          {
+            "contract": "IC2706",
+            "citic_long": 7469,
+            "citic_long_chg": -482,
+            "citic_short": 15068,
+            "citic_short_chg": -379,
+            "citic_net_short": 7599,
+            "citic_net_short_chg": 103
+          }
+        ]
+      }
+    },
+    "2026-12-24": {
+      "IF": {
+        "date": "2026-12-24",
+        "product": "IF",
+        "citic_long": 32469,
+        "citic_long_chg": -1791,
+        "citic_short": 52487,
+        "citic_short_chg": -1679,
+        "citic_net_short": 20018,
+        "citic_net_short_chg": 112,
+        "top20_net_short": 18771,
+        "top20_net_short_chg": 902,
+        "contracts": [
+          {
+            "contract": "IF2701",
+            "citic_long": 11403,
+            "citic_long_chg": -973,
+            "citic_short": 8535,
+            "citic_short_chg": -766,
+            "citic_net_short": -2868,
+            "citic_net_short_chg": 207
+          },
+          {
+            "contract": "IF2703",
+            "citic_long": 15623,
+            "citic_long_chg": -965,
+            "citic_short": 27406,
+            "citic_short_chg": -962,
+            "citic_net_short": 11783,
+            "citic_net_short_chg": 3
+          },
+          {
+            "contract": "IF2706",
+            "citic_long": 5443,
+            "citic_long_chg": 147,
+            "citic_short": 16546,
+            "citic_short_chg": 49,
+            "citic_net_short": 11103,
+            "citic_net_short_chg": -98
+          }
+        ]
+      },
+      "IC": {
+        "date": "2026-12-24",
+        "product": "IC",
+        "citic_long": 40428,
+        "citic_long_chg": -3210,
+        "citic_short": 58085,
+        "citic_short_chg": -3503,
+        "citic_net_short": 17657,
+        "citic_net_short_chg": -293,
+        "top20_net_short": 12619,
+        "top20_net_short_chg": -1362,
+        "contracts": [
+          {
+            "contract": "IC2701",
+            "citic_long": 11091,
+            "citic_long_chg": -1242,
+            "citic_short": 13821,
+            "citic_short_chg": -1167,
+            "citic_net_short": 2730,
+            "citic_net_short_chg": 75
+          },
+          {
+            "contract": "IC2703",
+            "citic_long": 21913,
+            "citic_long_chg": -1923,
+            "citic_short": 29316,
+            "citic_short_chg": -2216,
+            "citic_net_short": 7403,
+            "citic_net_short_chg": -293
+          },
+          {
+            "contract": "IC2706",
+            "citic_long": 7424,
+            "citic_long_chg": -45,
+            "citic_short": 14948,
+            "citic_short_chg": -120,
+            "citic_net_short": 7524,
+            "citic_net_short_chg": -75
+          }
+        ]
+      },
+      "IM": {
+        "date": "2026-12-24",
+        "product": "IM",
+        "citic_long": 73767,
+        "citic_long_chg": -6712,
+        "citic_short": 102876,
+        "citic_short_chg": -6917,
+        "citic_net_short": 29109,
+        "citic_net_short_chg": -205,
+        "top20_net_short": 38071,
+        "top20_net_short_chg": -2549,
+        "contracts": [
+          {
+            "contract": "IM2701",
+            "citic_long": 17566,
+            "citic_long_chg": -1096,
+            "citic_short": 26330,
+            "citic_short_chg": -1423,
+            "citic_net_short": 8764,
+            "citic_net_short_chg": -327
+          },
+          {
+            "contract": "IM2703",
+            "citic_long": 44967,
+            "citic_long_chg": -5119,
+            "citic_short": 52729,
+            "citic_short_chg": -4878,
+            "citic_net_short": 7762,
+            "citic_net_short_chg": 241
+          },
+          {
+            "contract": "IM2706",
+            "citic_long": 11234,
+            "citic_long_chg": -497,
+            "citic_short": 23817,
+            "citic_short_chg": -616,
+            "citic_net_short": 12583,
+            "citic_net_short_chg": -119
+          }
+        ]
+      },
+      "IH": {
+        "date": "2026-12-24",
+        "product": "IH",
+        "citic_long": 11302,
+        "citic_long_chg": 80,
+        "citic_short": 18499,
+        "citic_short_chg": 289,
+        "citic_net_short": 7197,
+        "citic_net_short_chg": 209,
+        "top20_net_short": 12453,
+        "top20_net_short_chg": 289,
+        "contracts": [
+          {
+            "contract": "IH2701",
+            "citic_long": 3898,
+            "citic_long_chg": 50,
+            "citic_short": 3470,
+            "citic_short_chg": 352,
+            "citic_net_short": -428,
+            "citic_net_short_chg": 302
+          },
+          {
+            "contract": "IH2703",
+            "citic_long": 5798,
+            "citic_long_chg": -371,
+            "citic_short": 11317,
+            "citic_short_chg": -253,
+            "citic_net_short": 5519,
+            "citic_net_short_chg": 118
+          },
+          {
+            "contract": "IH2706",
+            "citic_long": 1606,
+            "citic_long_chg": 401,
+            "citic_short": 3712,
+            "citic_short_chg": 190,
+            "citic_net_short": 2106,
+            "citic_net_short_chg": -211
+          }
+        ]
+      }
+    },
+    "2026-12-25": {
+      "IH": {
+        "date": "2026-12-25",
+        "product": "IH",
+        "citic_long": 12210,
+        "citic_long_chg": 908,
+        "citic_short": 19718,
+        "citic_short_chg": 1219,
+        "citic_net_short": 7508,
+        "citic_net_short_chg": 311,
+        "top20_net_short": 12641,
+        "top20_net_short_chg": 502,
+        "contracts": [
+          {
+            "contract": "IH2701",
+            "citic_long": 4055,
+            "citic_long_chg": 157,
+            "citic_short": 3943,
+            "citic_short_chg": 473,
+            "citic_net_short": -112,
+            "citic_net_short_chg": 316
+          },
+          {
+            "contract": "IH2703",
+            "citic_long": 6513,
+            "citic_long_chg": 715,
+            "citic_short": 12112,
+            "citic_short_chg": 795,
+            "citic_net_short": 5599,
+            "citic_net_short_chg": 80
+          },
+          {
+            "contract": "IH2706",
+            "citic_long": 1642,
+            "citic_long_chg": 36,
+            "citic_short": 3663,
+            "citic_short_chg": -49,
+            "citic_net_short": 2021,
+            "citic_net_short_chg": -85
+          }
+        ]
+      },
+      "IF": {
+        "date": "2026-12-25",
+        "product": "IF",
+        "citic_long": 34973,
+        "citic_long_chg": 2504,
+        "citic_short": 54950,
+        "citic_short_chg": 2463,
+        "citic_net_short": 19977,
+        "citic_net_short_chg": -41,
+        "top20_net_short": 18493,
+        "top20_net_short_chg": -266,
+        "contracts": [
+          {
+            "contract": "IF2701",
+            "citic_long": 12306,
+            "citic_long_chg": 903,
+            "citic_short": 9544,
+            "citic_short_chg": 1009,
+            "citic_net_short": -2762,
+            "citic_net_short_chg": 106
+          },
+          {
+            "contract": "IF2703",
+            "citic_long": 17082,
+            "citic_long_chg": 1459,
+            "citic_short": 28648,
+            "citic_short_chg": 1242,
+            "citic_net_short": 11566,
+            "citic_net_short_chg": -217
+          },
+          {
+            "contract": "IF2706",
+            "citic_long": 5585,
+            "citic_long_chg": 142,
+            "citic_short": 16758,
+            "citic_short_chg": 212,
+            "citic_net_short": 11173,
+            "citic_net_short_chg": 70
+          }
+        ]
+      },
+      "IC": {
+        "date": "2026-12-25",
+        "product": "IC",
+        "citic_long": 43233,
+        "citic_long_chg": 2805,
+        "citic_short": 60235,
+        "citic_short_chg": 2150,
+        "citic_net_short": 17002,
+        "citic_net_short_chg": -655,
+        "top20_net_short": 12460,
+        "top20_net_short_chg": -150,
+        "contracts": [
+          {
+            "contract": "IC2701",
+            "citic_long": 12176,
+            "citic_long_chg": 1085,
+            "citic_short": 14651,
+            "citic_short_chg": 830,
+            "citic_net_short": 2475,
+            "citic_net_short_chg": -255
+          },
+          {
+            "contract": "IC2703",
+            "citic_long": 23340,
+            "citic_long_chg": 1427,
+            "citic_short": 29820,
+            "citic_short_chg": 504,
+            "citic_net_short": 6480,
+            "citic_net_short_chg": -923
+          },
+          {
+            "contract": "IC2706",
+            "citic_long": 7717,
+            "citic_long_chg": 293,
+            "citic_short": 15764,
+            "citic_short_chg": 816,
+            "citic_net_short": 8047,
+            "citic_net_short_chg": 523
+          }
+        ]
+      },
+      "IM": {
+        "date": "2026-12-25",
+        "product": "IM",
+        "citic_long": 79103,
+        "citic_long_chg": 5336,
+        "citic_short": 109541,
+        "citic_short_chg": 6665,
+        "citic_net_short": 30438,
+        "citic_net_short_chg": 1329,
+        "top20_net_short": 39459,
+        "top20_net_short_chg": 1299,
+        "contracts": [
+          {
+            "contract": "IM2701",
+            "citic_long": 18229,
+            "citic_long_chg": 663,
+            "citic_short": 27459,
+            "citic_short_chg": 1129,
+            "citic_net_short": 9230,
+            "citic_net_short_chg": 466
+          },
+          {
+            "contract": "IM2703",
+            "citic_long": 48770,
+            "citic_long_chg": 3803,
+            "citic_short": 56667,
+            "citic_short_chg": 3938,
+            "citic_net_short": 7897,
+            "citic_net_short_chg": 135
+          },
+          {
+            "contract": "IM2706",
+            "citic_long": 12104,
+            "citic_long_chg": 870,
+            "citic_short": 25415,
+            "citic_short_chg": 1598,
+            "citic_net_short": 13311,
+            "citic_net_short_chg": 728
+          }
+        ]
+      }
+    },
+    "2026-12-28": {
+      "IH": {
+        "date": "2026-12-28",
+        "product": "IH",
+        "citic_long": 11402,
+        "citic_long_chg": -808,
+        "citic_short": 18558,
+        "citic_short_chg": -1160,
+        "citic_net_short": 7156,
+        "citic_net_short_chg": -352,
+        "top20_net_short": 12551,
+        "top20_net_short_chg": 111,
+        "contracts": [
+          {
+            "contract": "IH2701",
+            "citic_long": 3766,
+            "citic_long_chg": -289,
+            "citic_short": 3335,
+            "citic_short_chg": -608,
+            "citic_net_short": -431,
+            "citic_net_short_chg": -319
+          },
+          {
+            "contract": "IH2703",
+            "citic_long": 6118,
+            "citic_long_chg": -395,
+            "citic_short": 11637,
+            "citic_short_chg": -475,
+            "citic_net_short": 5519,
+            "citic_net_short_chg": -80
+          },
+          {
+            "contract": "IH2706",
+            "citic_long": 1518,
+            "citic_long_chg": -124,
+            "citic_short": 3586,
+            "citic_short_chg": -77,
+            "citic_net_short": 2068,
+            "citic_net_short_chg": 47
+          }
+        ]
+      },
+      "IF": {
+        "date": "2026-12-28",
+        "product": "IF",
+        "citic_long": 34326,
+        "citic_long_chg": -647,
+        "citic_short": 53311,
+        "citic_short_chg": -1639,
+        "citic_net_short": 18985,
+        "citic_net_short_chg": -992,
+        "top20_net_short": 18177,
+        "top20_net_short_chg": -380,
+        "contracts": [
+          {
+            "contract": "IF2701",
+            "citic_long": 11307,
+            "citic_long_chg": -999,
+            "citic_short": 8562,
+            "citic_short_chg": -982,
+            "citic_net_short": -2745,
+            "citic_net_short_chg": 17
+          },
+          {
+            "contract": "IF2703",
+            "citic_long": 17351,
+            "citic_long_chg": 269,
+            "citic_short": 27854,
+            "citic_short_chg": -794,
+            "citic_net_short": 10503,
+            "citic_net_short_chg": -1063
+          },
+          {
+            "contract": "IF2706",
+            "citic_long": 5668,
+            "citic_long_chg": 83,
+            "citic_short": 16895,
+            "citic_short_chg": 137,
+            "citic_net_short": 11227,
+            "citic_net_short_chg": 54
+          }
+        ]
+      },
+      "IC": {
+        "date": "2026-12-28",
+        "product": "IC",
+        "citic_long": 44498,
+        "citic_long_chg": 1265,
+        "citic_short": 60460,
+        "citic_short_chg": 225,
+        "citic_net_short": 15962,
+        "citic_net_short_chg": -1040,
+        "top20_net_short": 13345,
+        "top20_net_short_chg": 1031,
+        "contracts": [
+          {
+            "contract": "IC2701",
+            "citic_long": 12117,
+            "citic_long_chg": -59,
+            "citic_short": 14491,
+            "citic_short_chg": -160,
+            "citic_net_short": 2374,
+            "citic_net_short_chg": -101
+          },
+          {
+            "contract": "IC2703",
+            "citic_long": 24488,
+            "citic_long_chg": 1148,
+            "citic_short": 30452,
+            "citic_short_chg": 632,
+            "citic_net_short": 5964,
+            "citic_net_short_chg": -516
+          },
+          {
+            "contract": "IC2706",
+            "citic_long": 7893,
+            "citic_long_chg": 176,
+            "citic_short": 15517,
+            "citic_short_chg": -247,
+            "citic_net_short": 7624,
+            "citic_net_short_chg": -423
+          }
+        ]
+      },
+      "IM": {
+        "date": "2026-12-28",
+        "product": "IM",
+        "citic_long": 78334,
+        "citic_long_chg": -769,
+        "citic_short": 108213,
+        "citic_short_chg": -1328,
+        "citic_net_short": 29879,
+        "citic_net_short_chg": -559,
+        "top20_net_short": 37003,
+        "top20_net_short_chg": -2055,
+        "contracts": [
+          {
+            "contract": "IM2701",
+            "citic_long": 17990,
+            "citic_long_chg": -239,
+            "citic_short": 27519,
+            "citic_short_chg": 60,
+            "citic_net_short": 9529,
+            "citic_net_short_chg": 299
+          },
+          {
+            "contract": "IM2703",
+            "citic_long": 49118,
+            "citic_long_chg": 348,
+            "citic_short": 56564,
+            "citic_short_chg": -103,
+            "citic_net_short": 7446,
+            "citic_net_short_chg": -451
+          },
+          {
+            "contract": "IM2706",
+            "citic_long": 11226,
+            "citic_long_chg": -878,
+            "citic_short": 24130,
+            "citic_short_chg": -1285,
+            "citic_net_short": 12904,
+            "citic_net_short_chg": -407
+          }
+        ]
+      }
+    },
+    "2026-12-29": {
+      "IH": {
+        "date": "2026-12-29",
+        "product": "IH",
+        "citic_long": 11764,
+        "citic_long_chg": 362,
+        "citic_short": 18742,
+        "citic_short_chg": 184,
+        "citic_net_short": 6978,
+        "citic_net_short_chg": -178,
+        "top20_net_short": 12463,
+        "top20_net_short_chg": -188,
+        "contracts": [
+          {
+            "contract": "IH2701",
+            "citic_long": 3718,
+            "citic_long_chg": -48,
+            "citic_short": 3353,
+            "citic_short_chg": 18,
+            "citic_net_short": -365,
+            "citic_net_short_chg": 66
+          },
+          {
+            "contract": "IH2703",
+            "citic_long": 6472,
+            "citic_long_chg": 354,
+            "citic_short": 11769,
+            "citic_short_chg": 132,
+            "citic_net_short": 5297,
+            "citic_net_short_chg": -222
+          },
+          {
+            "contract": "IH2706",
+            "citic_long": 1574,
+            "citic_long_chg": 56,
+            "citic_short": 3620,
+            "citic_short_chg": 34,
+            "citic_net_short": 2046,
+            "citic_net_short_chg": -22
+          }
+        ]
+      },
+      "IF": {
+        "date": "2026-12-29",
+        "product": "IF",
+        "citic_long": 35889,
+        "citic_long_chg": 1563,
+        "citic_short": 54378,
+        "citic_short_chg": 1067,
+        "citic_net_short": 18489,
+        "citic_net_short_chg": -496,
+        "top20_net_short": 19708,
+        "top20_net_short_chg": 1221,
+        "contracts": [
+          {
+            "contract": "IF2701",
+            "citic_long": 11874,
+            "citic_long_chg": 567,
+            "citic_short": 9239,
+            "citic_short_chg": 677,
+            "citic_net_short": -2635,
+            "citic_net_short_chg": 110
+          },
+          {
+            "contract": "IF2703",
+            "citic_long": 18393,
+            "citic_long_chg": 1042,
+            "citic_short": 28166,
+            "citic_short_chg": 312,
+            "citic_net_short": 9773,
+            "citic_net_short_chg": -730
+          },
+          {
+            "contract": "IF2706",
+            "citic_long": 5622,
+            "citic_long_chg": -46,
+            "citic_short": 16973,
+            "citic_short_chg": 78,
+            "citic_net_short": 11351,
+            "citic_net_short_chg": 124
+          }
+        ]
+      },
+      "IM": {
+        "date": "2026-12-29",
+        "product": "IM",
+        "citic_long": 77284,
+        "citic_long_chg": -1050,
+        "citic_short": 107392,
+        "citic_short_chg": -821,
+        "citic_net_short": 30108,
+        "citic_net_short_chg": 229,
+        "top20_net_short": 38189,
+        "top20_net_short_chg": 1494,
+        "contracts": [
+          {
+            "contract": "IM2701",
+            "citic_long": 17390,
+            "citic_long_chg": -600,
+            "citic_short": 27523,
+            "citic_short_chg": 4,
+            "citic_net_short": 10133,
+            "citic_net_short_chg": 604
+          },
+          {
+            "contract": "IM2703",
+            "citic_long": 47125,
+            "citic_long_chg": -1993,
+            "citic_short": 54705,
+            "citic_short_chg": -1859,
+            "citic_net_short": 7580,
+            "citic_net_short_chg": 134
+          },
+          {
+            "contract": "IM2706",
+            "citic_long": 12769,
+            "citic_long_chg": 1543,
+            "citic_short": 25164,
+            "citic_short_chg": 1034,
+            "citic_net_short": 12395,
+            "citic_net_short_chg": -509
+          }
+        ]
+      },
+      "IC": {
+        "date": "2026-12-29",
+        "product": "IC",
+        "citic_long": 42661,
+        "citic_long_chg": -1837,
+        "citic_short": 58494,
+        "citic_short_chg": -1966,
+        "citic_net_short": 15833,
+        "citic_net_short_chg": -129,
+        "top20_net_short": 14193,
+        "top20_net_short_chg": 714,
+        "contracts": [
+          {
+            "contract": "IC2701",
+            "citic_long": 11414,
+            "citic_long_chg": -703,
+            "citic_short": 14109,
+            "citic_short_chg": -382,
+            "citic_net_short": 2695,
+            "citic_net_short_chg": 321
+          },
+          {
+            "contract": "IC2703",
+            "citic_long": 23569,
+            "citic_long_chg": -919,
+            "citic_short": 29306,
+            "citic_short_chg": -1146,
+            "citic_net_short": 5737,
+            "citic_net_short_chg": -227
+          },
+          {
+            "contract": "IC2706",
+            "citic_long": 7678,
+            "citic_long_chg": -215,
+            "citic_short": 15079,
+            "citic_short_chg": -438,
+            "citic_net_short": 7401,
+            "citic_net_short_chg": -223
+          }
+        ]
+      }
+    },
+    "2026-12-30": {
+      "IH": {
+        "date": "2026-12-30",
+        "product": "IH",
+        "citic_long": 15677,
+        "citic_long_chg": 3913,
+        "citic_short": 21624,
+        "citic_short_chg": 2882,
+        "citic_net_short": 5947,
+        "citic_net_short_chg": -1031,
+        "top20_net_short": 11792,
+        "top20_net_short_chg": -502,
+        "contracts": [
+          {
+            "contract": "IH2701",
+            "citic_long": 5084,
+            "citic_long_chg": 1366,
+            "citic_short": 4709,
+            "citic_short_chg": 1356,
+            "citic_net_short": -375,
+            "citic_net_short_chg": -10
+          },
+          {
+            "contract": "IH2703",
+            "citic_long": 8945,
+            "citic_long_chg": 2473,
+            "citic_short": 13246,
+            "citic_short_chg": 1477,
+            "citic_net_short": 4301,
+            "citic_net_short_chg": -996
+          },
+          {
+            "contract": "IH2706",
+            "citic_long": 1648,
+            "citic_long_chg": 74,
+            "citic_short": 3669,
+            "citic_short_chg": 49,
+            "citic_net_short": 2021,
+            "citic_net_short_chg": -25
+          }
+        ]
+      },
+      "IF": {
+        "date": "2026-12-30",
+        "product": "IF",
+        "citic_long": 40711,
+        "citic_long_chg": 3580,
+        "citic_short": 58822,
+        "citic_short_chg": 3433,
+        "citic_net_short": 18111,
+        "citic_net_short_chg": -147,
+        "top20_net_short": 19794,
+        "top20_net_short_chg": -749,
+        "contracts": [
+          {
+            "contract": "IF2701",
+            "citic_long": 12651,
+            "citic_long_chg": 777,
+            "citic_short": 9901,
+            "citic_short_chg": 662,
+            "citic_net_short": -2750,
+            "citic_net_short_chg": -115
+          },
+          {
+            "contract": "IF2702",
+            "citic_long": 1387,
+            "citic_long_chg": 145,
+            "citic_short": 1271,
+            "citic_short_chg": 260,
+            "citic_net_short": -116,
+            "citic_net_short_chg": 115
+          },
+          {
+            "contract": "IF2703",
+            "citic_long": 20790,
+            "citic_long_chg": 2397,
+            "citic_short": 30431,
+            "citic_short_chg": 2265,
+            "citic_net_short": 9641,
+            "citic_net_short_chg": -132
+          },
+          {
+            "contract": "IF2706",
+            "citic_long": 5883,
+            "citic_long_chg": 261,
+            "citic_short": 17219,
+            "citic_short_chg": 246,
+            "citic_net_short": 11336,
+            "citic_net_short_chg": -15
+          }
+        ]
+      },
+      "IC": {
+        "date": "2026-12-30",
+        "product": "IC",
+        "citic_long": 48068,
+        "citic_long_chg": 5407,
+        "citic_short": 63884,
+        "citic_short_chg": 5390,
+        "citic_net_short": 15816,
+        "citic_net_short_chg": -17,
+        "top20_net_short": 15042,
+        "top20_net_short_chg": 701,
+        "contracts": [
+          {
+            "contract": "IC2701",
+            "citic_long": 13372,
+            "citic_long_chg": 1958,
+            "citic_short": 16178,
+            "citic_short_chg": 2069,
+            "citic_net_short": 2806,
+            "citic_net_short_chg": 111
+          },
+          {
+            "contract": "IC2703",
+            "citic_long": 26112,
+            "citic_long_chg": 2543,
+            "citic_short": 32631,
+            "citic_short_chg": 3325,
+            "citic_net_short": 6519,
+            "citic_net_short_chg": 782
+          },
+          {
+            "contract": "IC2706",
+            "citic_long": 8584,
+            "citic_long_chg": 906,
+            "citic_short": 15075,
+            "citic_short_chg": -4,
+            "citic_net_short": 6491,
+            "citic_net_short_chg": -910
+          }
+        ]
+      },
+      "IM": {
+        "date": "2026-12-30",
+        "product": "IM",
+        "citic_long": 84974,
+        "citic_long_chg": 7690,
+        "citic_short": 114691,
+        "citic_short_chg": 7299,
+        "citic_net_short": 29717,
+        "citic_net_short_chg": -391,
+        "top20_net_short": 38173,
+        "top20_net_short_chg": -134,
+        "contracts": [
+          {
+            "contract": "IM2701",
+            "citic_long": 19616,
+            "citic_long_chg": 2226,
+            "citic_short": 29071,
+            "citic_short_chg": 1548,
+            "citic_net_short": 9455,
+            "citic_net_short_chg": -678
+          },
+          {
+            "contract": "IM2703",
+            "citic_long": 52787,
+            "citic_long_chg": 5662,
+            "citic_short": 60465,
+            "citic_short_chg": 5760,
+            "citic_net_short": 7678,
+            "citic_net_short_chg": 98
+          },
+          {
+            "contract": "IM2706",
+            "citic_long": 12571,
+            "citic_long_chg": -198,
+            "citic_short": 25155,
+            "citic_short_chg": -9,
+            "citic_net_short": 12584,
+            "citic_net_short_chg": 189
+          }
+        ]
+      }
+    }
+  }
+}

@@ -21,6 +21,18 @@
     "min_rebound_ratio": 0.55,
     "min_vol_ratio_20d": 1.4
   },
+  "late_session_surge": {
+    "warning_30m_ratio_pct": 24.0,
+    "critical_30m_ratio_pct": 32.0,
+    "warning_15m_ratio_pct": 16.0,
+    "min_late_30m_amount_yi": 3.0
+  },
+  "futures_hedging": {
+    "product_net_short_spike_lots": 800,
+    "product_net_short_drop_lots": -800,
+    "total_net_short_shift_lots": 1400,
+    "arb_warning_offset_pct": 28.0
+  },
   "market_resonance": {
     "pool_daily_flow_warning_yi": 50.0,
     "pool_daily_flow_critical_yi": 120.0,

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>国家队 ETF 每日追踪与异动预警系统 | National Team ETF Tracker</title>
-  <meta name="description" content="每日自动追踪中央汇金、汇金资管、国新投资等国家队重仓宽基 ETF 的成交额、20日量比、5日份额与资金净申赎变动、预计持仓规模及盘中护盘异动预警。" />
+  <meta name="description" content="每日自动追踪中央汇金、汇金资管、国新投资等国家队重仓宽基 ETF 的成交额、尾盘30分钟突击脉冲、5日份额与资金净申赎、中金所期指套利剥离、预计持仓规模及异动预警。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -16,9 +16,11 @@
       <div class="masthead-title">
         <h1>国家队 ETF 每日追踪与异动预警终端</h1>
         <div class="masthead-meta">
-          <span>最新行情交易日：<strong id="meta-trade-date">--</strong></span>
-          <span>交易所官方份额结算日：<strong id="meta-share-date">--</strong></span>
-          <span>系统更新：<strong id="meta-updated-at">--</strong></span>
+          <span>行情日：<strong id="meta-trade-date">--</strong></span>
+          <span>官方份额日：<strong id="meta-share-date">--</strong></span>
+          <span>尾盘样本日：<strong id="meta-late-date">--</strong></span>
+          <span>中金所期指日：<strong id="meta-futures-date">--</strong></span>
+          <span>更新：<strong id="meta-updated-at">--</strong></span>
         </div>
       </div>
       <div class="masthead-actions">
@@ -29,7 +31,7 @@
     </header>
 
     <main>
-      <section class="kpi-strip" aria-label="核心全景指标">
+      <section class="kpi-strip" aria-label="核心全景与双辅助因子指标">
         <article class="kpi-box">
           <div class="kpi-label">国家队预计持仓总市值</div>
           <div class="kpi-value" id="kpi-nt-val">--</div>
@@ -41,19 +43,24 @@
           <div class="kpi-sub" id="kpi-amt-sub">20日均量比 --</div>
         </article>
         <article class="kpi-box">
+          <div class="kpi-label">因子① 尾盘30分成交占比</div>
+          <div class="kpi-value" id="kpi-late-ratio">--</div>
+          <div class="kpi-sub" id="kpi-late-sub">14:30-15:00 成交 --</div>
+        </article>
+        <article class="kpi-box">
           <div class="kpi-label">单日估算资金净申赎</div>
           <div class="kpi-value" id="kpi-flow-1d">--</div>
-          <div class="kpi-sub" id="kpi-flow-1d-sub">预计国家队边际 --</div>
+          <div class="kpi-sub" id="kpi-flow-1d-sub">提纯国家队边际 --</div>
         </article>
         <article class="kpi-box">
           <div class="kpi-label">近 5 日累计资金净申赎</div>
           <div class="kpi-value" id="kpi-flow-5d">--</div>
-          <div class="kpi-sub" id="kpi-flow-5d-sub">近20日累计 --</div>
+          <div class="kpi-sub" id="kpi-flow-5d-sub">提纯国家队5日 --</div>
         </article>
         <article class="kpi-box">
-          <div class="kpi-label">今日触发异动预警</div>
-          <div class="kpi-value" id="kpi-alert-cnt">--</div>
-          <div class="kpi-sub" id="kpi-alert-sub">一级 -- / 二级 --</div>
+          <div class="kpi-label">因子② 中信期指净空变动</div>
+          <div class="kpi-value" id="kpi-fut-chg">--</div>
+          <div class="kpi-sub" id="kpi-fut-sub">四品种总净空 --</div>
         </article>
       </section>
 
@@ -73,16 +80,24 @@
 
         <div class="panel">
           <div class="panel-header">
-            <h2>宽基指数赛道 5 日资金方向（点击过滤表格）</h2>
-            <span class="panel-subtitle">近5日净申赎(亿) / 预计持仓(亿)</span>
+            <h2>宽基赛道 5 日资金流向与尾盘占比（点击过滤表格）</h2>
+            <span class="panel-subtitle">近5日净申赎(亿) / 尾盘30m%</span>
           </div>
           <div id="index-group-bars" class="group-list"></div>
         </div>
       </section>
 
+      <section class="panel futures-section" aria-label="中金所股指期货中信席位套保与套利监测">
+        <div class="panel-header">
+          <h2>辅助因子②：中金所股指期货（IH / IF / IC / IM）中信席位净空单与套利剥离监测</h2>
+          <span class="panel-subtitle">点击任意期指卡片可展开各交割合约多空持仓明细（净空单 = 空单 − 多单；净空激增代表期现套利/套保对冲盘增加）</span>
+        </div>
+        <div id="futures-cards" class="futures-grid"></div>
+      </section>
+
       <section class="panel alert-section" aria-label="多维异动预警雷达">
         <div class="panel-header">
-          <h2>多维异动预警雷达</h2>
+          <h2>七维异动预警雷达（含尾盘突击脉冲 &amp; 期指共振信号） <small id="alert-total-badge" class="panel-subtitle"></small></h2>
           <div class="filter-tabs" id="alert-level-tabs">
             <button class="tab-btn active" data-level="ALL" type="button">全部信号</button>
             <button class="tab-btn" data-level="CRITICAL" type="button">一级预警</button>
@@ -96,8 +111,8 @@
       <section class="panel" aria-label="国家队核心宽基 ETF 追踪明细">
         <div class="table-controls">
           <div>
-            <h2 style="margin:0;font-size:16px;">核心宽基 ETF 每日追踪与持仓预计明细</h2>
-            <div class="panel-subtitle" style="margin-top:2px;">点击任意表头排序；点击任意 ETF 行展开 20 日量价申赎双轴图与汇金持仓拆解</div>
+            <h2 style="margin:0;font-size:16px;">核心宽基 ETF 每日追踪、双辅助因子与持仓预计明细</h2>
+            <div class="panel-subtitle" style="margin-top:2px;">点击任意表头排序；点击任意 ETF 行展开 20 日量价申赎图、近 5 日尾盘 30 分钟脉冲账单及期指套利剥离详情</div>
           </div>
           <div class="control-group">
             <input id="input-etf-search" class="input-search" type="search" placeholder="搜索代码或名称 (如 510300 / 科创)" />
@@ -105,11 +120,13 @@
               <option value="ALL">全部宽基赛道</option>
             </select>
             <select id="select-tag-filter" class="select-filter" aria-label="按国家队状态筛选">
-              <option value="ALL">全部状态判定</option>
+              <option value="ALL">全部状态与纯度</option>
+              <option value="尾盘突击护盘">尾盘突击护盘</option>
               <option value="疑似护盘增持">疑似护盘增持</option>
               <option value="稳步净流入">稳步净流入</option>
+              <option value="高纯度单边多头">高纯度单边多头</option>
+              <option value="含套保对冲盘">含套保对冲盘</option>
               <option value="放量博弈换手">放量博弈换手</option>
-              <option value="疑似减仓流出">疑似减仓流出</option>
               <option value="底仓锁仓观望">底仓锁仓观望</option>
             </select>
           </div>
@@ -122,17 +139,17 @@
                 <th data-sort="code">代码</th>
                 <th data-sort="name">ETF 名称 / 赛道</th>
                 <th data-sort="price">最新价</th>
-                <th data-sort="change_1d_pct">当日涨跌</th>
-                <th data-sort="amount_1d_yi">当日成交(亿)</th>
+                <th data-sort="change_1d_pct">当日%</th>
+                <th data-sort="amount_1d_yi">成交(亿)</th>
                 <th data-sort="vol_ratio_20d">20日量比</th>
-                <th data-sort="change_5d_pct">5日涨跌</th>
-                <th data-sort="share_change_1d_yi">单日份额变动</th>
-                <th data-sort="net_flow_1d_yi">单日净申赎(亿)</th>
-                <th data-sort="share_change_5d_pct">5日份额%</th>
+                <th data-sort="late_30m_ratio_pct" title="14:30-15:00成交占全天比例 (均匀基准12.5%)">尾盘30m%</th>
+                <th data-sort="change_5d_pct">5日%</th>
+                <th data-sort="net_flow_1d_yi">1日净申赎(亿)</th>
                 <th data-sort="net_flow_5d_yi">5日净申赎(亿)</th>
+                <th data-sort="nt_purity_pct" title="结合挂钩期指净空单变动剔除套利盘后的申购纯度">申购纯度</th>
                 <th data-sort="nt_est_value_yi">国家队预计持仓(亿)</th>
                 <th data-sort="nt_activity_score">参与度</th>
-                <th data-sort="nt_action_tag">状态信号</th>
+                <th data-sort="nt_action_tag">状态 · 纯度判定</th>
               </tr>
             </thead>
             <tbody id="etf-table-body"></tbody>
@@ -141,11 +158,11 @@
       </section>
 
       <section class="methodology-note" aria-label="量化估算方法论与免责声明">
-        <h3>量化方法论与数据口径说明</h3>
+        <h3>三层量化推演与双辅助因子方法论</h3>
         <ul>
-          <li><strong>官方份额与资金净流向</strong>：沪市 ETF 每日总份额取自上交所官方披露（T 日晚间清算后公布），深市 ETF 取自深交所官方披露规模；单日估算净申赎 = 每日总份额净变动 × 当日成交均价（VWAP）/ 收盘价。</li>
-          <li><strong>国家队持仓预计模型</strong>：以公募基金年报/半年报披露的「中央汇金投资 + 中央汇金资管 + 汇金单一资管计划 + 国新投资」持仓比例与最新机构持有占比为基准锚点；在报告真空期结合 20 日异常放量倍数与大幅净申赎边际归因系数动态推演持仓市值中枢及置信区间。</li>
-          <li><strong>五维异动预警</strong>：覆盖「单日成交爆量」「单日大额净申赎」「5日持续扫货/流出」「盘中下探放量拉回（逆势托底）」「全市场多宽基共振」五类监测信号。所有数据仅供量化研究参考，不构成任何投资建议。</li>
+          <li><strong>基准持仓与官方份额</strong>：以基金半年报/年报披露的汇金投资、汇金资管、国新投资持仓占比及机构总占比为锚点，结合沪深交易所每日官方清算份额变动测算全市场申赎资金。</li>
+          <li><strong>辅助因子① 尾盘 30 分钟（14:30–15:00）脉冲集中度</strong>：基于逐分钟成交序列计算 14:30–15:00 及最后 15 分钟成交占比（240 分钟均匀交易基准为 <code>12.5%</code> / <code>6.25%</code>）。当尾盘占比突破 <code>24% / 32%</code> 且价格企稳回升时，高度指向稳市资金尾盘突击扫货。</li>
+          <li><strong>辅助因子② 中金所（CFFEX）期指净空单套利剥离</strong>：每日抓取中金所 <code>IH / IF / IC / IM</code> 前 20 会员排名中的中信期货（代客）多空持仓。若 ETF 大额净申购同时对应期指净空单激增，自动折减“买现货+空期指”的期现套利对冲盘水分；若 ETF 净申购而期指净空单下降或持平，则确认为<strong>高纯度单边多头增持</strong>。所有数据仅供参考，不构成投资建议。</li>
         </ul>
       </section>
     </main>

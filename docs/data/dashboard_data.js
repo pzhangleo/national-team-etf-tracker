@@ -1,5 +1,5 @@
 window.__ETF_DASHBOARD_DATA__ = {
-  "updated_at": "2026-12-31 04:45:29",
+  "updated_at": "2026-12-31 11:00:02",
   "meta": {
     "version": "2026.12",
     "baseline_report_period": "2025年报 / 2026中报校准",
@@ -33,6 +33,18 @@ window.__ETF_DASHBOARD_DATA__ = {
       "min_rebound_ratio": 0.55,
       "min_vol_ratio_20d": 1.4
     },
+    "late_session_surge": {
+      "warning_30m_ratio_pct": 24.0,
+      "critical_30m_ratio_pct": 32.0,
+      "warning_15m_ratio_pct": 16.0,
+      "min_late_30m_amount_yi": 3.0
+    },
+    "futures_hedging": {
+      "product_net_short_spike_lots": 800,
+      "product_net_short_drop_lots": -800,
+      "total_net_short_shift_lots": 1400,
+      "arb_warning_offset_pct": 28.0
+    },
     "market_resonance": {
       "pool_daily_flow_warning_yi": 50.0,
       "pool_daily_flow_critical_yi": 120.0,
@@ -48,44 +60,383 @@ window.__ETF_DASHBOARD_DATA__ = {
     }
   },
   "summary": {
-    "trade_date": "2026-12-30",
+    "trade_date": "2026-12-31",
+    "is_intraday": true,
     "share_data_date": "2026-12-30",
+    "late_session_date": "2026-12-30",
+    "futures_data_date": "2026-12-30",
     "etf_count": 18,
-    "total_aum_yi": 13868.68,
+    "total_aum_yi": 13970.41,
     "total_shares_yi": 5539.32,
-    "total_amount_1d_yi": 457.89,
-    "pool_vol_ratio_20d": 0.8,
-    "total_flow_1d_yi": 70.34,
-    "total_flow_5d_yi": 404.36,
-    "total_flow_20d_yi": 1863.45,
-    "nt_total_value_yi": 8385.87,
+    "total_amount_1d_yi": 236.24,
+    "pool_vol_ratio_20d": 1.12,
+    "total_late_30m_yi": 51.0,
+    "pool_late_30m_ratio_pct": 11.14,
+    "total_flow_1d_yi": 48.04,
+    "total_flow_5d_yi": 376.83,
+    "total_flow_20d_yi": 1866.18,
+    "nt_total_value_yi": 8443.41,
     "nt_total_value_range_yi": [
-      7379.5,
-      9392.1
+      7430.1,
+      9456.5
     ],
-    "nt_pool_share_pct": 60.5,
-    "nt_total_flow_1d_yi": 31.31,
-    "nt_total_flow_5d_yi": 271.73,
+    "nt_pool_share_pct": 60.4,
+    "nt_total_flow_1d_yi": 27.82,
+    "nt_total_flow_5d_yi": 261.14,
+    "futures": {
+      "trade_date": "2026-12-30",
+      "products": {
+        "IH": {
+          "product": "IH",
+          "name": "上证50期指",
+          "index_groups": [
+            "上证50/180"
+          ],
+          "lot_value_yi": 0.0086,
+          "date": "2026-12-30",
+          "citic_long": 15677,
+          "citic_long_chg": 3913,
+          "citic_short": 21624,
+          "citic_short_chg": 2882,
+          "citic_net_short": 5947,
+          "citic_net_short_chg_1d": -1031,
+          "citic_net_short_chg_5d": -1041,
+          "top20_net_short": 11792,
+          "top20_net_short_chg_1d": -502,
+          "top20_net_short_chg_5d": 212,
+          "est_hedge_notional_1d_yi": -8.87,
+          "est_hedge_notional_5d_yi": -8.95,
+          "contracts": [
+            {
+              "contract": "IH2701",
+              "citic_long": 5084,
+              "citic_long_chg": 1366,
+              "citic_short": 4709,
+              "citic_short_chg": 1356,
+              "citic_net_short": -375,
+              "citic_net_short_chg": -10
+            },
+            {
+              "contract": "IH2703",
+              "citic_long": 8945,
+              "citic_long_chg": 2473,
+              "citic_short": 13246,
+              "citic_short_chg": 1477,
+              "citic_net_short": 4301,
+              "citic_net_short_chg": -996
+            },
+            {
+              "contract": "IH2706",
+              "citic_long": 1648,
+              "citic_long_chg": 74,
+              "citic_short": 3669,
+              "citic_short_chg": 49,
+              "citic_net_short": 2021,
+              "citic_net_short_chg": -25
+            }
+          ],
+          "series_5d": [
+            {
+              "date": "2026-12-24",
+              "citic_net_short": 7197,
+              "citic_net_short_chg": 209
+            },
+            {
+              "date": "2026-12-25",
+              "citic_net_short": 7508,
+              "citic_net_short_chg": 311
+            },
+            {
+              "date": "2026-12-28",
+              "citic_net_short": 7156,
+              "citic_net_short_chg": -352
+            },
+            {
+              "date": "2026-12-29",
+              "citic_net_short": 6978,
+              "citic_net_short_chg": -178
+            },
+            {
+              "date": "2026-12-30",
+              "citic_net_short": 5947,
+              "citic_net_short_chg": -1031
+            }
+          ]
+        },
+        "IF": {
+          "product": "IF",
+          "name": "沪深300期指",
+          "index_groups": [
+            "沪深300",
+            "中证A500"
+          ],
+          "lot_value_yi": 0.012,
+          "date": "2026-12-30",
+          "citic_long": 40711,
+          "citic_long_chg": 3580,
+          "citic_short": 58822,
+          "citic_short_chg": 3433,
+          "citic_net_short": 18111,
+          "citic_net_short_chg_1d": -147,
+          "citic_net_short_chg_5d": -1564,
+          "top20_net_short": 19794,
+          "top20_net_short_chg_1d": -749,
+          "top20_net_short_chg_5d": 728,
+          "est_hedge_notional_1d_yi": -1.76,
+          "est_hedge_notional_5d_yi": -18.77,
+          "contracts": [
+            {
+              "contract": "IF2701",
+              "citic_long": 12651,
+              "citic_long_chg": 777,
+              "citic_short": 9901,
+              "citic_short_chg": 662,
+              "citic_net_short": -2750,
+              "citic_net_short_chg": -115
+            },
+            {
+              "contract": "IF2702",
+              "citic_long": 1387,
+              "citic_long_chg": 145,
+              "citic_short": 1271,
+              "citic_short_chg": 260,
+              "citic_net_short": -116,
+              "citic_net_short_chg": 115
+            },
+            {
+              "contract": "IF2703",
+              "citic_long": 20790,
+              "citic_long_chg": 2397,
+              "citic_short": 30431,
+              "citic_short_chg": 2265,
+              "citic_net_short": 9641,
+              "citic_net_short_chg": -132
+            },
+            {
+              "contract": "IF2706",
+              "citic_long": 5883,
+              "citic_long_chg": 261,
+              "citic_short": 17219,
+              "citic_short_chg": 246,
+              "citic_net_short": 11336,
+              "citic_net_short_chg": -15
+            }
+          ],
+          "series_5d": [
+            {
+              "date": "2026-12-24",
+              "citic_net_short": 20018,
+              "citic_net_short_chg": 112
+            },
+            {
+              "date": "2026-12-25",
+              "citic_net_short": 19977,
+              "citic_net_short_chg": -41
+            },
+            {
+              "date": "2026-12-28",
+              "citic_net_short": 18985,
+              "citic_net_short_chg": -992
+            },
+            {
+              "date": "2026-12-29",
+              "citic_net_short": 18489,
+              "citic_net_short_chg": -496
+            },
+            {
+              "date": "2026-12-30",
+              "citic_net_short": 18111,
+              "citic_net_short_chg": -147
+            }
+          ]
+        },
+        "IC": {
+          "product": "IC",
+          "name": "中证500期指",
+          "index_groups": [
+            "中证500"
+          ],
+          "lot_value_yi": 0.0116,
+          "date": "2026-12-30",
+          "citic_long": 48068,
+          "citic_long_chg": 5407,
+          "citic_short": 63884,
+          "citic_short_chg": 5390,
+          "citic_net_short": 15816,
+          "citic_net_short_chg_1d": -17,
+          "citic_net_short_chg_5d": -2134,
+          "top20_net_short": 15042,
+          "top20_net_short_chg_1d": 701,
+          "top20_net_short_chg_5d": 934,
+          "est_hedge_notional_1d_yi": -0.2,
+          "est_hedge_notional_5d_yi": -24.75,
+          "contracts": [
+            {
+              "contract": "IC2701",
+              "citic_long": 13372,
+              "citic_long_chg": 1958,
+              "citic_short": 16178,
+              "citic_short_chg": 2069,
+              "citic_net_short": 2806,
+              "citic_net_short_chg": 111
+            },
+            {
+              "contract": "IC2703",
+              "citic_long": 26112,
+              "citic_long_chg": 2543,
+              "citic_short": 32631,
+              "citic_short_chg": 3325,
+              "citic_net_short": 6519,
+              "citic_net_short_chg": 782
+            },
+            {
+              "contract": "IC2706",
+              "citic_long": 8584,
+              "citic_long_chg": 906,
+              "citic_short": 15075,
+              "citic_short_chg": -4,
+              "citic_net_short": 6491,
+              "citic_net_short_chg": -910
+            }
+          ],
+          "series_5d": [
+            {
+              "date": "2026-12-24",
+              "citic_net_short": 17657,
+              "citic_net_short_chg": -293
+            },
+            {
+              "date": "2026-12-25",
+              "citic_net_short": 17002,
+              "citic_net_short_chg": -655
+            },
+            {
+              "date": "2026-12-28",
+              "citic_net_short": 15962,
+              "citic_net_short_chg": -1040
+            },
+            {
+              "date": "2026-12-29",
+              "citic_net_short": 15833,
+              "citic_net_short_chg": -129
+            },
+            {
+              "date": "2026-12-30",
+              "citic_net_short": 15816,
+              "citic_net_short_chg": -17
+            }
+          ]
+        },
+        "IM": {
+          "product": "IM",
+          "name": "中证1000期指",
+          "index_groups": [
+            "中证1000"
+          ],
+          "lot_value_yi": 0.0122,
+          "date": "2026-12-30",
+          "citic_long": 84974,
+          "citic_long_chg": 7690,
+          "citic_short": 114691,
+          "citic_short_chg": 7299,
+          "citic_net_short": 29717,
+          "citic_net_short_chg_1d": -391,
+          "citic_net_short_chg_5d": 403,
+          "top20_net_short": 38173,
+          "top20_net_short_chg_1d": -134,
+          "top20_net_short_chg_5d": -1945,
+          "est_hedge_notional_1d_yi": -4.77,
+          "est_hedge_notional_5d_yi": 4.92,
+          "contracts": [
+            {
+              "contract": "IM2701",
+              "citic_long": 19616,
+              "citic_long_chg": 2226,
+              "citic_short": 29071,
+              "citic_short_chg": 1548,
+              "citic_net_short": 9455,
+              "citic_net_short_chg": -678
+            },
+            {
+              "contract": "IM2703",
+              "citic_long": 52787,
+              "citic_long_chg": 5662,
+              "citic_short": 60465,
+              "citic_short_chg": 5760,
+              "citic_net_short": 7678,
+              "citic_net_short_chg": 98
+            },
+            {
+              "contract": "IM2706",
+              "citic_long": 12571,
+              "citic_long_chg": -198,
+              "citic_short": 25155,
+              "citic_short_chg": -9,
+              "citic_net_short": 12584,
+              "citic_net_short_chg": 189
+            }
+          ],
+          "series_5d": [
+            {
+              "date": "2026-12-24",
+              "citic_net_short": 29109,
+              "citic_net_short_chg": -205
+            },
+            {
+              "date": "2026-12-25",
+              "citic_net_short": 30438,
+              "citic_net_short_chg": 1329
+            },
+            {
+              "date": "2026-12-28",
+              "citic_net_short": 29879,
+              "citic_net_short_chg": -559
+            },
+            {
+              "date": "2026-12-29",
+              "citic_net_short": 30108,
+              "citic_net_short_chg": 229
+            },
+            {
+              "date": "2026-12-30",
+              "citic_net_short": 29717,
+              "citic_net_short_chg": -391
+            }
+          ]
+        }
+      },
+      "total_citic_net_short": 69591,
+      "total_citic_net_short_chg_1d": -1586,
+      "total_citic_net_short_chg_5d": -4336,
+      "total_est_hedge_1d_yi": -15.6,
+      "total_est_hedge_5d_yi": -47.55
+    },
     "index_groups": [
       {
         "index_group": "沪深300",
+        "linked_futures": "IF",
         "etf_count": 4,
-        "amount_1d_yi": 81.59,
-        "vol_ratio_20d": 0.81,
-        "total_aum_yi": 6180.54,
-        "nt_est_value_yi": 4531.98,
-        "net_flow_1d_yi": 10.23,
-        "net_flow_5d_yi": 140.85,
-        "net_flow_20d_yi": 810.32,
-        "nt_est_flow_5d_yi": 115.43
+        "amount_1d_yi": 53.19,
+        "vol_ratio_20d": 1.41,
+        "late_30m_amount_yi": 13.63,
+        "late_30m_ratio_pct": 16.7,
+        "total_aum_yi": 6204.47,
+        "nt_est_value_yi": 4549.53,
+        "net_flow_1d_yi": 9.58,
+        "net_flow_5d_yi": 141.11,
+        "net_flow_20d_yi": 810.37,
+        "nt_est_flow_5d_yi": 125.13
       },
       {
         "index_group": "科创50",
+        "linked_futures": "IM",
         "etf_count": 2,
-        "amount_1d_yi": 90.29,
-        "vol_ratio_20d": 0.62,
-        "total_aum_yi": 2455.93,
-        "nt_est_value_yi": 1012.68,
+        "amount_1d_yi": 42.73,
+        "vol_ratio_20d": 0.81,
+        "late_30m_amount_yi": 7.15,
+        "late_30m_ratio_pct": 7.9,
+        "total_aum_yi": 2476.34,
+        "nt_est_value_yi": 1021.06,
         "net_flow_1d_yi": 3.0,
         "net_flow_5d_yi": 79.54,
         "net_flow_20d_yi": 511.68,
@@ -93,47 +444,59 @@ window.__ETF_DASHBOARD_DATA__ = {
       },
       {
         "index_group": "创业板",
+        "linked_futures": "IM",
         "etf_count": 2,
-        "amount_1d_yi": 78.35,
-        "vol_ratio_20d": 0.74,
-        "total_aum_yi": 1607.84,
-        "nt_est_value_yi": 741.47,
-        "net_flow_1d_yi": 24.47,
-        "net_flow_5d_yi": 123.38,
-        "net_flow_20d_yi": 264.19,
-        "nt_est_flow_5d_yi": 68.02
+        "amount_1d_yi": 36.77,
+        "vol_ratio_20d": 0.96,
+        "late_30m_amount_yi": 6.46,
+        "late_30m_ratio_pct": 8.2,
+        "total_aum_yi": 1620.29,
+        "nt_est_value_yi": 747.2,
+        "net_flow_1d_yi": 9.52,
+        "net_flow_5d_yi": 100.66,
+        "net_flow_20d_yi": 264.17,
+        "nt_est_flow_5d_yi": 55.47
       },
       {
         "index_group": "中证500",
+        "linked_futures": "IC",
         "etf_count": 3,
-        "amount_1d_yi": 35.39,
-        "vol_ratio_20d": 0.64,
-        "total_aum_yi": 1303.99,
-        "nt_est_value_yi": 734.27,
-        "net_flow_1d_yi": 1.0,
-        "net_flow_5d_yi": -10.66,
-        "net_flow_20d_yi": 91.39,
-        "nt_est_flow_5d_yi": -4.41
+        "amount_1d_yi": 18.06,
+        "vol_ratio_20d": 0.88,
+        "late_30m_amount_yi": 4.83,
+        "late_30m_ratio_pct": 13.6,
+        "total_aum_yi": 1325.55,
+        "nt_est_value_yi": 746.38,
+        "net_flow_1d_yi": -1.98,
+        "net_flow_5d_yi": -13.64,
+        "net_flow_20d_yi": 88.41,
+        "nt_est_flow_5d_yi": -5.44
       },
       {
         "index_group": "中证1000",
+        "linked_futures": "IM",
         "etf_count": 4,
-        "amount_1d_yi": 87.22,
-        "vol_ratio_20d": 0.96,
-        "total_aum_yi": 1110.77,
-        "nt_est_value_yi": 681.03,
-        "net_flow_1d_yi": 25.65,
-        "net_flow_5d_yi": 62.22,
-        "net_flow_20d_yi": 124.3,
-        "nt_est_flow_5d_yi": 42.4
+        "amount_1d_yi": 44.84,
+        "vol_ratio_20d": 1.34,
+        "late_30m_amount_yi": 8.44,
+        "late_30m_ratio_pct": 9.7,
+        "total_aum_yi": 1131.4,
+        "nt_est_value_yi": 693.69,
+        "net_flow_1d_yi": 16.14,
+        "net_flow_5d_yi": 54.34,
+        "net_flow_20d_yi": 124.19,
+        "nt_est_flow_5d_yi": 34.65
       },
       {
         "index_group": "上证50/180",
+        "linked_futures": "IH",
         "etf_count": 2,
-        "amount_1d_yi": 23.02,
-        "vol_ratio_20d": 1.11,
-        "total_aum_yi": 945.75,
-        "nt_est_value_yi": 618.48,
+        "amount_1d_yi": 7.19,
+        "vol_ratio_20d": 0.92,
+        "late_30m_amount_yi": 4.35,
+        "late_30m_ratio_pct": 18.9,
+        "total_aum_yi": 946.69,
+        "nt_est_value_yi": 619.13,
         "net_flow_1d_yi": 5.99,
         "net_flow_5d_yi": 9.03,
         "net_flow_20d_yi": 61.57,
@@ -141,360 +504,375 @@ window.__ETF_DASHBOARD_DATA__ = {
       },
       {
         "index_group": "中证A500",
+        "linked_futures": "IF",
         "etf_count": 1,
-        "amount_1d_yi": 62.03,
-        "vol_ratio_20d": 1.14,
-        "total_aum_yi": 263.86,
-        "nt_est_value_yi": 65.96,
-        "net_flow_1d_yi": 0.0,
-        "net_flow_5d_yi": 0.0,
-        "net_flow_20d_yi": 0.0,
-        "nt_est_flow_5d_yi": 0.0
+        "amount_1d_yi": 33.46,
+        "vol_ratio_20d": 1.63,
+        "late_30m_amount_yi": 6.14,
+        "late_30m_ratio_pct": 9.9,
+        "total_aum_yi": 265.67,
+        "nt_est_value_yi": 66.42,
+        "net_flow_1d_yi": 5.79,
+        "net_flow_5d_yi": 5.79,
+        "net_flow_20d_yi": 5.79,
+        "nt_est_flow_5d_yi": 1.04
       }
     ],
     "timeline_20d": [
       {
-        "date": "2026-12-03",
-        "amount_yi": 427.17,
-        "net_flow_yi": 42.1,
-        "cum_net_flow_yi": 42.1,
-        "aum_yi": 12816.09
-      },
-      {
         "date": "2026-12-04",
         "amount_yi": 977.33,
         "net_flow_yi": 212.27,
-        "cum_net_flow_yi": 254.37,
-        "aum_yi": 12784.76
+        "cum_net_flow_yi": 212.27,
+        "aum_yi": 12781.95
       },
       {
         "date": "2026-12-07",
         "amount_yi": 615.47,
         "net_flow_yi": 78.45,
-        "cum_net_flow_yi": 332.82,
-        "aum_yi": 12710.96
+        "cum_net_flow_yi": 290.72,
+        "aum_yi": 12708.15
       },
       {
         "date": "2026-12-08",
         "amount_yi": 533.12,
         "net_flow_yi": 29.44,
-        "cum_net_flow_yi": 362.26,
-        "aum_yi": 12943.98
+        "cum_net_flow_yi": 320.16,
+        "aum_yi": 12941.17
       },
       {
         "date": "2026-12-09",
         "amount_yi": 567.93,
         "net_flow_yi": -13.66,
-        "cum_net_flow_yi": 348.6,
-        "aum_yi": 12888.6
+        "cum_net_flow_yi": 306.5,
+        "aum_yi": 12885.82
       },
       {
         "date": "2026-12-10",
         "amount_yi": 581.46,
         "net_flow_yi": 36.3,
-        "cum_net_flow_yi": 384.9,
-        "aum_yi": 13024.73
+        "cum_net_flow_yi": 342.8,
+        "aum_yi": 13021.94
       },
       {
         "date": "2026-12-11",
         "amount_yi": 640.77,
         "net_flow_yi": 124.07,
-        "cum_net_flow_yi": 508.97,
-        "aum_yi": 12999.34
+        "cum_net_flow_yi": 466.87,
+        "aum_yi": 12996.57
       },
       {
         "date": "2026-12-14",
         "amount_yi": 442.43,
         "net_flow_yi": 34.26,
-        "cum_net_flow_yi": 543.23,
-        "aum_yi": 13024.63
+        "cum_net_flow_yi": 501.13,
+        "aum_yi": 13021.86
       },
       {
         "date": "2026-12-15",
         "amount_yi": 472.58,
         "net_flow_yi": 63.06,
-        "cum_net_flow_yi": 606.29,
-        "aum_yi": 13107.33
+        "cum_net_flow_yi": 564.19,
+        "aum_yi": 13104.59
       },
       {
         "date": "2026-12-16",
         "amount_yi": 569.18,
         "net_flow_yi": 116.41,
-        "cum_net_flow_yi": 722.7,
-        "aum_yi": 13251.87
+        "cum_net_flow_yi": 680.6,
+        "aum_yi": 13249.11
       },
       {
         "date": "2026-12-17",
         "amount_yi": 473.99,
         "net_flow_yi": 58.17,
-        "cum_net_flow_yi": 780.87,
-        "aum_yi": 13298.06
+        "cum_net_flow_yi": 738.77,
+        "aum_yi": 13295.29
       },
       {
         "date": "2026-12-18",
         "amount_yi": 615.09,
         "net_flow_yi": 132.12,
-        "cum_net_flow_yi": 912.99,
-        "aum_yi": 13393.61
+        "cum_net_flow_yi": 870.89,
+        "aum_yi": 13390.82
       },
       {
         "date": "2026-12-21",
         "amount_yi": 453.58,
         "net_flow_yi": 133.75,
-        "cum_net_flow_yi": 1046.74,
-        "aum_yi": 13558.48
+        "cum_net_flow_yi": 1004.64,
+        "aum_yi": 13555.72
       },
       {
         "date": "2026-12-22",
         "amount_yi": 782.22,
         "net_flow_yi": 255.61,
-        "cum_net_flow_yi": 1302.35,
-        "aum_yi": 13569.45
+        "cum_net_flow_yi": 1260.25,
+        "aum_yi": 13566.71
       },
       {
         "date": "2026-12-23",
         "amount_yi": 690.14,
         "net_flow_yi": 187.0,
-        "cum_net_flow_yi": 1489.35,
-        "aum_yi": 13557.24
+        "cum_net_flow_yi": 1447.25,
+        "aum_yi": 13554.51
       },
       {
         "date": "2026-12-24",
         "amount_yi": 559.74,
         "net_flow_yi": 107.25,
-        "cum_net_flow_yi": 1596.6,
-        "aum_yi": 13726.22
+        "cum_net_flow_yi": 1554.5,
+        "aum_yi": 13723.51
       },
       {
         "date": "2026-12-25",
         "amount_yi": 527.81,
         "net_flow_yi": 127.14,
-        "cum_net_flow_yi": 1723.74,
-        "aum_yi": 13689.58
+        "cum_net_flow_yi": 1681.64,
+        "aum_yi": 13686.86
       },
       {
         "date": "2026-12-28",
         "amount_yi": 493.57,
         "net_flow_yi": 78.45,
-        "cum_net_flow_yi": 1802.19,
-        "aum_yi": 13680.73
+        "cum_net_flow_yi": 1760.09,
+        "aum_yi": 13677.98
       },
       {
         "date": "2026-12-29",
         "amount_yi": 395.9,
-        "net_flow_yi": 44.24,
-        "cum_net_flow_yi": 1846.43,
-        "aum_yi": 13780.05
+        "net_flow_yi": 15.95,
+        "cum_net_flow_yi": 1776.04,
+        "aum_yi": 13748.99
       },
       {
         "date": "2026-12-30",
-        "amount_yi": 457.89,
-        "net_flow_yi": 17.02,
-        "cum_net_flow_yi": 1863.45,
+        "amount_yi": 457.77,
+        "net_flow_yi": 48.04,
+        "cum_net_flow_yi": 1824.08,
         "aum_yi": 13868.66
+      },
+      {
+        "date": "2026-12-31",
+        "amount_yi": 236.24,
+        "net_flow_yi": 0.0,
+        "cum_net_flow_yi": 1824.08,
+        "aum_yi": 13970.38
       }
     ]
   },
   "alerts": [
     {
-      "id": "2026-12-30-POOL-FLOW5D-CRIT",
+      "id": "2026-12-31-POOL-FLOW5D-CRIT",
       "level": "CRITICAL",
       "category": "5日资金共振",
       "code": "POOL",
       "name": "国家队核心宽基池",
-      "title": "近5日宽基池持续重仓扫货，累计净申赎 +404.4 亿元",
-      "detail": "近5个交易日核心宽基池累计资金净变动 +404.36 亿元，预计国家队5日净增减约 +271.73 亿元。",
+      "title": "近5日宽基池持续重仓扫货，累计净申赎 +376.8 亿元",
+      "detail": "近5个交易日核心宽基池累计资金净变动 +376.83 亿元，预计国家队5日净增减约 +261.14 亿元。",
       "metrics": {
-        "pool_flow_5d_yi": 404.36
+        "pool_flow_5d_yi": 376.83
       }
     },
     {
-      "id": "2026-12-30-159915-FLOW5D-CRIT",
+      "id": "2026-12-31-159915-FLOW5D-CRIT",
       "level": "CRITICAL",
       "category": "5日趋势异动",
       "code": "159915",
       "name": "易方达创业板ETF",
-      "title": "易方达创业板ETF(159915) 5日重磅扫货 +117.3 亿元（5日份额 +8.31%）",
-      "detail": "近5日份额净变动 +52.68 亿份，5日涨跌幅 -1.38%，5日累计成交 430.4 亿元，预计国家队5日净变动约 +66.3 亿元。",
+      "title": "易方达创业板ETF(159915) 5日重磅扫货 +95.6 亿元（5日份额 +6.68%）",
+      "detail": "近5日份额净变动 +43.01 亿份，5日涨跌幅 -1.15%，5日累计成交 390.4 亿元，预计国家队5日净变动约 +54.0 亿元。",
       "metrics": {
-        "net_flow_5d_yi": 117.35,
-        "share_change_5d_pct": 8.31
+        "net_flow_5d_yi": 95.64,
+        "share_change_5d_pct": 6.68
       }
     },
     {
-      "id": "2026-12-30-588080-FLOW5D-CRIT",
+      "id": "2026-12-31-588080-FLOW5D-CRIT",
       "level": "CRITICAL",
       "category": "5日趋势异动",
       "code": "588080",
       "name": "易方达科创50ETF",
       "title": "易方达科创50ETF(588080) 5日重磅扫货 +76.1 亿元（5日份额 +7.45%）",
-      "detail": "近5日份额净变动 +58.98 亿份，5日涨跌幅 -1.97%，5日累计成交 224.2 亿元，预计国家队5日净变动约 +45.3 亿元。",
+      "detail": "近5日份额净变动 +58.98 亿份，5日涨跌幅 -2.71%，5日累计成交 128.7 亿元，预计国家队5日净变动约 +45.3 亿元。",
       "metrics": {
         "net_flow_5d_yi": 76.1,
         "share_change_5d_pct": 7.45
       }
     },
     {
-      "id": "2026-12-30-510330-FLOW5D-CRIT",
+      "id": "2026-12-31-510330-FLOW5D-CRIT",
       "level": "CRITICAL",
       "category": "5日趋势异动",
       "code": "510330",
       "name": "华夏沪深300ETF",
       "title": "华夏沪深300ETF(510330) 5日重磅扫货 +72.1 亿元（5日份额 +7.42%）",
-      "detail": "近5日份额净变动 +17.37 亿份，5日涨跌幅 +0.62%，5日累计成交 108.3 亿元，预计国家队5日净变动约 +59.7 亿元。",
+      "detail": "近5日份额净变动 +17.37 亿份，5日涨跌幅 +1.05%，5日累计成交 105.0 亿元，预计国家队5日净变动约 +64.9 亿元。",
       "metrics": {
         "net_flow_5d_yi": 72.1,
         "share_change_5d_pct": 7.42
       }
     },
     {
-      "id": "2026-12-30-159915-FLOW1D-CRIT",
-      "level": "CRITICAL",
-      "category": "单日申赎异动",
-      "code": "159915",
-      "name": "易方达创业板ETF",
-      "title": "易方达创业板ETF(159915) 大额净申购 +22.8 亿元（份额 +10.27亿份 / +1.52%）",
-      "detail": "份额数据日 2026-12-29：总份额变动 +10.27 亿份至 686.86 亿份，预计国家队当日归因净变动约 +7.62 亿元。",
-      "metrics": {
-        "net_flow_1d_yi": 22.75,
-        "share_change_1d_pct": 1.52
-      }
-    },
-    {
-      "id": "2026-12-30-159845-FLOW1D-CRIT",
+      "id": "2026-12-31-159845-FLOW1D-CRIT",
       "level": "CRITICAL",
       "category": "单日申赎异动",
       "code": "159845",
       "name": "华夏中证1000ETF",
-      "title": "华夏中证1000ETF(159845) 大额净申购 +15.4 亿元（份额 +6.21亿份 / +14.90%）",
-      "detail": "份额数据日 2026-12-29：总份额变动 +6.21 亿份至 47.88 亿份，预计国家队当日归因净变动约 +6.77 亿元。",
+      "title": "华夏中证1000ETF(159845) 大额净申购 +7.2 亿元（份额 +2.94亿份 / +6.54%）",
+      "detail": "份额数据日 2026-12-30：总份额变动 +2.94 亿份至 47.88 亿份，预计国家队当日归因净变动约 +5.71 亿元。",
       "metrics": {
-        "net_flow_1d_yi": 15.43,
-        "share_change_1d_pct": 14.9
+        "net_flow_1d_yi": 7.24,
+        "share_change_1d_pct": 6.54
       }
     },
     {
-      "id": "2026-12-30-159629-FLOW1D-CRIT",
+      "id": "2026-12-31-159629-FLOW1D-CRIT",
       "level": "CRITICAL",
       "category": "单日申赎异动",
       "code": "159629",
       "name": "富国中证1000ETF",
-      "title": "富国中证1000ETF(159629) 大额净申购 +7.8 亿元（份额 +3.13亿份 / +23.31%）",
-      "detail": "份额数据日 2026-12-29：总份额变动 +3.13 亿份至 16.57 亿份，预计国家队当日归因净变动约 +4.45 亿元。",
+      "title": "富国中证1000ETF(159629) 大额净申购 +6.5 亿元（份额 +2.62亿份 / +18.79%）",
+      "detail": "份额数据日 2026-12-30：总份额变动 +2.62 亿份至 16.57 亿份，预计国家队当日归因净变动约 +3.99 亿元。",
       "metrics": {
-        "net_flow_1d_yi": 7.8,
-        "share_change_1d_pct": 23.31
+        "net_flow_1d_yi": 6.48,
+        "share_change_1d_pct": 18.79
       }
     },
     {
-      "id": "2026-12-30-POOL-FLOW1D-WARN",
+      "id": "2026-12-31-FUT-BULL-RESONANCE",
       "level": "WARNING",
-      "category": "全市场共振",
+      "category": "期现多头共振",
       "code": "POOL",
-      "name": "国家队核心宽基池",
-      "title": "核心宽基池单日显著净流入 +70.3 亿元",
-      "detail": "单日合计净申赎 +70.34 亿元，全池成交额 457.9 亿元（20日量比 0.80x）。",
+      "name": "中金所四大期指 × 核心宽基池",
+      "title": "中信期指四品种净空单单日大减 -1586 手，宽基申购呈高纯度单边多头特征",
+      "detail": "期指结算日 2026-12-30：IH/IF/IC/IM 中信席位净空单合计 69,591 手（单日 -1586 手，折合空头对冲盘减少约 15.6 亿元），排除大规模期现套利水分。",
       "metrics": {
-        "pool_flow_1d_yi": 70.34
+        "total_citic_net_short_chg_1d": -1586
       }
     },
     {
-      "id": "2026-12-30-510300-FLOW5D-WARN",
+      "id": "2026-12-31-510300-FLOW5D-WARN",
       "level": "WARNING",
       "category": "5日趋势异动",
       "code": "510300",
       "name": "华泰柏瑞沪深300ETF",
       "title": "华泰柏瑞沪深300ETF(510300) 5日持续净流入 +46.8 亿元",
-      "detail": "近5日份额变动 +11.72 亿份（+1.75%），5日日均成交较20日均量 -25.3%。",
+      "detail": "近5日份额变动 +11.72 亿份（+1.75%），5日日均成交较20日均量 -38.9%。",
       "metrics": {
         "net_flow_5d_yi": 46.84
       }
     },
     {
-      "id": "2026-12-30-159845-FLOW5D-WARN",
+      "id": "2026-12-31-159845-FLOW5D-WARN",
       "level": "WARNING",
       "category": "5日趋势异动",
       "code": "159845",
       "name": "华夏中证1000ETF",
-      "title": "华夏中证1000ETF(159845) 5日持续净流入 +44.9 亿元",
-      "detail": "近5日份额变动 +18.00 亿份（+60.26%），5日日均成交较20日均量 +15.7%。",
+      "title": "华夏中证1000ETF(159845) 5日持续净流入 +37.9 亿元",
+      "detail": "近5日份额变动 +15.23 亿份（+46.66%），5日日均成交较20日均量 -10.6%。",
       "metrics": {
-        "net_flow_5d_yi": 44.92
+        "net_flow_5d_yi": 37.91
       }
     },
     {
-      "id": "2026-12-30-159629-VOL-WARN",
+      "id": "2026-12-31-159845-VOL-WARN",
       "level": "WARNING",
       "category": "成交放量",
-      "code": "159629",
-      "name": "富国中证1000ETF",
-      "title": "富国中证1000ETF(159629) 显著放量 14.2 亿元（量比 2.14x）",
-      "detail": "当日成交 14.21 亿元（20日均额 6.64 亿元），换手率 41.07%。",
+      "code": "159845",
+      "name": "华夏中证1000ETF",
+      "title": "华夏中证1000ETF(159845) 显著放量 15.1 亿元（量比 1.88x）",
+      "detail": "当日成交 15.14 亿元（20日均额 21.43 亿元），换手率 12.67%。",
       "metrics": {
-        "amount_1d_yi": 14.21,
-        "vol_ratio_20d": 2.14
+        "amount_1d_yi": 15.14,
+        "vol_ratio_20d": 1.88
       }
     },
     {
-      "id": "2026-12-30-159919-VOL-WARN",
+      "id": "2026-12-31-159915-FLOW1D-WARN",
       "level": "WARNING",
-      "category": "成交放量",
-      "code": "159919",
-      "name": "嘉实沪深300ETF",
-      "title": "嘉实沪深300ETF(159919) 显著放量 14.1 亿元（量比 1.91x）",
-      "detail": "当日成交 14.07 亿元（20日均额 7.37 亿元），换手率 1.60%。",
+      "category": "单日申赎异动",
+      "code": "159915",
+      "name": "易方达创业板ETF",
+      "title": "易方达创业板ETF(159915) 显著净申购 +9.1 亿元（份额 +0.60%）",
+      "detail": "单日份额变动 +4.11 亿份，最新预计国家队持仓市值 711.9 亿元（占比约 46.5%）。",
       "metrics": {
-        "amount_1d_yi": 14.07,
-        "vol_ratio_20d": 1.91
+        "net_flow_1d_yi": 9.09,
+        "share_change_1d_pct": 0.6
       }
     },
     {
-      "id": "2026-12-30-159629-STREAK-INFO",
+      "id": "2026-12-31-159338-FLOW1D-WARN",
+      "level": "WARNING",
+      "category": "单日申赎异动",
+      "code": "159338",
+      "name": "国泰中证A500ETF",
+      "title": "国泰中证A500ETF(159338) 显著净申购 +5.8 亿元（份额 +2.24%）",
+      "detail": "单日份额变动 +5.70 亿份，最新预计国家队持仓市值 66.4 亿元（占比约 25.0%）。",
+      "metrics": {
+        "net_flow_1d_yi": 5.79,
+        "share_change_1d_pct": 2.24
+      }
+    },
+    {
+      "id": "2026-12-31-FUT-IH-DROP",
+      "level": "INFO",
+      "category": "期指空单回补",
+      "code": "IH",
+      "name": "上证50期指",
+      "title": "上证50期指(IH) 中信席位净空单大幅回落 -1031 手（现净空 5,947 手）",
+      "detail": "对应赛道（上证50/180）空头套保压力减轻（单日折合 -8.9 亿元，近5日累计 -1041 手）。",
+      "metrics": {
+        "citic_net_short_chg_1d": -1031
+      }
+    },
+    {
+      "id": "2026-12-31-159629-STREAK-INFO",
       "level": "INFO",
       "category": "连续申赎信号",
       "code": "159629",
       "name": "富国中证1000ETF",
-      "title": "富国中证1000ETF(159629) 已连续 6 日连续净申购（5日合计 +11.3 亿元）",
-      "detail": "资金呈现连续同向操作特征，当前国家队预计持仓 18.4 亿元。",
+      "title": "富国中证1000ETF(159629) 已连续 7 日连续净申购（5日合计 +10.4 亿元）",
+      "detail": "资金呈现连续同向操作特征，当前国家队预计持仓 18.8 亿元。",
       "metrics": {
-        "streak": 6,
-        "net_flow_5d_yi": 11.29
+        "streak": 7,
+        "net_flow_5d_yi": 10.42
       }
     },
     {
-      "id": "2026-12-30-560010-STREAK-INFO",
+      "id": "2026-12-31-560010-STREAK-INFO",
       "level": "INFO",
       "category": "连续申赎信号",
       "code": "560010",
       "name": "广发中证1000ETF",
       "title": "广发中证1000ETF(560010) 已连续 4 日连续净申购（5日合计 +17.8 亿元）",
-      "detail": "资金呈现连续同向操作特征，当前国家队预计持仓 117.4 亿元。",
+      "detail": "资金呈现连续同向操作特征，当前国家队预计持仓 119.5 亿元。",
       "metrics": {
         "streak": 4,
         "net_flow_5d_yi": 17.82
       }
     },
     {
-      "id": "2026-12-30-510050-STREAK-INFO",
+      "id": "2026-12-31-510050-STREAK-INFO",
       "level": "INFO",
       "category": "连续申赎信号",
       "code": "510050",
       "name": "华夏上证50ETF",
       "title": "华夏上证50ETF(510050) 已连续 3 日连续净申购（5日合计 +9.4 亿元）",
-      "detail": "资金呈现连续同向操作特征，当前国家队预计持仓 500.9 亿元。",
+      "detail": "资金呈现连续同向操作特征，当前国家队预计持仓 501.1 亿元。",
       "metrics": {
         "streak": 3,
         "net_flow_5d_yi": 9.4
       }
     },
     {
-      "id": "2026-12-30-510500-STREAK-INFO",
+      "id": "2026-12-31-510500-STREAK-INFO",
       "level": "INFO",
       "category": "连续申赎信号",
       "code": "510500",
       "name": "南方中证500ETF",
       "title": "南方中证500ETF(510500) 已连续 3 日连续净申购（5日合计 -8.1 亿元）",
-      "detail": "资金呈现连续同向操作特征，当前国家队预计持仓 541.5 亿元。",
+      "detail": "资金呈现连续同向操作特征，当前国家队预计持仓 550.4 亿元。",
       "metrics": {
         "streak": 3,
         "net_flow_5d_yi": -8.14
@@ -513,26 +891,79 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金资管"
       ],
       "note": "国家队头号压舱石，汇金投资+汇金资管历史合计持仓占比约78%~83%",
-      "trade_date": "2026-12-30",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
       "share_data_date": "2026-12-30",
-      "has_today_official_shares": true,
-      "price": 4.032,
-      "prev_close": 3.988,
-      "change_1d_pct": 1.1,
-      "amount_1d_yi": 47.68,
-      "volume_wan_lots": 1186.74,
-      "turnover_pct": 1.74,
-      "avg_amount_5d_yi": 47.6,
-      "avg_amount_20d_yi": 63.76,
-      "vol_ratio_20d": 0.75,
-      "vol_ratio_5d": 0.96,
-      "intraday_dip_pct": -0.28,
-      "intraday_rebound_ratio": 0.89,
-      "change_5d_pct": 0.72,
-      "amount_5d_total_yi": 237.98,
-      "amount_5d_vs_20d_pct": -25.3,
+      "has_today_official_shares": false,
+      "price": 4.046,
+      "prev_close": 4.032,
+      "change_1d_pct": 0.35,
+      "amount_1d_yi": 41.04,
+      "volume_wan_lots": 1017.56,
+      "turnover_pct": 1.49,
+      "avg_amount_5d_yi": 39.11,
+      "avg_amount_20d_yi": 63.98,
+      "vol_ratio_20d": 1.71,
+      "vol_ratio_5d": 2.3,
+      "intraday_dip_pct": -0.25,
+      "intraday_rebound_ratio": 0.83,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 9.31,
+      "late_15m_amount_yi": 6.34,
+      "late_30m_ratio_pct": 19.54,
+      "late_15m_ratio_pct": 13.3,
+      "late_30m_intensity": 1.56,
+      "late_30m_return_pct": -0.07,
+      "avg_late_30m_ratio_5d_pct": 22.35,
+      "sum_late_30m_5d_yi": 34.86,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 37.44,
+          "late_30m_amount_yi": 7.14,
+          "late_15m_amount_yi": 4.66,
+          "late_30m_ratio_pct": 19.08,
+          "late_15m_ratio_pct": 12.44,
+          "late_30m_intensity": 1.53,
+          "late_30m_return_pct": -0.25
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 28.5,
+          "late_30m_amount_yi": 5.56,
+          "late_15m_amount_yi": 3.87,
+          "late_30m_ratio_pct": 19.51,
+          "late_15m_ratio_pct": 13.57,
+          "late_30m_intensity": 1.56,
+          "late_30m_return_pct": -0.15
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 41.07,
+          "late_30m_amount_yi": 12.85,
+          "late_15m_amount_yi": 10.56,
+          "late_30m_ratio_pct": 31.28,
+          "late_15m_ratio_pct": 25.71,
+          "late_30m_intensity": 2.5,
+          "late_30m_return_pct": -0.13
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 47.68,
+          "late_30m_amount_yi": 9.31,
+          "late_15m_amount_yi": 6.34,
+          "late_30m_ratio_pct": 19.54,
+          "late_15m_ratio_pct": 13.3,
+          "late_30m_intensity": 1.56,
+          "late_30m_return_pct": -0.07
+        }
+      ],
+      "change_5d_pct": 1.0,
+      "amount_5d_total_yi": 195.56,
+      "amount_5d_vs_20d_pct": -38.9,
       "latest_shares_yi": 682.41,
-      "total_aum_yi": 2751.48,
+      "total_aum_yi": 2761.04,
       "share_change_1d_yi": 0.91,
       "share_change_1d_pct": 0.13,
       "net_flow_1d_yi": 3.67,
@@ -547,31 +978,31 @@ window.__ETF_DASHBOARD_DATA__ = {
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 72.6,
       "nt_est_shares_yi": 495.35,
-      "nt_est_value_yi": 1997.23,
+      "nt_est_value_yi": 2004.17,
       "nt_est_value_range_yi": [
-        1757.6,
-        2236.9
+        1763.7,
+        2244.7
       ],
-      "nt_est_flow_1d_yi": 1.92,
-      "nt_est_flow_5d_yi": 38.68,
-      "nt_activity_score": 15,
+      "nt_est_flow_1d_yi": 3.3,
+      "nt_est_flow_5d_yi": 42.16,
+      "linked_futures": "IF",
+      "futures_citic_ns_chg_1d": -147,
+      "futures_citic_ns_chg_5d": -1564,
+      "arb_offset_ratio_pct": 0.0,
+      "nt_purity_pct": 100.0,
+      "nt_purity_tag": "高纯度单边多头",
+      "nt_activity_score": 40,
       "nt_action_tag": "稳步净流入",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 4.129,
-          "amount_yi": 24.55,
-          "shares_yi": 557.31,
-          "share_delta_yi": 1.07,
-          "net_flow_yi": 4.42
-        },
         {
           "date": "2026-12-04",
           "close": 4.08,
           "amount_yi": 159.61,
           "shares_yi": 579.34,
           "share_delta_yi": 22.03,
-          "net_flow_yi": 89.89
+          "net_flow_yi": 89.89,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -579,7 +1010,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 97.02,
           "shares_yi": 596.71,
           "share_delta_yi": 17.37,
-          "net_flow_yi": 70.57
+          "net_flow_yi": 70.57,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -587,7 +1020,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 34.99,
           "shares_yi": 594.54,
           "share_delta_yi": -2.18,
-          "net_flow_yi": -8.9
+          "net_flow_yi": -8.9,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -595,7 +1030,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 21.02,
           "shares_yi": 593.46,
           "share_delta_yi": -1.07,
-          "net_flow_yi": -4.36
+          "net_flow_yi": -4.36,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -603,7 +1040,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 33.98,
           "shares_yi": 594.47,
           "share_delta_yi": 1.01,
-          "net_flow_yi": 4.13
+          "net_flow_yi": 4.13,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -611,7 +1050,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 44.52,
           "shares_yi": 597.76,
           "share_delta_yi": 3.28,
-          "net_flow_yi": 13.36
+          "net_flow_yi": 13.36,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -619,7 +1060,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 35.75,
           "shares_yi": 598.11,
           "share_delta_yi": 0.35,
-          "net_flow_yi": 1.43
+          "net_flow_yi": 1.43,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -627,7 +1070,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 36.41,
           "shares_yi": 599.32,
           "share_delta_yi": 1.22,
-          "net_flow_yi": 4.94
+          "net_flow_yi": 4.94,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -635,7 +1080,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 39.17,
           "shares_yi": 600.37,
           "share_delta_yi": 1.04,
-          "net_flow_yi": 4.25
+          "net_flow_yi": 4.25,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -643,7 +1090,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 66.93,
           "shares_yi": 607.22,
           "share_delta_yi": 6.85,
-          "net_flow_yi": 27.87
+          "net_flow_yi": 27.87,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -651,7 +1100,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 147.41,
           "shares_yi": 634.9,
           "share_delta_yi": 27.68,
-          "net_flow_yi": 112.9
+          "net_flow_yi": 112.9,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -659,7 +1110,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 46.2,
           "shares_yi": 642.87,
           "share_delta_yi": 7.97,
-          "net_flow_yi": 32.38
+          "net_flow_yi": 32.38,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -667,7 +1120,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 195.95,
           "shares_yi": 673.34,
           "share_delta_yi": 30.47,
-          "net_flow_yi": 122.87
+          "net_flow_yi": 122.87,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -675,7 +1130,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 58.3,
           "shares_yi": 670.69,
           "share_delta_yi": -2.65,
-          "net_flow_yi": -10.59
+          "net_flow_yi": -10.59,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -683,7 +1140,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 83.34,
           "shares_yi": 678.03,
           "share_delta_yi": 7.34,
-          "net_flow_yi": 29.38
+          "net_flow_yi": 29.38,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -691,7 +1150,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 37.42,
           "shares_yi": 681.47,
           "share_delta_yi": 3.44,
-          "net_flow_yi": 13.68
+          "net_flow_yi": 13.68,
+          "late_30m_ratio_pct": 19.08,
+          "late_30m_amount_yi": 7.14
         },
         {
           "date": "2026-12-28",
@@ -699,7 +1160,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 28.49,
           "shares_yi": 683.86,
           "share_delta_yi": 2.39,
-          "net_flow_yi": 9.51
+          "net_flow_yi": 9.51,
+          "late_30m_ratio_pct": 19.51,
+          "late_30m_amount_yi": 5.56
         },
         {
           "date": "2026-12-29",
@@ -707,15 +1170,29 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 41.05,
           "shares_yi": 681.5,
           "share_delta_yi": -2.36,
-          "net_flow_yi": -9.4
+          "net_flow_yi": -9.4,
+          "late_30m_ratio_pct": 31.28,
+          "late_30m_amount_yi": 12.85
         },
         {
           "date": "2026-12-30",
           "close": 4.032,
-          "amount_yi": 47.68,
+          "amount_yi": 47.56,
           "shares_yi": 682.41,
           "share_delta_yi": 0.91,
-          "net_flow_yi": 3.67
+          "net_flow_yi": 3.67,
+          "late_30m_ratio_pct": 19.54,
+          "late_30m_amount_yi": 9.31
+        },
+        {
+          "date": "2026-12-31",
+          "close": 4.046,
+          "amount_yi": 41.04,
+          "shares_yi": 682.41,
+          "share_delta_yi": 0.0,
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -730,26 +1207,79 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金资管"
       ],
       "note": "汇金前二大重仓宽基，承担大盘蓝筹主力稳市职能",
-      "trade_date": "2026-12-30",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
       "share_data_date": "2026-12-30",
-      "has_today_official_shares": true,
-      "price": 3.917,
-      "prev_close": 3.875,
-      "change_1d_pct": 1.08,
-      "amount_1d_yi": 13.58,
-      "volume_wan_lots": 347.89,
-      "turnover_pct": 0.92,
-      "avg_amount_5d_yi": 12.74,
-      "avg_amount_20d_yi": 21.33,
-      "vol_ratio_20d": 0.64,
-      "vol_ratio_5d": 0.32,
-      "intraday_dip_pct": -0.21,
-      "intraday_rebound_ratio": 0.85,
-      "change_5d_pct": 0.64,
-      "amount_5d_total_yi": 63.72,
-      "amount_5d_vs_20d_pct": -40.3,
+      "has_today_official_shares": false,
+      "price": 3.933,
+      "prev_close": 3.917,
+      "change_1d_pct": 0.41,
+      "amount_1d_yi": 4.2,
+      "volume_wan_lots": 107.0,
+      "turnover_pct": 0.28,
+      "avg_amount_5d_yi": 11.84,
+      "avg_amount_20d_yi": 20.48,
+      "vol_ratio_20d": 0.55,
+      "vol_ratio_5d": 0.88,
+      "intraday_dip_pct": -0.23,
+      "intraday_rebound_ratio": 0.89,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 1.22,
+      "late_15m_amount_yi": 0.64,
+      "late_30m_ratio_pct": 9.01,
+      "late_15m_ratio_pct": 4.7,
+      "late_30m_intensity": 0.72,
+      "late_30m_return_pct": -0.1,
+      "avg_late_30m_ratio_5d_pct": 13.88,
+      "sum_late_30m_5d_yi": 5.94,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 10.94,
+          "late_30m_amount_yi": 1.74,
+          "late_15m_amount_yi": 0.88,
+          "late_30m_ratio_pct": 15.92,
+          "late_15m_ratio_pct": 8.02,
+          "late_30m_intensity": 1.27,
+          "late_30m_return_pct": -0.18
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 22.83,
+          "late_30m_amount_yi": 0.93,
+          "late_15m_amount_yi": 0.6,
+          "late_30m_ratio_pct": 4.08,
+          "late_15m_ratio_pct": 2.61,
+          "late_30m_intensity": 0.33,
+          "late_30m_return_pct": -0.13
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 7.72,
+          "late_30m_amount_yi": 2.05,
+          "late_15m_amount_yi": 1.55,
+          "late_30m_ratio_pct": 26.53,
+          "late_15m_ratio_pct": 20.09,
+          "late_30m_intensity": 2.12,
+          "late_30m_return_pct": -0.13
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 13.58,
+          "late_30m_amount_yi": 1.22,
+          "late_15m_amount_yi": 0.64,
+          "late_30m_ratio_pct": 9.01,
+          "late_15m_ratio_pct": 4.7,
+          "late_30m_intensity": 0.72,
+          "late_30m_return_pct": -0.1
+        }
+      ],
+      "change_5d_pct": 1.16,
+      "amount_5d_total_yi": 59.21,
+      "amount_5d_vs_20d_pct": -42.2,
       "latest_shares_yi": 378.5,
-      "total_aum_yi": 1482.59,
+      "total_aum_yi": 1488.65,
       "share_change_1d_yi": 0.18,
       "share_change_1d_pct": 0.05,
       "net_flow_1d_yi": 0.71,
@@ -764,31 +1294,31 @@ window.__ETF_DASHBOARD_DATA__ = {
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 76.5,
       "nt_est_shares_yi": 289.55,
-      "nt_est_value_yi": 1134.18,
+      "nt_est_value_yi": 1138.81,
       "nt_est_value_range_yi": [
-        998.1,
-        1270.3
+        1002.2,
+        1275.5
       ],
       "nt_est_flow_1d_yi": 0.39,
-      "nt_est_flow_5d_yi": 14.76,
-      "nt_activity_score": 5,
+      "nt_est_flow_5d_yi": 15.63,
+      "linked_futures": "IF",
+      "futures_citic_ns_chg_1d": -147,
+      "futures_citic_ns_chg_5d": -1564,
+      "arb_offset_ratio_pct": 0.0,
+      "nt_purity_pct": 100.0,
+      "nt_purity_tag": "高纯度单边多头",
+      "nt_activity_score": 11,
       "nt_action_tag": "稳步净流入",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 4.011,
-          "amount_yi": 6.38,
-          "shares_yi": 320.15,
-          "share_delta_yi": 0.17,
-          "net_flow_yi": 0.69
-        },
         {
           "date": "2026-12-04",
           "close": 3.974,
           "amount_yi": 75.51,
           "shares_yi": 336.79,
           "share_delta_yi": 16.63,
-          "net_flow_yi": 66.1
+          "net_flow_yi": 66.1,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -796,7 +1326,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.33,
           "shares_yi": 337.52,
           "share_delta_yi": 0.74,
-          "net_flow_yi": 2.91
+          "net_flow_yi": 2.91,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -804,7 +1336,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 13.03,
           "shares_yi": 335.95,
           "share_delta_yi": -1.57,
-          "net_flow_yi": -6.26
+          "net_flow_yi": -6.26,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -812,7 +1346,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.98,
           "shares_yi": 335.49,
           "share_delta_yi": -0.46,
-          "net_flow_yi": -1.81
+          "net_flow_yi": -1.81,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -820,7 +1356,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 8.13,
           "shares_yi": 335.63,
           "share_delta_yi": 0.13,
-          "net_flow_yi": 0.54
+          "net_flow_yi": 0.54,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -828,7 +1366,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 9.12,
           "shares_yi": 335.7,
           "share_delta_yi": 0.07,
-          "net_flow_yi": 0.28
+          "net_flow_yi": 0.28,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -836,7 +1376,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.02,
           "shares_yi": 335.83,
           "share_delta_yi": 0.13,
-          "net_flow_yi": 0.53
+          "net_flow_yi": 0.53,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -844,7 +1386,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 8.0,
           "shares_yi": 335.99,
           "share_delta_yi": 0.16,
-          "net_flow_yi": 0.64
+          "net_flow_yi": 0.64,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -852,7 +1396,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 10.35,
           "shares_yi": 337.13,
           "share_delta_yi": 1.13,
-          "net_flow_yi": 4.49
+          "net_flow_yi": 4.49,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -860,7 +1406,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 8.28,
           "shares_yi": 337.02,
           "share_delta_yi": -0.11,
-          "net_flow_yi": -0.43
+          "net_flow_yi": -0.43,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -868,7 +1416,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 11.03,
           "shares_yi": 336.13,
           "share_delta_yi": -0.89,
-          "net_flow_yi": -3.52
+          "net_flow_yi": -3.52,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -876,7 +1426,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.39,
           "shares_yi": 336.97,
           "share_delta_yi": 0.84,
-          "net_flow_yi": 3.31
+          "net_flow_yi": 3.31,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -884,7 +1436,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 10.65,
           "shares_yi": 336.58,
           "share_delta_yi": -0.39,
-          "net_flow_yi": -1.52
+          "net_flow_yi": -1.52,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -892,7 +1446,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 162.67,
           "shares_yi": 374.01,
           "share_delta_yi": 37.43,
-          "net_flow_yi": 145.68
+          "net_flow_yi": 145.68,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -900,7 +1456,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 8.68,
           "shares_yi": 374.64,
           "share_delta_yi": 0.63,
-          "net_flow_yi": 2.45
+          "net_flow_yi": 2.45,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -908,7 +1466,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 10.94,
           "shares_yi": 374.66,
           "share_delta_yi": 0.02,
-          "net_flow_yi": 0.07
+          "net_flow_yi": 0.07,
+          "late_30m_ratio_pct": 15.92,
+          "late_30m_amount_yi": 1.74
         },
         {
           "date": "2026-12-28",
@@ -916,7 +1476,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 22.81,
           "shares_yi": 378.47,
           "share_delta_yi": 3.81,
-          "net_flow_yi": 14.7
+          "net_flow_yi": 14.7,
+          "late_30m_ratio_pct": 4.08,
+          "late_30m_amount_yi": 0.93
         },
         {
           "date": "2026-12-29",
@@ -924,15 +1486,29 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.71,
           "shares_yi": 378.32,
           "share_delta_yi": -0.14,
-          "net_flow_yi": -0.56
+          "net_flow_yi": -0.56,
+          "late_30m_ratio_pct": 26.53,
+          "late_30m_amount_yi": 2.05
         },
         {
           "date": "2026-12-30",
           "close": 3.917,
-          "amount_yi": 13.58,
+          "amount_yi": 13.55,
           "shares_yi": 378.5,
           "share_delta_yi": 0.18,
-          "net_flow_yi": 0.71
+          "net_flow_yi": 0.71,
+          "late_30m_ratio_pct": 9.01,
+          "late_30m_amount_yi": 1.22
+        },
+        {
+          "date": "2026-12-31",
+          "close": 3.933,
+          "amount_yi": 4.2,
+          "shares_yi": 378.5,
+          "share_delta_yi": 0.0,
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -947,26 +1523,79 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金资管"
       ],
       "note": "汇金系高占比持有品种，机构持仓集中度极高",
-      "trade_date": "2026-12-30",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
       "share_data_date": "2026-12-30",
-      "has_today_official_shares": true,
-      "price": 4.202,
-      "prev_close": 4.159,
-      "change_1d_pct": 1.03,
-      "amount_1d_yi": 6.26,
-      "volume_wan_lots": 149.3,
-      "turnover_pct": 0.59,
-      "avg_amount_5d_yi": 21.66,
-      "avg_amount_20d_yi": 8.36,
+      "has_today_official_shares": false,
+      "price": 4.218,
+      "prev_close": 4.202,
+      "change_1d_pct": 0.38,
+      "amount_1d_yi": 2.36,
+      "volume_wan_lots": 56.21,
+      "turnover_pct": 0.22,
+      "avg_amount_5d_yi": 20.99,
+      "avg_amount_20d_yi": 8.39,
       "vol_ratio_20d": 0.75,
       "vol_ratio_5d": 0.29,
-      "intraday_dip_pct": -0.34,
-      "intraday_rebound_ratio": 0.83,
-      "change_5d_pct": 0.62,
-      "amount_5d_total_yi": 108.31,
-      "amount_5d_vs_20d_pct": 159.2,
+      "intraday_dip_pct": -0.21,
+      "intraday_rebound_ratio": 0.81,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 1.92,
+      "late_15m_amount_yi": 0.93,
+      "late_30m_ratio_pct": 30.62,
+      "late_15m_ratio_pct": 14.9,
+      "late_30m_intensity": 2.45,
+      "late_30m_return_pct": -0.12,
+      "avg_late_30m_ratio_5d_pct": 34.35,
+      "sum_late_30m_5d_yi": 70.12,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 83.54,
+          "late_30m_amount_yi": 66.21,
+          "late_15m_amount_yi": 33.33,
+          "late_30m_ratio_pct": 79.25,
+          "late_15m_ratio_pct": 39.9,
+          "late_30m_intensity": 6.34,
+          "late_30m_return_pct": -0.31
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 5.22,
+          "late_30m_amount_yi": 0.21,
+          "late_15m_amount_yi": 0.12,
+          "late_30m_ratio_pct": 4.0,
+          "late_15m_ratio_pct": 2.25,
+          "late_30m_intensity": 0.32,
+          "late_30m_return_pct": -0.14
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 7.57,
+          "late_30m_amount_yi": 1.78,
+          "late_15m_amount_yi": 0.87,
+          "late_30m_ratio_pct": 23.53,
+          "late_15m_ratio_pct": 11.52,
+          "late_30m_intensity": 1.88,
+          "late_30m_return_pct": -0.12
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 6.26,
+          "late_30m_amount_yi": 1.92,
+          "late_15m_amount_yi": 0.93,
+          "late_30m_ratio_pct": 30.62,
+          "late_15m_ratio_pct": 14.9,
+          "late_30m_intensity": 2.45,
+          "late_30m_return_pct": -0.12
+        }
+      ],
+      "change_5d_pct": 1.05,
+      "amount_5d_total_yi": 104.97,
+      "amount_5d_vs_20d_pct": 150.3,
       "latest_shares_yi": 251.48,
-      "total_aum_yi": 1056.72,
+      "total_aum_yi": 1060.74,
       "share_change_1d_yi": 0.05,
       "share_change_1d_pct": 0.02,
       "net_flow_1d_yi": 0.23,
@@ -981,31 +1610,31 @@ window.__ETF_DASHBOARD_DATA__ = {
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 72.8,
       "nt_est_shares_yi": 182.97,
-      "nt_est_value_yi": 768.85,
+      "nt_est_value_yi": 771.78,
       "nt_est_value_range_yi": [
-        676.6,
-        861.1
+        679.2,
+        864.4
       ],
       "nt_est_flow_1d_yi": 0.12,
-      "nt_est_flow_5d_yi": 59.67,
-      "nt_activity_score": 19,
+      "nt_est_flow_5d_yi": 64.89,
+      "linked_futures": "IF",
+      "futures_citic_ns_chg_1d": -147,
+      "futures_citic_ns_chg_5d": -1564,
+      "arb_offset_ratio_pct": 0.0,
+      "nt_purity_pct": 100.0,
+      "nt_purity_tag": "高纯度单边多头",
+      "nt_activity_score": 44,
       "nt_action_tag": "稳步净流入",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 4.305,
-          "amount_yi": 5.01,
-          "shares_yi": 234.78,
-          "share_delta_yi": -0.38,
-          "net_flow_yi": -1.63
-        },
         {
           "date": "2026-12-04",
           "close": 4.257,
           "amount_yi": 4.31,
           "shares_yi": 234.43,
           "share_delta_yi": -0.34,
-          "net_flow_yi": -1.46
+          "net_flow_yi": -1.46,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -1013,7 +1642,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.17,
           "shares_yi": 234.61,
           "share_delta_yi": 0.17,
-          "net_flow_yi": 0.72
+          "net_flow_yi": 0.72,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -1021,7 +1652,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.2,
           "shares_yi": 234.75,
           "share_delta_yi": 0.14,
-          "net_flow_yi": 0.61
+          "net_flow_yi": 0.61,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -1029,7 +1662,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 2.63,
           "shares_yi": 234.56,
           "share_delta_yi": -0.19,
-          "net_flow_yi": -0.8
+          "net_flow_yi": -0.8,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -1037,7 +1672,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.3,
           "shares_yi": 234.68,
           "share_delta_yi": 0.12,
-          "net_flow_yi": 0.5
+          "net_flow_yi": 0.5,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -1045,7 +1682,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.88,
           "shares_yi": 234.69,
           "share_delta_yi": 0.01,
-          "net_flow_yi": 0.04
+          "net_flow_yi": 0.04,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -1053,7 +1692,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.97,
           "shares_yi": 234.79,
           "share_delta_yi": 0.1,
-          "net_flow_yi": 0.42
+          "net_flow_yi": 0.42,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -1061,7 +1702,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 2.82,
           "shares_yi": 234.7,
           "share_delta_yi": -0.08,
-          "net_flow_yi": -0.34
+          "net_flow_yi": -0.34,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -1069,7 +1712,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.81,
           "shares_yi": 234.55,
           "share_delta_yi": -0.15,
-          "net_flow_yi": -0.65
+          "net_flow_yi": -0.65,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -1077,7 +1722,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.96,
           "shares_yi": 234.44,
           "share_delta_yi": -0.11,
-          "net_flow_yi": -0.46
+          "net_flow_yi": -0.46,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -1085,7 +1732,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.41,
           "shares_yi": 234.05,
           "share_delta_yi": -0.4,
-          "net_flow_yi": -1.68
+          "net_flow_yi": -1.68,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -1093,7 +1742,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.02,
           "shares_yi": 234.19,
           "share_delta_yi": 0.14,
-          "net_flow_yi": 0.61
+          "net_flow_yi": 0.61,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -1101,7 +1752,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.51,
           "shares_yi": 234.13,
           "share_delta_yi": -0.06,
-          "net_flow_yi": -0.26
+          "net_flow_yi": -0.26,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -1109,7 +1762,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.48,
           "shares_yi": 234.11,
           "share_delta_yi": -0.02,
-          "net_flow_yi": -0.08
+          "net_flow_yi": -0.08,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -1117,7 +1772,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.68,
           "shares_yi": 233.95,
           "share_delta_yi": -0.16,
-          "net_flow_yi": -0.68
+          "net_flow_yi": -0.68,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -1125,7 +1782,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 83.58,
           "shares_yi": 252.23,
           "share_delta_yi": 18.28,
-          "net_flow_yi": 75.88
+          "net_flow_yi": 75.88,
+          "late_30m_ratio_pct": 79.25,
+          "late_30m_amount_yi": 66.21
         },
         {
           "date": "2026-12-28",
@@ -1133,7 +1792,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.22,
           "shares_yi": 251.98,
           "share_delta_yi": -0.24,
-          "net_flow_yi": -1.01
+          "net_flow_yi": -1.01,
+          "late_30m_ratio_pct": 4.0,
+          "late_30m_amount_yi": 0.21
         },
         {
           "date": "2026-12-29",
@@ -1141,15 +1802,29 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.57,
           "shares_yi": 251.43,
           "share_delta_yi": -0.56,
-          "net_flow_yi": -2.32
+          "net_flow_yi": -2.32,
+          "late_30m_ratio_pct": 23.53,
+          "late_30m_amount_yi": 1.78
         },
         {
           "date": "2026-12-30",
           "close": 4.202,
-          "amount_yi": 6.26,
+          "amount_yi": 6.24,
           "shares_yi": 251.48,
           "share_delta_yi": 0.05,
-          "net_flow_yi": 0.23
+          "net_flow_yi": 0.23,
+          "late_30m_ratio_pct": 30.62,
+          "late_30m_amount_yi": 1.92
+        },
+        {
+          "date": "2026-12-31",
+          "close": 4.218,
+          "amount_yi": 2.36,
+          "shares_yi": 251.48,
+          "share_delta_yi": 0.0,
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -1164,65 +1839,118 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金资管"
       ],
       "note": "深市沪深300核心载体，汇金系长期重仓超70%",
-      "trade_date": "2026-12-30",
-      "share_data_date": "2026-12-29",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
+      "share_data_date": "2026-12-30",
       "has_today_official_shares": false,
-      "price": 4.151,
-      "prev_close": 4.112,
-      "change_1d_pct": 0.95,
-      "amount_1d_yi": 14.07,
-      "volume_wan_lots": 340.04,
-      "turnover_pct": 1.6,
-      "avg_amount_5d_yi": 9.64,
-      "avg_amount_20d_yi": 7.37,
-      "vol_ratio_20d": 1.91,
-      "vol_ratio_5d": 1.57,
-      "intraday_dip_pct": -0.27,
-      "intraday_rebound_ratio": 0.79,
-      "change_5d_pct": -0.74,
-      "amount_5d_total_yi": 48.21,
-      "amount_5d_vs_20d_pct": 30.8,
+      "price": 4.171,
+      "prev_close": 4.151,
+      "change_1d_pct": 0.48,
+      "amount_1d_yi": 5.59,
+      "volume_wan_lots": 134.47,
+      "turnover_pct": 0.63,
+      "avg_amount_5d_yi": 9.24,
+      "avg_amount_20d_yi": 7.66,
+      "vol_ratio_20d": 1.95,
+      "vol_ratio_5d": 1.55,
+      "intraday_dip_pct": -0.12,
+      "intraday_rebound_ratio": 0.86,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 1.18,
+      "late_15m_amount_yi": 0.46,
+      "late_30m_ratio_pct": 8.38,
+      "late_15m_ratio_pct": 3.26,
+      "late_30m_intensity": 0.67,
+      "late_30m_return_pct": -0.22,
+      "avg_late_30m_ratio_5d_pct": 18.93,
+      "sum_late_30m_5d_yi": 7.29,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 9.91,
+          "late_30m_amount_yi": 1.97,
+          "late_15m_amount_yi": 0.46,
+          "late_30m_ratio_pct": 19.88,
+          "late_15m_ratio_pct": 4.6,
+          "late_30m_intensity": 1.59,
+          "late_30m_return_pct": -0.07
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 7.3,
+          "late_30m_amount_yi": 1.06,
+          "late_15m_amount_yi": 0.48,
+          "late_30m_ratio_pct": 14.56,
+          "late_15m_ratio_pct": 6.61,
+          "late_30m_intensity": 1.17,
+          "late_30m_return_pct": -0.1
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 9.37,
+          "late_30m_amount_yi": 3.08,
+          "late_15m_amount_yi": 2.54,
+          "late_30m_ratio_pct": 32.88,
+          "late_15m_ratio_pct": 27.13,
+          "late_30m_intensity": 2.63,
+          "late_30m_return_pct": -0.1
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 14.07,
+          "late_30m_amount_yi": 1.18,
+          "late_15m_amount_yi": 0.46,
+          "late_30m_ratio_pct": 8.38,
+          "late_15m_ratio_pct": 3.26,
+          "late_30m_intensity": 0.67,
+          "late_30m_return_pct": -0.22
+        }
+      ],
+      "change_5d_pct": -0.14,
+      "amount_5d_total_yi": 46.2,
+      "amount_5d_vs_20d_pct": 20.7,
       "latest_shares_yi": 214.35,
-      "total_aum_yi": 889.75,
-      "share_change_1d_yi": 1.37,
-      "share_change_1d_pct": 0.64,
-      "net_flow_1d_yi": 5.62,
-      "share_change_5d_yi": 1.11,
-      "share_change_5d_pct": 0.52,
-      "net_flow_5d_yi": 4.54,
+      "total_aum_yi": 894.04,
+      "share_change_1d_yi": 1.2,
+      "share_change_1d_pct": 0.56,
+      "net_flow_1d_yi": 4.97,
+      "share_change_5d_yi": 1.16,
+      "share_change_5d_pct": 0.54,
+      "net_flow_5d_yi": 4.8,
       "share_change_20d_yi": 0.43,
-      "net_flow_20d_yi": 1.68,
-      "consecutive_flow_days": 2,
+      "net_flow_20d_yi": 1.73,
+      "consecutive_flow_days": 3,
       "baseline_nt_ratio_pct": 71.0,
       "disclosed_inst_ratio_pct": 88.7,
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 71.0,
       "nt_est_shares_yi": 152.19,
-      "nt_est_value_yi": 631.72,
+      "nt_est_value_yi": 634.77,
       "nt_est_value_range_yi": [
-        555.9,
-        707.5
+        558.6,
+        710.9
       ],
-      "nt_est_flow_1d_yi": 4.67,
-      "nt_est_flow_5d_yi": 2.32,
-      "nt_activity_score": 41,
+      "nt_est_flow_1d_yi": 4.46,
+      "nt_est_flow_5d_yi": 2.45,
+      "linked_futures": "IF",
+      "futures_citic_ns_chg_1d": -147,
+      "futures_citic_ns_chg_5d": -1564,
+      "arb_offset_ratio_pct": 0.0,
+      "nt_purity_pct": 100.0,
+      "nt_purity_tag": "高纯度单边多头",
+      "nt_activity_score": 42,
       "nt_action_tag": "稳步净流入",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 4.313,
-          "amount_yi": 7.66,
-          "shares_yi": 213.92,
-          "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
-        },
         {
           "date": "2026-12-04",
           "close": 4.26,
           "amount_yi": 7.54,
           "shares_yi": 213.92,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -1230,7 +1958,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.7,
           "shares_yi": 213.92,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -1238,7 +1968,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 6.08,
           "shares_yi": 213.92,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -1246,7 +1978,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.57,
           "shares_yi": 213.92,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -1254,7 +1988,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 6.26,
           "shares_yi": 213.92,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -1262,7 +1998,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.16,
           "shares_yi": 213.92,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -1270,7 +2008,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.9,
           "shares_yi": 213.92,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -1278,7 +2018,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 6.01,
           "shares_yi": 213.92,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -1286,7 +2028,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.58,
           "shares_yi": 213.92,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -1294,7 +2038,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.67,
           "shares_yi": 213.92,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -1302,7 +2048,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 8.19,
           "shares_yi": 213.92,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -1310,7 +2058,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 6.16,
           "shares_yi": 213.92,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -1318,7 +2068,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.88,
           "shares_yi": 213.24,
           "share_delta_yi": -0.68,
-          "net_flow_yi": -2.86
+          "net_flow_yi": -2.86,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -1326,7 +2078,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 10.59,
           "shares_yi": 213.19,
           "share_delta_yi": -0.05,
-          "net_flow_yi": -0.21
+          "net_flow_yi": -0.21,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -1334,7 +2088,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.57,
           "shares_yi": 213.05,
           "share_delta_yi": -0.14,
-          "net_flow_yi": -0.58
+          "net_flow_yi": -0.58,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -1342,7 +2098,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 9.91,
           "shares_yi": 212.96,
           "share_delta_yi": -0.09,
-          "net_flow_yi": -0.37
+          "net_flow_yi": -0.37,
+          "late_30m_ratio_pct": 19.88,
+          "late_30m_amount_yi": 1.97
         },
         {
           "date": "2026-12-28",
@@ -1350,23 +2108,39 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.3,
           "shares_yi": 212.98,
           "share_delta_yi": 0.02,
-          "net_flow_yi": 0.08
+          "net_flow_yi": 0.08,
+          "late_30m_ratio_pct": 14.56,
+          "late_30m_amount_yi": 1.06
         },
         {
           "date": "2026-12-29",
           "close": 4.112,
           "amount_yi": 9.36,
-          "shares_yi": 214.35,
-          "share_delta_yi": 1.37,
-          "net_flow_yi": 5.62
+          "shares_yi": 213.15,
+          "share_delta_yi": 0.17,
+          "net_flow_yi": 0.7,
+          "late_30m_ratio_pct": 32.88,
+          "late_30m_amount_yi": 3.08
         },
         {
           "date": "2026-12-30",
           "close": 4.151,
-          "amount_yi": 14.07,
+          "amount_yi": 14.04,
+          "shares_yi": 214.35,
+          "share_delta_yi": 1.2,
+          "net_flow_yi": 4.97,
+          "late_30m_ratio_pct": 8.38,
+          "late_30m_amount_yi": 1.18
+        },
+        {
+          "date": "2026-12-31",
+          "close": 4.171,
+          "amount_yi": 5.59,
           "shares_yi": 214.35,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -1381,26 +2155,79 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金资管"
       ],
       "note": "金融与超大盘权重护盘核心工具，汇金前五大重仓",
-      "trade_date": "2026-12-30",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
       "share_data_date": "2026-12-30",
-      "has_today_official_shares": true,
-      "price": 2.876,
-      "prev_close": 2.833,
-      "change_1d_pct": 1.52,
-      "amount_1d_yi": 22.22,
-      "volume_wan_lots": 777.0,
-      "turnover_pct": 2.86,
-      "avg_amount_5d_yi": 16.2,
-      "avg_amount_20d_yi": 20.11,
-      "vol_ratio_20d": 1.11,
-      "vol_ratio_5d": 1.28,
-      "intraday_dip_pct": -0.25,
-      "intraday_rebound_ratio": 0.96,
-      "change_5d_pct": 1.34,
-      "amount_5d_total_yi": 81.02,
-      "amount_5d_vs_20d_pct": -19.4,
+      "has_today_official_shares": false,
+      "price": 2.877,
+      "prev_close": 2.876,
+      "change_1d_pct": 0.03,
+      "amount_1d_yi": 6.97,
+      "volume_wan_lots": 243.03,
+      "turnover_pct": 0.89,
+      "avg_amount_5d_yi": 14.04,
+      "avg_amount_20d_yi": 20.25,
+      "vol_ratio_20d": 0.92,
+      "vol_ratio_5d": 1.15,
+      "intraday_dip_pct": -0.52,
+      "intraday_rebound_ratio": 0.89,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 4.23,
+      "late_15m_amount_yi": 3.17,
+      "late_30m_ratio_pct": 19.03,
+      "late_15m_ratio_pct": 14.28,
+      "late_30m_intensity": 1.52,
+      "late_30m_return_pct": 0.03,
+      "avg_late_30m_ratio_5d_pct": 20.52,
+      "sum_late_30m_5d_yi": 12.93,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 14.48,
+          "late_30m_amount_yi": 3.72,
+          "late_15m_amount_yi": 1.14,
+          "late_30m_ratio_pct": 25.67,
+          "late_15m_ratio_pct": 7.86,
+          "late_30m_intensity": 2.05,
+          "late_30m_return_pct": -0.21
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 13.2,
+          "late_30m_amount_yi": 2.69,
+          "late_15m_amount_yi": 1.39,
+          "late_30m_ratio_pct": 20.36,
+          "late_15m_ratio_pct": 10.54,
+          "late_30m_intensity": 1.63,
+          "late_30m_return_pct": -0.28
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 13.44,
+          "late_30m_amount_yi": 2.29,
+          "late_15m_amount_yi": 1.41,
+          "late_30m_ratio_pct": 17.02,
+          "late_15m_ratio_pct": 10.5,
+          "late_30m_intensity": 1.36,
+          "late_30m_return_pct": -0.11
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 22.22,
+          "late_30m_amount_yi": 4.23,
+          "late_15m_amount_yi": 3.17,
+          "late_30m_ratio_pct": 19.03,
+          "late_15m_ratio_pct": 14.28,
+          "late_30m_intensity": 1.52,
+          "late_30m_return_pct": 0.03
+        }
+      ],
+      "change_5d_pct": 1.66,
+      "amount_5d_total_yi": 70.2,
+      "amount_5d_vs_20d_pct": -30.7,
       "latest_shares_yi": 272.06,
-      "total_aum_yi": 782.44,
+      "total_aum_yi": 782.71,
       "share_change_1d_yi": 2.11,
       "share_change_1d_pct": 0.78,
       "net_flow_1d_yi": 6.06,
@@ -1415,31 +2242,31 @@ window.__ETF_DASHBOARD_DATA__ = {
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 64.0,
       "nt_est_shares_yi": 174.16,
-      "nt_est_value_yi": 500.9,
+      "nt_est_value_yi": 501.07,
       "nt_est_value_range_yi": [
-        440.8,
-        561.0
+        440.9,
+        561.2
       ],
-      "nt_est_flow_1d_yi": 2.79,
+      "nt_est_flow_1d_yi": 3.01,
       "nt_est_flow_5d_yi": 4.33,
-      "nt_activity_score": 27,
+      "linked_futures": "IH",
+      "futures_citic_ns_chg_1d": -1031,
+      "futures_citic_ns_chg_5d": -1041,
+      "arb_offset_ratio_pct": 0.0,
+      "nt_purity_pct": 100.0,
+      "nt_purity_tag": "高纯度单边多头",
+      "nt_activity_score": 41,
       "nt_action_tag": "稳步净流入",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 2.895,
-          "amount_yi": 16.45,
-          "shares_yi": 252.62,
-          "share_delta_yi": 2.26,
-          "net_flow_yi": 6.54
-        },
         {
           "date": "2026-12-04",
           "close": 2.891,
           "amount_yi": 38.82,
           "shares_yi": 248.89,
           "share_delta_yi": -3.73,
-          "net_flow_yi": -10.77
+          "net_flow_yi": -10.77,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -1447,7 +2274,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 18.78,
           "shares_yi": 252.13,
           "share_delta_yi": 3.24,
-          "net_flow_yi": 9.34
+          "net_flow_yi": 9.34,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -1455,7 +2284,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 24.39,
           "shares_yi": 249.22,
           "share_delta_yi": -2.92,
-          "net_flow_yi": -8.42
+          "net_flow_yi": -8.42,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -1463,7 +2294,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 13.01,
           "shares_yi": 248.53,
           "share_delta_yi": -0.68,
-          "net_flow_yi": -1.98
+          "net_flow_yi": -1.98,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -1471,7 +2304,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 17.47,
           "shares_yi": 250.49,
           "share_delta_yi": 1.96,
-          "net_flow_yi": 5.67
+          "net_flow_yi": 5.67,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -1479,7 +2314,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 21.5,
           "shares_yi": 250.76,
           "share_delta_yi": 0.26,
-          "net_flow_yi": 0.75
+          "net_flow_yi": 0.75,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -1487,7 +2324,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 11.5,
           "shares_yi": 250.07,
           "share_delta_yi": -0.68,
-          "net_flow_yi": -1.96
+          "net_flow_yi": -1.96,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -1495,7 +2334,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 11.79,
           "shares_yi": 250.06,
           "share_delta_yi": -0.01,
-          "net_flow_yi": -0.03
+          "net_flow_yi": -0.03,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -1503,7 +2344,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 11.78,
           "shares_yi": 250.07,
           "share_delta_yi": 0.01,
-          "net_flow_yi": 0.03
+          "net_flow_yi": 0.03,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -1511,7 +2354,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 11.71,
           "shares_yi": 249.76,
           "share_delta_yi": -0.31,
-          "net_flow_yi": -0.89
+          "net_flow_yi": -0.89,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -1519,7 +2364,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 22.69,
           "shares_yi": 251.92,
           "share_delta_yi": 2.16,
-          "net_flow_yi": 6.17
+          "net_flow_yi": 6.17,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -1527,7 +2374,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 17.94,
           "shares_yi": 256.34,
           "share_delta_yi": 4.43,
-          "net_flow_yi": 12.59
+          "net_flow_yi": 12.59,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -1535,7 +2384,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 58.3,
           "shares_yi": 267.08,
           "share_delta_yi": 10.74,
-          "net_flow_yi": 30.49
+          "net_flow_yi": 30.49,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -1543,7 +2394,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 27.82,
           "shares_yi": 268.76,
           "share_delta_yi": 1.68,
-          "net_flow_yi": 4.78
+          "net_flow_yi": 4.78,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -1551,7 +2404,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 17.73,
           "shares_yi": 268.32,
           "share_delta_yi": -0.44,
-          "net_flow_yi": -1.25
+          "net_flow_yi": -1.25,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -1559,7 +2414,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 14.46,
           "shares_yi": 267.76,
           "share_delta_yi": -0.57,
-          "net_flow_yi": -1.6
+          "net_flow_yi": -1.6,
+          "late_30m_ratio_pct": 25.67,
+          "late_30m_amount_yi": 3.72
         },
         {
           "date": "2026-12-28",
@@ -1567,7 +2424,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 13.19,
           "shares_yi": 269.79,
           "share_delta_yi": 2.03,
-          "net_flow_yi": 5.73
+          "net_flow_yi": 5.73,
+          "late_30m_ratio_pct": 20.36,
+          "late_30m_amount_yi": 2.69
         },
         {
           "date": "2026-12-29",
@@ -1575,15 +2434,29 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 13.42,
           "shares_yi": 269.95,
           "share_delta_yi": 0.16,
-          "net_flow_yi": 0.46
+          "net_flow_yi": 0.46,
+          "late_30m_ratio_pct": 17.02,
+          "late_30m_amount_yi": 2.29
         },
         {
           "date": "2026-12-30",
           "close": 2.876,
-          "amount_yi": 22.22,
+          "amount_yi": 22.16,
           "shares_yi": 272.06,
           "share_delta_yi": 2.11,
-          "net_flow_yi": 6.06
+          "net_flow_yi": 6.06,
+          "late_30m_ratio_pct": 19.03,
+          "late_30m_amount_yi": 4.23
+        },
+        {
+          "date": "2026-12-31",
+          "close": 2.877,
+          "amount_yi": 6.97,
+          "shares_yi": 272.06,
+          "share_delta_yi": 0.0,
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -1597,26 +2470,79 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金投资"
       ],
       "note": "汇金投资传统底仓宽基品种，筹码高度锁定",
-      "trade_date": "2026-12-30",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
       "share_data_date": "2026-12-30",
-      "has_today_official_shares": true,
-      "price": 3.669,
-      "prev_close": 3.618,
-      "change_1d_pct": 1.41,
-      "amount_1d_yi": 0.8,
-      "volume_wan_lots": 21.91,
-      "turnover_pct": 0.49,
-      "avg_amount_5d_yi": 0.6,
-      "avg_amount_20d_yi": 0.6,
-      "vol_ratio_20d": 1.33,
-      "vol_ratio_5d": 1.36,
-      "intraday_dip_pct": -0.44,
-      "intraday_rebound_ratio": 0.93,
-      "change_5d_pct": 0.96,
-      "amount_5d_total_yi": 3.0,
-      "amount_5d_vs_20d_pct": -0.2,
+      "has_today_official_shares": false,
+      "price": 3.684,
+      "prev_close": 3.669,
+      "change_1d_pct": 0.41,
+      "amount_1d_yi": 0.22,
+      "volume_wan_lots": 6.08,
+      "turnover_pct": 0.14,
+      "avg_amount_5d_yi": 0.54,
+      "avg_amount_20d_yi": 0.61,
+      "vol_ratio_20d": 0.96,
+      "vol_ratio_5d": 0.98,
+      "intraday_dip_pct": -0.25,
+      "intraday_rebound_ratio": 0.92,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 0.12,
+      "late_15m_amount_yi": 0.06,
+      "late_30m_ratio_pct": 15.09,
+      "late_15m_ratio_pct": 7.18,
+      "late_30m_intensity": 1.21,
+      "late_30m_return_pct": -0.08,
+      "avg_late_30m_ratio_5d_pct": 17.71,
+      "sum_late_30m_5d_yi": 0.44,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 0.64,
+          "late_30m_amount_yi": 0.11,
+          "late_15m_amount_yi": 0.04,
+          "late_30m_ratio_pct": 17.56,
+          "late_15m_ratio_pct": 6.06,
+          "late_30m_intensity": 1.4,
+          "late_30m_return_pct": -0.11
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 0.58,
+          "late_30m_amount_yi": 0.17,
+          "late_15m_amount_yi": 0.05,
+          "late_30m_ratio_pct": 30.2,
+          "late_15m_ratio_pct": 7.97,
+          "late_30m_intensity": 2.42,
+          "late_30m_return_pct": -0.06
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 0.46,
+          "late_30m_amount_yi": 0.04,
+          "late_15m_amount_yi": 0.02,
+          "late_30m_ratio_pct": 7.99,
+          "late_15m_ratio_pct": 5.29,
+          "late_30m_intensity": 0.64,
+          "late_30m_return_pct": -0.17
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 0.8,
+          "late_30m_amount_yi": 0.12,
+          "late_15m_amount_yi": 0.06,
+          "late_30m_ratio_pct": 15.09,
+          "late_15m_ratio_pct": 7.18,
+          "late_30m_intensity": 1.21,
+          "late_30m_return_pct": -0.08
+        }
+      ],
+      "change_5d_pct": 1.52,
+      "amount_5d_total_yi": 2.7,
+      "amount_5d_vs_20d_pct": -12.1,
       "latest_shares_yi": 44.51,
-      "total_aum_yi": 163.31,
+      "total_aum_yi": 163.98,
       "share_change_1d_yi": -0.02,
       "share_change_1d_pct": -0.04,
       "net_flow_1d_yi": -0.07,
@@ -1631,31 +2557,31 @@ window.__ETF_DASHBOARD_DATA__ = {
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 72.0,
       "nt_est_shares_yi": 32.05,
-      "nt_est_value_yi": 117.58,
+      "nt_est_value_yi": 118.06,
       "nt_est_value_range_yi": [
-        103.5,
-        131.7
+        103.9,
+        132.2
       ],
       "nt_est_flow_1d_yi": -0.04,
       "nt_est_flow_5d_yi": -0.19,
-      "nt_activity_score": 33,
+      "linked_futures": "IH",
+      "futures_citic_ns_chg_1d": -1031,
+      "futures_citic_ns_chg_5d": -1041,
+      "arb_offset_ratio_pct": 0.0,
+      "nt_purity_pct": 100.0,
+      "nt_purity_tag": "常态低套利噪音",
+      "nt_activity_score": 6,
       "nt_action_tag": "底仓锁仓观望",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 3.706,
-          "amount_yi": 0.9,
-          "shares_yi": 44.63,
-          "share_delta_yi": 0.07,
-          "net_flow_yi": 0.26
-        },
         {
           "date": "2026-12-04",
           "close": 3.682,
           "amount_yi": 0.8,
           "shares_yi": 44.58,
           "share_delta_yi": -0.05,
-          "net_flow_yi": -0.18
+          "net_flow_yi": -0.18,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -1663,7 +2589,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.45,
           "shares_yi": 44.61,
           "share_delta_yi": 0.03,
-          "net_flow_yi": 0.13
+          "net_flow_yi": 0.13,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -1671,7 +2599,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.47,
           "shares_yi": 44.63,
           "share_delta_yi": 0.02,
-          "net_flow_yi": 0.06
+          "net_flow_yi": 0.06,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -1679,7 +2609,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.69,
           "shares_yi": 44.63,
           "share_delta_yi": 0.01,
-          "net_flow_yi": 0.02
+          "net_flow_yi": 0.02,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -1687,7 +2619,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.59,
           "shares_yi": 44.68,
           "share_delta_yi": 0.05,
-          "net_flow_yi": 0.19
+          "net_flow_yi": 0.19,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -1695,7 +2629,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 1.0,
           "shares_yi": 44.68,
           "share_delta_yi": -0.0,
-          "net_flow_yi": -0.02
+          "net_flow_yi": -0.02,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -1703,7 +2639,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.67,
           "shares_yi": 44.65,
           "share_delta_yi": -0.03,
-          "net_flow_yi": -0.11
+          "net_flow_yi": -0.11,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -1711,7 +2649,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.33,
           "shares_yi": 44.67,
           "share_delta_yi": 0.02,
-          "net_flow_yi": 0.09
+          "net_flow_yi": 0.09,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -1719,7 +2659,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.35,
           "shares_yi": 44.67,
           "share_delta_yi": -0.01,
-          "net_flow_yi": -0.02
+          "net_flow_yi": -0.02,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -1727,7 +2669,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.37,
           "shares_yi": 44.66,
           "share_delta_yi": -0.0,
-          "net_flow_yi": -0.02
+          "net_flow_yi": -0.02,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -1735,7 +2679,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.88,
           "shares_yi": 44.66,
           "share_delta_yi": -0.01,
-          "net_flow_yi": -0.02
+          "net_flow_yi": -0.02,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -1743,7 +2689,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.52,
           "shares_yi": 44.64,
           "share_delta_yi": -0.02,
-          "net_flow_yi": -0.07
+          "net_flow_yi": -0.07,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -1751,7 +2699,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.51,
           "shares_yi": 44.63,
           "share_delta_yi": -0.01,
-          "net_flow_yi": -0.04
+          "net_flow_yi": -0.04,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -1759,7 +2709,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.75,
           "shares_yi": 44.62,
           "share_delta_yi": -0.01,
-          "net_flow_yi": -0.04
+          "net_flow_yi": -0.04,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -1767,7 +2719,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.52,
           "shares_yi": 44.6,
           "share_delta_yi": -0.02,
-          "net_flow_yi": -0.05
+          "net_flow_yi": -0.05,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -1775,7 +2729,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.64,
           "shares_yi": 44.56,
           "share_delta_yi": -0.05,
-          "net_flow_yi": -0.16
+          "net_flow_yi": -0.16,
+          "late_30m_ratio_pct": 17.56,
+          "late_30m_amount_yi": 0.11
         },
         {
           "date": "2026-12-28",
@@ -1783,7 +2739,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.58,
           "shares_yi": 44.55,
           "share_delta_yi": -0.0,
-          "net_flow_yi": -0.02
+          "net_flow_yi": -0.02,
+          "late_30m_ratio_pct": 30.2,
+          "late_30m_amount_yi": 0.17
         },
         {
           "date": "2026-12-29",
@@ -1791,7 +2749,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.46,
           "shares_yi": 44.53,
           "share_delta_yi": -0.02,
-          "net_flow_yi": -0.07
+          "net_flow_yi": -0.07,
+          "late_30m_ratio_pct": 7.99,
+          "late_30m_amount_yi": 0.04
         },
         {
           "date": "2026-12-30",
@@ -1799,7 +2759,19 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 0.8,
           "shares_yi": 44.51,
           "share_delta_yi": -0.02,
-          "net_flow_yi": -0.07
+          "net_flow_yi": -0.07,
+          "late_30m_ratio_pct": 15.09,
+          "late_30m_amount_yi": 0.12
+        },
+        {
+          "date": "2026-12-31",
+          "close": 3.684,
+          "amount_yi": 0.22,
+          "shares_yi": 44.51,
+          "share_delta_yi": 0.0,
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -1814,26 +2786,79 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金资管"
       ],
       "note": "中盘蓝筹核心代表，汇金投资与汇金资管双重仓",
-      "trade_date": "2026-12-30",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
       "share_data_date": "2026-12-30",
-      "has_today_official_shares": true,
-      "price": 6.36,
+      "has_today_official_shares": false,
+      "price": 6.464,
       "prev_close": 6.36,
-      "change_1d_pct": 0.0,
-      "amount_1d_yi": 21.73,
-      "volume_wan_lots": 342.27,
-      "turnover_pct": 2.38,
-      "avg_amount_5d_yi": 17.19,
-      "avg_amount_20d_yi": 33.57,
-      "vol_ratio_20d": 0.65,
-      "vol_ratio_5d": 1.16,
-      "intraday_dip_pct": -1.21,
-      "intraday_rebound_ratio": 0.58,
-      "change_5d_pct": -0.81,
-      "amount_5d_total_yi": 85.93,
-      "amount_5d_vs_20d_pct": -48.8,
+      "change_1d_pct": 1.64,
+      "amount_1d_yi": 13.02,
+      "volume_wan_lots": 202.74,
+      "turnover_pct": 1.41,
+      "avg_amount_5d_yi": 16.51,
+      "avg_amount_20d_yi": 32.96,
+      "vol_ratio_20d": 1.05,
+      "vol_ratio_5d": 2.02,
+      "intraday_dip_pct": -0.25,
+      "intraday_rebound_ratio": 0.88,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 3.34,
+      "late_15m_amount_yi": 2.08,
+      "late_30m_ratio_pct": 15.37,
+      "late_15m_ratio_pct": 9.56,
+      "late_30m_intensity": 1.23,
+      "late_30m_return_pct": -0.08,
+      "avg_late_30m_ratio_5d_pct": 13.72,
+      "sum_late_30m_5d_yi": 9.53,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 19.88,
+          "late_30m_amount_yi": 2.69,
+          "late_15m_amount_yi": 1.73,
+          "late_30m_ratio_pct": 13.51,
+          "late_15m_ratio_pct": 8.71,
+          "late_30m_intensity": 1.08,
+          "late_30m_return_pct": -0.11
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 12.84,
+          "late_30m_amount_yi": 2.38,
+          "late_15m_amount_yi": 1.84,
+          "late_30m_ratio_pct": 18.54,
+          "late_15m_ratio_pct": 14.33,
+          "late_30m_intensity": 1.48,
+          "late_30m_return_pct": 0.06
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 15.03,
+          "late_30m_amount_yi": 1.12,
+          "late_15m_amount_yi": 0.84,
+          "late_30m_ratio_pct": 7.46,
+          "late_15m_ratio_pct": 5.6,
+          "late_30m_intensity": 0.6,
+          "late_30m_return_pct": 0.13
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 21.73,
+          "late_30m_amount_yi": 3.34,
+          "late_15m_amount_yi": 2.08,
+          "late_30m_ratio_pct": 15.37,
+          "late_15m_ratio_pct": 9.56,
+          "late_30m_intensity": 1.23,
+          "late_30m_return_pct": -0.08
+        }
+      ],
+      "change_5d_pct": 0.26,
+      "amount_5d_total_yi": 82.54,
+      "amount_5d_vs_20d_pct": -49.9,
       "latest_shares_yi": 143.74,
-      "total_aum_yi": 914.2,
+      "total_aum_yi": 929.15,
       "share_change_1d_yi": 0.19,
       "share_change_1d_pct": 0.13,
       "net_flow_1d_yi": 1.2,
@@ -1848,31 +2873,31 @@ window.__ETF_DASHBOARD_DATA__ = {
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 59.2,
       "nt_est_shares_yi": 85.15,
-      "nt_est_value_yi": 541.53,
+      "nt_est_value_yi": 550.38,
       "nt_est_value_range_yi": [
-        476.5,
-        606.5
+        484.3,
+        616.4
       ],
       "nt_est_flow_1d_yi": 0.51,
       "nt_est_flow_5d_yi": -3.47,
-      "nt_activity_score": 22,
+      "linked_futures": "IC",
+      "futures_citic_ns_chg_1d": -17,
+      "futures_citic_ns_chg_5d": -2134,
+      "arb_offset_ratio_pct": 0.0,
+      "nt_purity_pct": 100.0,
+      "nt_purity_tag": "常态低套利噪音",
+      "nt_activity_score": 10,
       "nt_action_tag": "底仓锁仓观望",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 6.639,
-          "amount_yi": 22.0,
-          "shares_yi": 139.79,
-          "share_delta_yi": -0.46,
-          "net_flow_yi": -3.05
-        },
         {
           "date": "2026-12-04",
           "close": 6.445,
           "amount_yi": 81.67,
           "shares_yi": 145.56,
           "share_delta_yi": 5.76,
-          "net_flow_yi": 37.15
+          "net_flow_yi": 37.15,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -1880,7 +2905,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 40.83,
           "shares_yi": 144.72,
           "share_delta_yi": -0.84,
-          "net_flow_yi": -5.36
+          "net_flow_yi": -5.36,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -1888,7 +2915,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 32.39,
           "shares_yi": 145.78,
           "share_delta_yi": 1.06,
-          "net_flow_yi": 6.98
+          "net_flow_yi": 6.98,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -1896,7 +2925,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 31.78,
           "shares_yi": 142.9,
           "share_delta_yi": -2.88,
-          "net_flow_yi": -18.84
+          "net_flow_yi": -18.84,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -1904,7 +2935,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 39.64,
           "shares_yi": 143.9,
           "share_delta_yi": 1.0,
-          "net_flow_yi": 6.63
+          "net_flow_yi": 6.63,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -1912,7 +2945,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 39.38,
           "shares_yi": 146.11,
           "share_delta_yi": 2.21,
-          "net_flow_yi": 14.42
+          "net_flow_yi": 14.42,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -1920,7 +2955,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 30.71,
           "shares_yi": 144.07,
           "share_delta_yi": -2.04,
-          "net_flow_yi": -13.37
+          "net_flow_yi": -13.37,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -1928,7 +2965,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 30.05,
           "shares_yi": 145.63,
           "share_delta_yi": 1.55,
-          "net_flow_yi": 10.24
+          "net_flow_yi": 10.24,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -1936,7 +2975,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 34.91,
           "shares_yi": 147.99,
           "share_delta_yi": 2.37,
-          "net_flow_yi": 15.66
+          "net_flow_yi": 15.66,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -1944,7 +2985,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 28.8,
           "shares_yi": 147.47,
           "share_delta_yi": -0.52,
-          "net_flow_yi": -3.45
+          "net_flow_yi": -3.45,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -1952,7 +2995,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 38.32,
           "shares_yi": 145.69,
           "share_delta_yi": -1.78,
-          "net_flow_yi": -11.6
+          "net_flow_yi": -11.6,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -1960,7 +3005,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 46.5,
           "shares_yi": 151.07,
           "share_delta_yi": 5.38,
-          "net_flow_yi": 35.55
+          "net_flow_yi": 35.55,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -1968,7 +3015,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 47.09,
           "shares_yi": 145.95,
           "share_delta_yi": -5.12,
-          "net_flow_yi": -33.4
+          "net_flow_yi": -33.4,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -1976,7 +3025,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 29.23,
           "shares_yi": 145.01,
           "share_delta_yi": -0.94,
-          "net_flow_yi": -6.05
+          "net_flow_yi": -6.05,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -1984,7 +3035,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 16.41,
           "shares_yi": 143.9,
           "share_delta_yi": -1.1,
-          "net_flow_yi": -7.12
+          "net_flow_yi": -7.12,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -1992,7 +3045,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 19.9,
           "shares_yi": 143.23,
           "share_delta_yi": -0.67,
-          "net_flow_yi": -4.28
+          "net_flow_yi": -4.28,
+          "late_30m_ratio_pct": 13.51,
+          "late_30m_amount_yi": 2.69
         },
         {
           "date": "2026-12-28",
@@ -2000,7 +3055,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 12.84,
           "shares_yi": 143.47,
           "share_delta_yi": 0.24,
-          "net_flow_yi": 1.5
+          "net_flow_yi": 1.5,
+          "late_30m_ratio_pct": 18.54,
+          "late_30m_amount_yi": 2.38
         },
         {
           "date": "2026-12-29",
@@ -2008,7 +3065,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 15.05,
           "shares_yi": 143.55,
           "share_delta_yi": 0.09,
-          "net_flow_yi": 0.56
+          "net_flow_yi": 0.56,
+          "late_30m_ratio_pct": 7.46,
+          "late_30m_amount_yi": 1.12
         },
         {
           "date": "2026-12-30",
@@ -2016,7 +3075,19 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 21.73,
           "shares_yi": 143.74,
           "share_delta_yi": 0.19,
-          "net_flow_yi": 1.2
+          "net_flow_yi": 1.2,
+          "late_30m_ratio_pct": 15.37,
+          "late_30m_amount_yi": 3.34
+        },
+        {
+          "date": "2026-12-31",
+          "close": 6.464,
+          "amount_yi": 13.02,
+          "shares_yi": 143.74,
+          "share_delta_yi": 0.0,
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -2031,26 +3102,79 @@ window.__ETF_DASHBOARD_DATA__ = {
         "华夏-汇金单一资管计划"
       ],
       "note": "汇金资管及单一资管计划重点增持中盘品种",
-      "trade_date": "2026-12-30",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
       "share_data_date": "2026-12-30",
-      "has_today_official_shares": true,
-      "price": 3.602,
-      "prev_close": 3.604,
-      "change_1d_pct": -0.06,
-      "amount_1d_yi": 4.76,
-      "volume_wan_lots": 132.49,
-      "turnover_pct": 3.38,
-      "avg_amount_5d_yi": 4.55,
-      "avg_amount_20d_yi": 8.42,
-      "vol_ratio_20d": 0.57,
-      "vol_ratio_5d": 0.4,
-      "intraday_dip_pct": -1.28,
-      "intraday_rebound_ratio": 0.59,
-      "change_5d_pct": -0.83,
-      "amount_5d_total_yi": 22.76,
-      "amount_5d_vs_20d_pct": -45.9,
+      "has_today_official_shares": false,
+      "price": 3.661,
+      "prev_close": 3.602,
+      "change_1d_pct": 1.64,
+      "amount_1d_yi": 2.49,
+      "volume_wan_lots": 68.58,
+      "turnover_pct": 1.75,
+      "avg_amount_5d_yi": 4.16,
+      "avg_amount_20d_yi": 8.38,
+      "vol_ratio_20d": 0.79,
+      "vol_ratio_5d": 1.46,
+      "intraday_dip_pct": -0.39,
+      "intraday_rebound_ratio": 0.9,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 0.39,
+      "late_15m_amount_yi": 0.2,
+      "late_30m_ratio_pct": 8.29,
+      "late_15m_ratio_pct": 4.22,
+      "late_30m_intensity": 0.66,
+      "late_30m_return_pct": -0.06,
+      "avg_late_30m_ratio_5d_pct": 13.49,
+      "sum_late_30m_5d_yi": 2.57,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 5.16,
+          "late_30m_amount_yi": 1.31,
+          "late_15m_amount_yi": 1.23,
+          "late_30m_ratio_pct": 25.38,
+          "late_15m_ratio_pct": 23.88,
+          "late_30m_intensity": 2.03,
+          "late_30m_return_pct": -0.28
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 4.75,
+          "late_30m_amount_yi": 0.57,
+          "late_15m_amount_yi": 0.48,
+          "late_30m_ratio_pct": 11.95,
+          "late_15m_ratio_pct": 10.17,
+          "late_30m_intensity": 0.96,
+          "late_30m_return_pct": -0.08
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 3.66,
+          "late_30m_amount_yi": 0.3,
+          "late_15m_amount_yi": 0.21,
+          "late_30m_ratio_pct": 8.34,
+          "late_15m_ratio_pct": 5.69,
+          "late_30m_intensity": 0.67,
+          "late_30m_return_pct": 0.25
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 4.76,
+          "late_30m_amount_yi": 0.39,
+          "late_15m_amount_yi": 0.2,
+          "late_30m_ratio_pct": 8.29,
+          "late_15m_ratio_pct": 4.22,
+          "late_30m_intensity": 0.66,
+          "late_30m_return_pct": -0.06
+        }
+      ],
+      "change_5d_pct": 0.3,
+      "amount_5d_total_yi": 20.82,
+      "amount_5d_vs_20d_pct": -50.3,
       "latest_shares_yi": 39.15,
-      "total_aum_yi": 141.03,
+      "total_aum_yi": 143.34,
       "share_change_1d_yi": -0.06,
       "share_change_1d_pct": -0.14,
       "net_flow_1d_yi": -0.2,
@@ -2065,31 +3189,31 @@ window.__ETF_DASHBOARD_DATA__ = {
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 52.0,
       "nt_est_shares_yi": 20.36,
-      "nt_est_value_yi": 73.33,
+      "nt_est_value_yi": 74.53,
       "nt_est_value_range_yi": [
-        64.5,
-        82.1
+        65.6,
+        83.5
       ],
       "nt_est_flow_1d_yi": -0.08,
       "nt_est_flow_5d_yi": -0.94,
-      "nt_activity_score": 25,
+      "linked_futures": "IC",
+      "futures_citic_ns_chg_1d": -17,
+      "futures_citic_ns_chg_5d": -2134,
+      "arb_offset_ratio_pct": 0.0,
+      "nt_purity_pct": 100.0,
+      "nt_purity_tag": "常态低套利噪音",
+      "nt_activity_score": 7,
       "nt_action_tag": "底仓锁仓观望",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 3.75,
-          "amount_yi": 3.32,
-          "shares_yi": 20.6,
-          "share_delta_yi": -0.02,
-          "net_flow_yi": -0.09
-        },
         {
           "date": "2026-12-04",
           "close": 3.647,
           "amount_yi": 5.51,
           "shares_yi": 20.33,
           "share_delta_yi": -0.27,
-          "net_flow_yi": -0.99
+          "net_flow_yi": -0.99,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -2097,7 +3221,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.02,
           "shares_yi": 20.38,
           "share_delta_yi": 0.05,
-          "net_flow_yi": 0.17
+          "net_flow_yi": 0.17,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -2105,7 +3231,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.53,
           "shares_yi": 20.52,
           "share_delta_yi": 0.14,
-          "net_flow_yi": 0.53
+          "net_flow_yi": 0.53,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -2113,7 +3241,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.01,
           "shares_yi": 20.34,
           "share_delta_yi": -0.18,
-          "net_flow_yi": -0.68
+          "net_flow_yi": -0.68,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -2121,7 +3251,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.96,
           "shares_yi": 20.47,
           "share_delta_yi": 0.14,
-          "net_flow_yi": 0.51
+          "net_flow_yi": 0.51,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -2129,7 +3261,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.42,
           "shares_yi": 20.84,
           "share_delta_yi": 0.37,
-          "net_flow_yi": 1.36
+          "net_flow_yi": 1.36,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -2137,7 +3271,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.21,
           "shares_yi": 20.61,
           "share_delta_yi": -0.23,
-          "net_flow_yi": -0.86
+          "net_flow_yi": -0.86,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -2145,7 +3281,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.79,
           "shares_yi": 20.64,
           "share_delta_yi": 0.03,
-          "net_flow_yi": 0.12
+          "net_flow_yi": 0.12,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -2153,7 +3291,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.03,
           "shares_yi": 21.4,
           "share_delta_yi": 0.76,
-          "net_flow_yi": 2.85
+          "net_flow_yi": 2.85,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -2161,7 +3301,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 9.78,
           "shares_yi": 22.92,
           "share_delta_yi": 1.52,
-          "net_flow_yi": 5.67
+          "net_flow_yi": 5.67,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -2169,7 +3311,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 34.12,
           "shares_yi": 30.43,
           "share_delta_yi": 7.51,
-          "net_flow_yi": 27.73
+          "net_flow_yi": 27.73,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -2177,7 +3321,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.76,
           "shares_yi": 30.98,
           "share_delta_yi": 0.55,
-          "net_flow_yi": 2.07
+          "net_flow_yi": 2.07,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -2185,7 +3331,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 6.18,
           "shares_yi": 30.24,
           "share_delta_yi": -0.74,
-          "net_flow_yi": -2.75
+          "net_flow_yi": -2.75,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -2193,7 +3341,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 41.18,
           "shares_yi": 39.85,
           "share_delta_yi": 9.61,
-          "net_flow_yi": 34.9
+          "net_flow_yi": 34.9,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -2201,7 +3351,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.43,
           "shares_yi": 39.51,
           "share_delta_yi": -0.34,
-          "net_flow_yi": -1.23
+          "net_flow_yi": -1.23,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -2209,7 +3361,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.16,
           "shares_yi": 39.4,
           "share_delta_yi": -0.11,
-          "net_flow_yi": -0.4
+          "net_flow_yi": -0.4,
+          "late_30m_ratio_pct": 25.38,
+          "late_30m_amount_yi": 1.31
         },
         {
           "date": "2026-12-28",
@@ -2217,7 +3371,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.75,
           "shares_yi": 39.28,
           "share_delta_yi": -0.12,
-          "net_flow_yi": -0.43
+          "net_flow_yi": -0.43,
+          "late_30m_ratio_pct": 11.95,
+          "late_30m_amount_yi": 0.57
         },
         {
           "date": "2026-12-29",
@@ -2225,7 +3381,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.66,
           "shares_yi": 39.21,
           "share_delta_yi": -0.07,
-          "net_flow_yi": -0.26
+          "net_flow_yi": -0.26,
+          "late_30m_ratio_pct": 8.34,
+          "late_30m_amount_yi": 0.3
         },
         {
           "date": "2026-12-30",
@@ -2233,7 +3391,19 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.76,
           "shares_yi": 39.15,
           "share_delta_yi": -0.06,
-          "net_flow_yi": -0.2
+          "net_flow_yi": -0.2,
+          "late_30m_ratio_pct": 8.29,
+          "late_30m_amount_yi": 0.39
+        },
+        {
+          "date": "2026-12-31",
+          "close": 3.661,
+          "amount_yi": 2.49,
+          "shares_yi": 39.15,
+          "share_delta_yi": 0.0,
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -2248,209 +3418,308 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金资管"
       ],
       "note": "深市中证500代表，配合沪市500ETF联动护盘",
-      "trade_date": "2026-12-30",
-      "share_data_date": "2026-12-29",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
+      "share_data_date": "2026-12-30",
       "has_today_official_shares": false,
-      "price": 2.546,
-      "prev_close": 2.547,
-      "change_1d_pct": -0.04,
-      "amount_1d_yi": 8.9,
-      "volume_wan_lots": 350.23,
-      "turnover_pct": 3.54,
-      "avg_amount_5d_yi": 19.4,
-      "avg_amount_20d_yi": 13.26,
-      "vol_ratio_20d": 0.67,
-      "vol_ratio_5d": 0.49,
-      "intraday_dip_pct": -1.18,
-      "intraday_rebound_ratio": 0.54,
-      "change_5d_pct": -2.19,
-      "amount_5d_total_yi": 97.02,
-      "amount_5d_vs_20d_pct": 46.3,
+      "price": 2.59,
+      "prev_close": 2.546,
+      "change_1d_pct": 1.73,
+      "amount_1d_yi": 2.55,
+      "volume_wan_lots": 98.93,
+      "turnover_pct": 1.01,
+      "avg_amount_5d_yi": 19.25,
+      "avg_amount_20d_yi": 13.45,
+      "vol_ratio_20d": 0.51,
+      "vol_ratio_5d": 0.35,
+      "intraday_dip_pct": -0.43,
+      "intraday_rebound_ratio": 0.9,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 1.1,
+      "late_15m_amount_yi": 0.35,
+      "late_30m_ratio_pct": 12.4,
+      "late_15m_ratio_pct": 3.95,
+      "late_30m_intensity": 0.99,
+      "late_30m_return_pct": -0.16,
+      "avg_late_30m_ratio_5d_pct": 23.57,
+      "sum_late_30m_5d_yi": 35.37,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 2.53,
+          "late_30m_amount_yi": 0.53,
+          "late_15m_amount_yi": 0.3,
+          "late_30m_ratio_pct": 20.77,
+          "late_15m_ratio_pct": 11.93,
+          "late_30m_intensity": 1.66,
+          "late_30m_return_pct": -0.04
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 75.25,
+          "late_30m_amount_yi": 32.46,
+          "late_15m_amount_yi": 13.18,
+          "late_30m_ratio_pct": 43.14,
+          "late_15m_ratio_pct": 17.52,
+          "late_30m_intensity": 3.45,
+          "late_30m_return_pct": -0.04
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 7.12,
+          "late_30m_amount_yi": 1.28,
+          "late_15m_amount_yi": 0.38,
+          "late_30m_ratio_pct": 17.95,
+          "late_15m_ratio_pct": 5.36,
+          "late_30m_intensity": 1.44,
+          "late_30m_return_pct": 0.12
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 8.9,
+          "late_30m_amount_yi": 1.1,
+          "late_15m_amount_yi": 0.35,
+          "late_30m_ratio_pct": 12.4,
+          "late_15m_ratio_pct": 3.95,
+          "late_30m_intensity": 0.99,
+          "late_30m_return_pct": -0.16
+        }
+      ],
+      "change_5d_pct": -0.99,
+      "amount_5d_total_yi": 96.26,
+      "amount_5d_vs_20d_pct": 43.2,
       "latest_shares_yi": 97.71,
-      "total_aum_yi": 248.76,
-      "share_change_1d_yi": 0.0,
-      "share_change_1d_pct": 0.0,
-      "net_flow_1d_yi": 0.0,
-      "share_change_5d_yi": 0.0,
-      "share_change_5d_pct": 0.0,
-      "net_flow_5d_yi": 0.0,
-      "share_change_20d_yi": 0.0,
-      "net_flow_20d_yi": 0.0,
-      "consecutive_flow_days": 0,
+      "total_aum_yi": 253.06,
+      "share_change_1d_yi": -1.17,
+      "share_change_1d_pct": -1.18,
+      "net_flow_1d_yi": -2.98,
+      "share_change_5d_yi": -1.17,
+      "share_change_5d_pct": -1.18,
+      "net_flow_5d_yi": -2.98,
+      "share_change_20d_yi": -1.17,
+      "net_flow_20d_yi": -2.98,
+      "consecutive_flow_days": -1,
       "baseline_nt_ratio_pct": 48.0,
       "disclosed_inst_ratio_pct": 87.4,
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 48.0,
       "nt_est_shares_yi": 46.9,
-      "nt_est_value_yi": 119.41,
+      "nt_est_value_yi": 121.47,
       "nt_est_value_range_yi": [
-        105.1,
-        133.7
+        106.9,
+        136.0
       ],
-      "nt_est_flow_1d_yi": 0.0,
-      "nt_est_flow_5d_yi": 0.0,
-      "nt_activity_score": 18,
+      "nt_est_flow_1d_yi": -1.03,
+      "nt_est_flow_5d_yi": -1.03,
+      "linked_futures": "IC",
+      "futures_citic_ns_chg_1d": -17,
+      "futures_citic_ns_chg_5d": -2134,
+      "arb_offset_ratio_pct": 0.0,
+      "nt_purity_pct": 100.0,
+      "nt_purity_tag": "常态低套利噪音",
+      "nt_activity_score": 29,
       "nt_action_tag": "底仓锁仓观望",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 2.692,
-          "amount_yi": 1.86,
-          "shares_yi": 97.71,
-          "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
-        },
         {
           "date": "2026-12-04",
           "close": 2.617,
           "amount_yi": 4.91,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
           "close": 2.591,
           "amount_yi": 2.8,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
           "close": 2.663,
           "amount_yi": 2.49,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
           "close": 2.653,
           "amount_yi": 52.09,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
           "close": 2.676,
           "amount_yi": 8.57,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
           "close": 2.653,
           "amount_yi": 3.39,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
           "close": 2.67,
           "amount_yi": 2.23,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
           "close": 2.686,
           "amount_yi": 17.55,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
           "close": 2.683,
           "amount_yi": 26.13,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
           "close": 2.671,
           "amount_yi": 3.39,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
           "close": 2.645,
           "amount_yi": 6.94,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
           "close": 2.683,
           "amount_yi": 4.73,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
           "close": 2.644,
           "amount_yi": 31.59,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
           "close": 2.603,
           "amount_yi": 3.24,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
           "close": 2.616,
           "amount_yi": 3.31,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
           "close": 2.584,
           "amount_yi": 2.54,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": 20.77,
+          "late_30m_amount_yi": 0.53
         },
         {
           "date": "2026-12-28",
           "close": 2.544,
           "amount_yi": 75.14,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": 43.14,
+          "late_30m_amount_yi": 32.46
         },
         {
           "date": "2026-12-29",
           "close": 2.547,
           "amount_yi": 7.13,
-          "shares_yi": 97.71,
+          "shares_yi": 98.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": 17.95,
+          "late_30m_amount_yi": 1.28
         },
         {
           "date": "2026-12-30",
           "close": 2.546,
           "amount_yi": 8.9,
           "shares_yi": 97.71,
+          "share_delta_yi": -1.17,
+          "net_flow_yi": -2.98,
+          "late_30m_ratio_pct": 12.4,
+          "late_30m_amount_yi": 1.1
+        },
+        {
+          "date": "2026-12-31",
+          "close": 2.59,
+          "amount_yi": 2.55,
+          "shares_yi": 97.71,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -2465,26 +3734,79 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金资管"
       ],
       "note": "中小盘流动性核心锚点，市场情绪走弱时常现午后放量",
-      "trade_date": "2026-12-30",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
       "share_data_date": "2026-12-30",
-      "has_today_official_shares": true,
-      "price": 2.401,
-      "prev_close": 2.421,
-      "change_1d_pct": -0.83,
-      "amount_1d_yi": 28.92,
-      "volume_wan_lots": 1205.23,
-      "turnover_pct": 3.85,
-      "avg_amount_5d_yi": 24.86,
-      "avg_amount_20d_yi": 41.36,
-      "vol_ratio_20d": 0.7,
-      "vol_ratio_5d": 1.08,
-      "intraday_dip_pct": -2.15,
-      "intraday_rebound_ratio": 0.48,
-      "change_5d_pct": -1.64,
-      "amount_5d_total_yi": 124.29,
-      "amount_5d_vs_20d_pct": -39.9,
+      "has_today_official_shares": false,
+      "price": 2.446,
+      "prev_close": 2.401,
+      "change_1d_pct": 1.87,
+      "amount_1d_yi": 13.58,
+      "volume_wan_lots": 559.84,
+      "turnover_pct": 1.79,
+      "avg_amount_5d_yi": 21.78,
+      "avg_amount_20d_yi": 38.57,
+      "vol_ratio_20d": 0.94,
+      "vol_ratio_5d": 1.46,
+      "intraday_dip_pct": -0.25,
+      "intraday_rebound_ratio": 0.85,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 3.25,
+      "late_15m_amount_yi": 1.48,
+      "late_30m_ratio_pct": 11.24,
+      "late_15m_ratio_pct": 5.11,
+      "late_30m_intensity": 0.9,
+      "late_30m_return_pct": -0.29,
+      "avg_late_30m_ratio_5d_pct": 13.28,
+      "sum_late_30m_5d_yi": 12.37,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 24.41,
+          "late_30m_amount_yi": 3.42,
+          "late_15m_amount_yi": 2.29,
+          "late_30m_ratio_pct": 14.01,
+          "late_15m_ratio_pct": 9.37,
+          "late_30m_intensity": 1.12,
+          "late_30m_return_pct": -0.16
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 17.46,
+          "late_30m_amount_yi": 2.78,
+          "late_15m_amount_yi": 1.72,
+          "late_30m_ratio_pct": 15.9,
+          "late_15m_ratio_pct": 9.88,
+          "late_30m_intensity": 1.27,
+          "late_30m_return_pct": -0.12
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 24.37,
+          "late_30m_amount_yi": 2.92,
+          "late_15m_amount_yi": 1.52,
+          "late_30m_ratio_pct": 11.97,
+          "late_15m_ratio_pct": 6.25,
+          "late_30m_intensity": 0.96,
+          "late_30m_return_pct": 0.04
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 28.92,
+          "late_30m_amount_yi": 3.25,
+          "late_15m_amount_yi": 1.48,
+          "late_30m_ratio_pct": 11.24,
+          "late_15m_ratio_pct": 5.11,
+          "late_30m_intensity": 0.9,
+          "late_30m_return_pct": -0.29
+        }
+      ],
+      "change_5d_pct": -1.09,
+      "amount_5d_total_yi": 108.9,
+      "amount_5d_vs_20d_pct": -43.5,
       "latest_shares_yi": 312.85,
-      "total_aum_yi": 751.16,
+      "total_aum_yi": 765.24,
       "share_change_1d_yi": -0.14,
       "share_change_1d_pct": -0.04,
       "net_flow_1d_yi": -0.34,
@@ -2499,31 +3821,31 @@ window.__ETF_DASHBOARD_DATA__ = {
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 63.0,
       "nt_est_shares_yi": 197.1,
-      "nt_est_value_yi": 473.24,
+      "nt_est_value_yi": 482.11,
       "nt_est_value_range_yi": [
-        416.5,
-        530.0
+        424.3,
+        540.0
       ],
       "nt_est_flow_1d_yi": -0.15,
       "nt_est_flow_5d_yi": -5.36,
-      "nt_activity_score": 6,
+      "linked_futures": "IM",
+      "futures_citic_ns_chg_1d": -391,
+      "futures_citic_ns_chg_5d": 403,
+      "arb_offset_ratio_pct": 0.0,
+      "nt_purity_pct": 100.0,
+      "nt_purity_tag": "常态低套利噪音",
+      "nt_activity_score": 8,
       "nt_action_tag": "底仓锁仓观望",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 2.57,
-          "amount_yi": 42.28,
-          "shares_yi": 340.41,
-          "share_delta_yi": 4.74,
-          "net_flow_yi": 12.18
-        },
         {
           "date": "2026-12-04",
           "close": 2.466,
           "amount_yi": 65.04,
           "shares_yi": 331.19,
           "share_delta_yi": -9.22,
-          "net_flow_yi": -22.74
+          "net_flow_yi": -22.74,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -2531,7 +3853,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 47.62,
           "shares_yi": 331.59,
           "share_delta_yi": 0.4,
-          "net_flow_yi": 0.97
+          "net_flow_yi": 0.97,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -2539,7 +3863,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 54.11,
           "shares_yi": 340.61,
           "share_delta_yi": 9.02,
-          "net_flow_yi": 22.69
+          "net_flow_yi": 22.69,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -2547,7 +3873,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 53.36,
           "shares_yi": 329.67,
           "share_delta_yi": -10.94,
-          "net_flow_yi": -27.25
+          "net_flow_yi": -27.25,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -2555,7 +3883,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 51.47,
           "shares_yi": 330.11,
           "share_delta_yi": 0.44,
-          "net_flow_yi": 1.11
+          "net_flow_yi": 1.11,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -2563,7 +3893,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 42.31,
           "shares_yi": 330.23,
           "share_delta_yi": 0.12,
-          "net_flow_yi": 0.3
+          "net_flow_yi": 0.3,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -2571,7 +3903,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 30.74,
           "shares_yi": 326.65,
           "share_delta_yi": -3.58,
-          "net_flow_yi": -9.01
+          "net_flow_yi": -9.01,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -2579,7 +3913,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 33.74,
           "shares_yi": 326.95,
           "share_delta_yi": 0.3,
-          "net_flow_yi": 0.76
+          "net_flow_yi": 0.76,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -2587,7 +3923,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 38.62,
           "shares_yi": 333.37,
           "share_delta_yi": 6.42,
-          "net_flow_yi": 16.23
+          "net_flow_yi": 16.23,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -2595,7 +3933,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 30.83,
           "shares_yi": 330.11,
           "share_delta_yi": -3.26,
-          "net_flow_yi": -8.25
+          "net_flow_yi": -8.25,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -2603,7 +3943,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 36.99,
           "shares_yi": 325.69,
           "share_delta_yi": -4.42,
-          "net_flow_yi": -11.05
+          "net_flow_yi": -11.05,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -2611,7 +3953,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 39.62,
           "shares_yi": 331.13,
           "share_delta_yi": 5.44,
-          "net_flow_yi": 13.88
+          "net_flow_yi": 13.88,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -2619,7 +3963,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 41.69,
           "shares_yi": 323.49,
           "share_delta_yi": -7.64,
-          "net_flow_yi": -19.09
+          "net_flow_yi": -19.09,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -2627,7 +3973,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 38.55,
           "shares_yi": 317.61,
           "share_delta_yi": -5.88,
-          "net_flow_yi": -14.35
+          "net_flow_yi": -14.35,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -2635,7 +3983,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 29.04,
           "shares_yi": 312.27,
           "share_delta_yi": -5.34,
-          "net_flow_yi": -13.21
+          "net_flow_yi": -13.21,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -2643,7 +3993,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 24.48,
           "shares_yi": 311.03,
           "share_delta_yi": -1.24,
-          "net_flow_yi": -3.0
+          "net_flow_yi": -3.0,
+          "late_30m_ratio_pct": 14.01,
+          "late_30m_amount_yi": 3.42
         },
         {
           "date": "2026-12-28",
@@ -2651,7 +4003,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 17.47,
           "shares_yi": 311.67,
           "share_delta_yi": 0.64,
-          "net_flow_yi": 1.54
+          "net_flow_yi": 1.54,
+          "late_30m_ratio_pct": 15.9,
+          "late_30m_amount_yi": 2.78
         },
         {
           "date": "2026-12-29",
@@ -2659,15 +4013,29 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 24.38,
           "shares_yi": 312.99,
           "share_delta_yi": 1.32,
-          "net_flow_yi": 3.2
+          "net_flow_yi": 3.2,
+          "late_30m_ratio_pct": 11.97,
+          "late_30m_amount_yi": 2.92
         },
         {
           "date": "2026-12-30",
           "close": 2.401,
-          "amount_yi": 28.92,
+          "amount_yi": 28.99,
           "shares_yi": 312.85,
           "share_delta_yi": -0.14,
-          "net_flow_yi": -0.34
+          "net_flow_yi": -0.34,
+          "late_30m_ratio_pct": 11.24,
+          "late_30m_amount_yi": 3.25
+        },
+        {
+          "date": "2026-12-31",
+          "close": 2.446,
+          "amount_yi": 13.58,
+          "shares_yi": 312.85,
+          "share_delta_yi": 0.0,
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -2681,65 +4049,118 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金资管"
       ],
       "note": "汇金资管增持中小盘三大主力工具之一",
-      "trade_date": "2026-12-30",
-      "share_data_date": "2026-12-29",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
+      "share_data_date": "2026-12-30",
       "has_today_official_shares": false,
-      "price": 2.463,
-      "prev_close": 2.484,
-      "change_1d_pct": -0.85,
-      "amount_1d_yi": 22.6,
-      "volume_wan_lots": 917.57,
-      "turnover_pct": 20.42,
-      "avg_amount_5d_yi": 25.26,
-      "avg_amount_20d_yi": 21.83,
-      "vol_ratio_20d": 1.04,
-      "vol_ratio_5d": 0.91,
-      "intraday_dip_pct": -2.13,
-      "intraday_rebound_ratio": 0.46,
-      "change_5d_pct": -1.76,
-      "amount_5d_total_yi": 126.29,
-      "amount_5d_vs_20d_pct": 15.7,
+      "price": 2.51,
+      "prev_close": 2.463,
+      "change_1d_pct": 1.91,
+      "amount_1d_yi": 15.14,
+      "volume_wan_lots": 606.57,
+      "turnover_pct": 12.67,
+      "avg_amount_5d_yi": 19.16,
+      "avg_amount_20d_yi": 21.43,
+      "vol_ratio_20d": 1.88,
+      "vol_ratio_5d": 1.6,
+      "intraday_dip_pct": -0.12,
+      "intraday_rebound_ratio": 0.85,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 1.76,
+      "late_15m_amount_yi": 0.83,
+      "late_30m_ratio_pct": 7.78,
+      "late_15m_ratio_pct": 3.68,
+      "late_30m_intensity": 0.62,
+      "late_30m_return_pct": -0.32,
+      "avg_late_30m_ratio_5d_pct": 7.71,
+      "sum_late_30m_5d_yi": 6.08,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 16.09,
+          "late_30m_amount_yi": 1.15,
+          "late_15m_amount_yi": 0.67,
+          "late_30m_ratio_pct": 7.14,
+          "late_15m_ratio_pct": 4.16,
+          "late_30m_intensity": 0.57,
+          "late_30m_return_pct": -0.16
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 18.39,
+          "late_30m_amount_yi": 2.08,
+          "late_15m_amount_yi": 0.79,
+          "late_30m_ratio_pct": 11.29,
+          "late_15m_ratio_pct": 4.32,
+          "late_30m_intensity": 0.9,
+          "late_30m_return_pct": 0.08
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 23.51,
+          "late_30m_amount_yi": 1.09,
+          "late_15m_amount_yi": 0.52,
+          "late_30m_ratio_pct": 4.63,
+          "late_15m_ratio_pct": 2.22,
+          "late_30m_intensity": 0.37,
+          "late_30m_return_pct": 0.04
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 22.6,
+          "late_30m_amount_yi": 1.76,
+          "late_15m_amount_yi": 0.83,
+          "late_30m_ratio_pct": 7.78,
+          "late_15m_ratio_pct": 3.68,
+          "late_30m_intensity": 0.62,
+          "late_30m_return_pct": -0.32
+        }
+      ],
+      "change_5d_pct": -1.03,
+      "amount_5d_total_yi": 95.82,
+      "amount_5d_vs_20d_pct": -10.6,
       "latest_shares_yi": 47.88,
-      "total_aum_yi": 117.94,
-      "share_change_1d_yi": 6.21,
-      "share_change_1d_pct": 14.9,
-      "net_flow_1d_yi": 15.43,
-      "share_change_5d_yi": 18.0,
-      "share_change_5d_pct": 60.26,
-      "net_flow_5d_yi": 44.92,
+      "total_aum_yi": 120.19,
+      "share_change_1d_yi": 2.94,
+      "share_change_1d_pct": 6.54,
+      "net_flow_1d_yi": 7.24,
+      "share_change_5d_yi": 15.23,
+      "share_change_5d_pct": 46.66,
+      "net_flow_5d_yi": 37.91,
       "share_change_20d_yi": 12.46,
-      "net_flow_20d_yi": 30.71,
-      "consecutive_flow_days": 5,
+      "net_flow_20d_yi": 30.64,
+      "consecutive_flow_days": 6,
       "baseline_nt_ratio_pct": 61.0,
       "disclosed_inst_ratio_pct": 80.6,
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 61.0,
       "nt_est_shares_yi": 29.21,
-      "nt_est_value_yi": 71.94,
+      "nt_est_value_yi": 73.32,
       "nt_est_value_range_yi": [
-        63.3,
-        80.6
+        64.5,
+        82.1
       ],
-      "nt_est_flow_1d_yi": 6.77,
-      "nt_est_flow_5d_yi": 31.89,
-      "nt_activity_score": 58,
-      "nt_action_tag": "稳步净流入",
+      "nt_est_flow_1d_yi": 5.71,
+      "nt_est_flow_5d_yi": 25.34,
+      "linked_futures": "IM",
+      "futures_citic_ns_chg_1d": -391,
+      "futures_citic_ns_chg_5d": 403,
+      "arb_offset_ratio_pct": 9.1,
+      "nt_purity_pct": 90.9,
+      "nt_purity_tag": "高纯度单边多头",
+      "nt_activity_score": 62,
+      "nt_action_tag": "疑似护盘增持",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 2.637,
-          "amount_yi": 17.41,
-          "shares_yi": 35.42,
-          "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
-        },
         {
           "date": "2026-12-04",
           "close": 2.535,
           "amount_yi": 23.44,
           "shares_yi": 35.42,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -2747,7 +4168,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 17.05,
           "shares_yi": 35.42,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -2755,7 +4178,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 19.9,
           "shares_yi": 35.42,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -2763,7 +4188,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 20.74,
           "shares_yi": 35.42,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -2771,7 +4198,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 17.61,
           "shares_yi": 35.42,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -2779,7 +4208,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 19.41,
           "shares_yi": 35.42,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -2787,7 +4218,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 12.32,
           "shares_yi": 35.42,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -2795,7 +4228,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 16.63,
           "shares_yi": 35.42,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -2803,7 +4238,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 22.3,
           "shares_yi": 35.42,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -2811,7 +4248,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 18.13,
           "shares_yi": 35.42,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -2819,7 +4258,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 20.71,
           "shares_yi": 35.42,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -2827,7 +4268,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 27.22,
           "shares_yi": 35.42,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -2835,7 +4278,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 28.77,
           "shares_yi": 29.88,
           "share_delta_yi": -5.54,
-          "net_flow_yi": -14.21
+          "net_flow_yi": -14.21,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -2843,7 +4288,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 20.61,
           "shares_yi": 32.65,
           "share_delta_yi": 2.77,
-          "net_flow_yi": 6.94
+          "net_flow_yi": 6.94,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -2851,7 +4298,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 45.65,
           "shares_yi": 35.9,
           "share_delta_yi": 3.25,
-          "net_flow_yi": 8.24
+          "net_flow_yi": 8.24,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -2859,7 +4308,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 16.14,
           "shares_yi": 38.74,
           "share_delta_yi": 2.84,
-          "net_flow_yi": 7.06
+          "net_flow_yi": 7.06,
+          "late_30m_ratio_pct": 7.14,
+          "late_30m_amount_yi": 1.15
         },
         {
           "date": "2026-12-28",
@@ -2867,23 +4318,39 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 18.41,
           "shares_yi": 41.67,
           "share_delta_yi": 2.93,
-          "net_flow_yi": 7.25
+          "net_flow_yi": 7.25,
+          "late_30m_ratio_pct": 11.29,
+          "late_30m_amount_yi": 2.08
         },
         {
           "date": "2026-12-29",
           "close": 2.484,
           "amount_yi": 23.49,
-          "shares_yi": 47.88,
-          "share_delta_yi": 6.21,
-          "net_flow_yi": 15.43
+          "shares_yi": 44.94,
+          "share_delta_yi": 3.27,
+          "net_flow_yi": 8.12,
+          "late_30m_ratio_pct": 4.63,
+          "late_30m_amount_yi": 1.09
         },
         {
           "date": "2026-12-30",
           "close": 2.463,
-          "amount_yi": 22.6,
+          "amount_yi": 22.64,
+          "shares_yi": 47.88,
+          "share_delta_yi": 2.94,
+          "net_flow_yi": 7.24,
+          "late_30m_ratio_pct": 7.78,
+          "late_30m_amount_yi": 1.76
+        },
+        {
+          "date": "2026-12-31",
+          "close": 2.51,
+          "amount_yi": 15.14,
           "shares_yi": 47.88,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -2897,26 +4364,79 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金资管"
       ],
       "note": "沪市中证1000第二梯队主力，近期申赎弹性显著",
-      "trade_date": "2026-12-30",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
       "share_data_date": "2026-12-30",
-      "has_today_official_shares": true,
-      "price": 2.462,
-      "prev_close": 2.484,
-      "change_1d_pct": -0.89,
-      "amount_1d_yi": 21.49,
-      "volume_wan_lots": 872.91,
-      "turnover_pct": 10.71,
-      "avg_amount_5d_yi": 18.36,
-      "avg_amount_20d_yi": 21.49,
-      "vol_ratio_20d": 1.0,
-      "vol_ratio_5d": 1.27,
-      "intraday_dip_pct": -2.21,
-      "intraday_rebound_ratio": 0.49,
-      "change_5d_pct": -1.64,
-      "amount_5d_total_yi": 91.82,
-      "amount_5d_vs_20d_pct": -14.6,
+      "has_today_official_shares": false,
+      "price": 2.505,
+      "prev_close": 2.462,
+      "change_1d_pct": 1.75,
+      "amount_1d_yi": 8.94,
+      "volume_wan_lots": 358.89,
+      "turnover_pct": 4.4,
+      "avg_amount_5d_yi": 17.22,
+      "avg_amount_20d_yi": 21.98,
+      "vol_ratio_20d": 1.08,
+      "vol_ratio_5d": 1.3,
+      "intraday_dip_pct": -0.45,
+      "intraday_rebound_ratio": 0.84,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 1.74,
+      "late_15m_amount_yi": 0.44,
+      "late_30m_ratio_pct": 8.11,
+      "late_15m_ratio_pct": 2.06,
+      "late_30m_intensity": 0.65,
+      "late_30m_return_pct": -0.16,
+      "avg_late_30m_ratio_5d_pct": 7.11,
+      "sum_late_30m_5d_yi": 5.45,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 24.12,
+          "late_30m_amount_yi": 1.48,
+          "late_15m_amount_yi": 1.03,
+          "late_30m_ratio_pct": 6.13,
+          "late_15m_ratio_pct": 4.29,
+          "late_30m_intensity": 0.49,
+          "late_30m_return_pct": -0.28
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 14.3,
+          "late_30m_amount_yi": 1.04,
+          "late_15m_amount_yi": 0.53,
+          "late_30m_ratio_pct": 7.25,
+          "late_15m_ratio_pct": 3.68,
+          "late_30m_intensity": 0.58,
+          "late_30m_return_pct": -0.08
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 17.11,
+          "late_30m_amount_yi": 1.19,
+          "late_15m_amount_yi": 0.58,
+          "late_30m_ratio_pct": 6.95,
+          "late_15m_ratio_pct": 3.4,
+          "late_30m_intensity": 0.56,
+          "late_30m_return_pct": 0.16
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 21.49,
+          "late_30m_amount_yi": 1.74,
+          "late_15m_amount_yi": 0.44,
+          "late_30m_ratio_pct": 8.11,
+          "late_15m_ratio_pct": 2.06,
+          "late_30m_intensity": 0.65,
+          "late_30m_return_pct": -0.16
+        }
+      ],
+      "change_5d_pct": -1.11,
+      "amount_5d_total_yi": 86.1,
+      "amount_5d_vs_20d_pct": -21.7,
       "latest_shares_yi": 81.53,
-      "total_aum_yi": 200.72,
+      "total_aum_yi": 204.22,
       "share_change_1d_yi": 1.12,
       "share_change_1d_pct": 1.39,
       "net_flow_1d_yi": 2.76,
@@ -2931,31 +4451,31 @@ window.__ETF_DASHBOARD_DATA__ = {
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 58.5,
       "nt_est_shares_yi": 47.69,
-      "nt_est_value_yi": 117.42,
+      "nt_est_value_yi": 119.47,
       "nt_est_value_range_yi": [
-        103.3,
-        131.5
+        105.1,
+        133.8
       ],
       "nt_est_flow_1d_yi": 1.16,
-      "nt_est_flow_5d_yi": 12.21,
-      "nt_activity_score": 45,
+      "nt_est_flow_5d_yi": 11.49,
+      "linked_futures": "IM",
+      "futures_citic_ns_chg_1d": -391,
+      "futures_citic_ns_chg_5d": 403,
+      "arb_offset_ratio_pct": 9.1,
+      "nt_purity_pct": 90.9,
+      "nt_purity_tag": "高纯度单边多头",
+      "nt_activity_score": 58,
       "nt_action_tag": "稳步净流入",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 2.636,
-          "amount_yi": 10.44,
-          "shares_yi": 29.51,
-          "share_delta_yi": -0.16,
-          "net_flow_yi": -0.42
-        },
         {
           "date": "2026-12-04",
           "close": 2.531,
           "amount_yi": 13.28,
           "shares_yi": 28.67,
           "share_delta_yi": -0.84,
-          "net_flow_yi": -2.13
+          "net_flow_yi": -2.13,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -2963,7 +4483,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 10.87,
           "shares_yi": 28.99,
           "share_delta_yi": 0.32,
-          "net_flow_yi": 0.8
+          "net_flow_yi": 0.8,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -2971,7 +4493,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 16.42,
           "shares_yi": 31.75,
           "share_delta_yi": 2.76,
-          "net_flow_yi": 7.12
+          "net_flow_yi": 7.12,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -2979,7 +4503,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 14.09,
           "shares_yi": 30.89,
           "share_delta_yi": -0.86,
-          "net_flow_yi": -2.19
+          "net_flow_yi": -2.19,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -2987,7 +4513,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 19.41,
           "shares_yi": 31.73,
           "share_delta_yi": 0.84,
-          "net_flow_yi": 2.17
+          "net_flow_yi": 2.17,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -2995,7 +4523,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 69.8,
           "shares_yi": 53.33,
           "share_delta_yi": 21.6,
-          "net_flow_yi": 55.38
+          "net_flow_yi": 55.38,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -3003,7 +4533,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 15.25,
           "shares_yi": 52.37,
           "share_delta_yi": -0.96,
-          "net_flow_yi": -2.48
+          "net_flow_yi": -2.48,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -3011,7 +4543,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 35.44,
           "shares_yi": 60.61,
           "share_delta_yi": 8.24,
-          "net_flow_yi": 21.35
+          "net_flow_yi": 21.35,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -3019,7 +4553,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 56.05,
           "shares_yi": 75.85,
           "share_delta_yi": 15.24,
-          "net_flow_yi": 39.47
+          "net_flow_yi": 39.47,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -3027,7 +4563,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 14.63,
           "shares_yi": 76.25,
           "share_delta_yi": 0.4,
-          "net_flow_yi": 1.04
+          "net_flow_yi": 1.04,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -3035,7 +4573,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 18.2,
           "shares_yi": 75.63,
           "share_delta_yi": -0.62,
-          "net_flow_yi": -1.59
+          "net_flow_yi": -1.59,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -3043,7 +4583,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 18.75,
           "shares_yi": 77.03,
           "share_delta_yi": 1.4,
-          "net_flow_yi": 3.66
+          "net_flow_yi": 3.66,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -3051,7 +4593,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 20.7,
           "shares_yi": 74.97,
           "share_delta_yi": -2.06,
-          "net_flow_yi": -5.28
+          "net_flow_yi": -5.28,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -3059,7 +4603,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 14.48,
           "shares_yi": 74.31,
           "share_delta_yi": -0.66,
-          "net_flow_yi": -1.65
+          "net_flow_yi": -1.65,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -3067,7 +4613,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 14.7,
           "shares_yi": 73.33,
           "share_delta_yi": -0.98,
-          "net_flow_yi": -2.48
+          "net_flow_yi": -2.48,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -3075,7 +4623,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 24.21,
           "shares_yi": 77.65,
           "share_delta_yi": 4.32,
-          "net_flow_yi": 10.71
+          "net_flow_yi": 10.71,
+          "late_30m_ratio_pct": 6.13,
+          "late_30m_amount_yi": 1.48
         },
         {
           "date": "2026-12-28",
@@ -3083,7 +4633,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 14.3,
           "shares_yi": 78.63,
           "share_delta_yi": 0.98,
-          "net_flow_yi": 2.41
+          "net_flow_yi": 2.41,
+          "late_30m_ratio_pct": 7.25,
+          "late_30m_amount_yi": 1.04
         },
         {
           "date": "2026-12-29",
@@ -3091,15 +4643,29 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 17.12,
           "shares_yi": 80.41,
           "share_delta_yi": 1.78,
-          "net_flow_yi": 4.42
+          "net_flow_yi": 4.42,
+          "late_30m_ratio_pct": 6.95,
+          "late_30m_amount_yi": 1.19
         },
         {
           "date": "2026-12-30",
           "close": 2.462,
-          "amount_yi": 21.49,
+          "amount_yi": 21.53,
           "shares_yi": 81.53,
           "share_delta_yi": 1.12,
-          "net_flow_yi": 2.76
+          "net_flow_yi": 2.76,
+          "late_30m_ratio_pct": 8.11,
+          "late_30m_amount_yi": 1.74
+        },
+        {
+          "date": "2026-12-31",
+          "close": 2.505,
+          "amount_yi": 8.94,
+          "shares_yi": 81.53,
+          "share_delta_yi": 0.0,
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -3113,65 +4679,118 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金资管"
       ],
       "note": "深市中证1000配套持仓品种",
-      "trade_date": "2026-12-30",
-      "share_data_date": "2026-12-29",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
+      "share_data_date": "2026-12-30",
       "has_today_official_shares": false,
-      "price": 2.471,
-      "prev_close": 2.491,
-      "change_1d_pct": -0.8,
-      "amount_1d_yi": 14.21,
-      "volume_wan_lots": 573.08,
-      "turnover_pct": 41.07,
-      "avg_amount_5d_yi": 8.26,
-      "avg_amount_20d_yi": 6.64,
-      "vol_ratio_20d": 2.14,
-      "vol_ratio_5d": 2.06,
-      "intraday_dip_pct": -2.01,
-      "intraday_rebound_ratio": 0.45,
-      "change_5d_pct": -1.94,
-      "amount_5d_total_yi": 41.29,
-      "amount_5d_vs_20d_pct": 24.4,
+      "price": 2.519,
+      "prev_close": 2.471,
+      "change_1d_pct": 1.94,
+      "amount_1d_yi": 7.18,
+      "volume_wan_lots": 286.84,
+      "turnover_pct": 17.31,
+      "avg_amount_5d_yi": 8.62,
+      "avg_amount_20d_yi": 7.12,
+      "vol_ratio_20d": 2.69,
+      "vol_ratio_5d": 2.32,
+      "intraday_dip_pct": -0.45,
+      "intraday_rebound_ratio": 0.89,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 1.69,
+      "late_15m_amount_yi": 0.72,
+      "late_30m_ratio_pct": 11.92,
+      "late_15m_ratio_pct": 5.07,
+      "late_30m_intensity": 0.95,
+      "late_30m_return_pct": -0.36,
+      "avg_late_30m_ratio_5d_pct": 8.71,
+      "sum_late_30m_5d_yi": 3.34,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 6.87,
+          "late_30m_amount_yi": 0.75,
+          "late_15m_amount_yi": 0.53,
+          "late_30m_ratio_pct": 10.9,
+          "late_15m_ratio_pct": 7.78,
+          "late_30m_intensity": 0.87,
+          "late_30m_return_pct": -0.16
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 7.47,
+          "late_30m_amount_yi": 0.45,
+          "late_15m_amount_yi": 0.16,
+          "late_30m_ratio_pct": 5.98,
+          "late_15m_ratio_pct": 2.16,
+          "late_30m_intensity": 0.48,
+          "late_30m_return_pct": -0.16
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 7.37,
+          "late_30m_amount_yi": 0.45,
+          "late_15m_amount_yi": 0.22,
+          "late_30m_ratio_pct": 6.05,
+          "late_15m_ratio_pct": 2.96,
+          "late_30m_intensity": 0.48,
+          "late_30m_return_pct": -0.04
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 14.21,
+          "late_30m_amount_yi": 1.69,
+          "late_15m_amount_yi": 0.72,
+          "late_30m_ratio_pct": 11.92,
+          "late_15m_ratio_pct": 5.07,
+          "late_30m_intensity": 0.95,
+          "late_30m_return_pct": -0.36
+        }
+      ],
+      "change_5d_pct": -1.06,
+      "amount_5d_total_yi": 43.1,
+      "amount_5d_vs_20d_pct": 21.1,
       "latest_shares_yi": 16.57,
-      "total_aum_yi": 40.95,
-      "share_change_1d_yi": 3.13,
-      "share_change_1d_pct": 23.31,
-      "net_flow_1d_yi": 7.8,
-      "share_change_5d_yi": 4.52,
-      "share_change_5d_pct": 37.53,
-      "net_flow_5d_yi": 11.29,
+      "total_aum_yi": 41.75,
+      "share_change_1d_yi": 2.62,
+      "share_change_1d_pct": 18.79,
+      "net_flow_1d_yi": 6.48,
+      "share_change_5d_yi": 4.19,
+      "share_change_5d_pct": 33.88,
+      "net_flow_5d_yi": 10.42,
       "share_change_20d_yi": 6.33,
-      "net_flow_20d_yi": 15.95,
-      "consecutive_flow_days": 6,
+      "net_flow_20d_yi": 15.91,
+      "consecutive_flow_days": 7,
       "baseline_nt_ratio_pct": 45.0,
       "disclosed_inst_ratio_pct": 71.0,
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 45.0,
       "nt_est_shares_yi": 7.46,
-      "nt_est_value_yi": 18.43,
+      "nt_est_value_yi": 18.79,
       "nt_est_value_range_yi": [
-        16.2,
-        20.6
+        16.5,
+        21.0
       ],
-      "nt_est_flow_1d_yi": 4.45,
-      "nt_est_flow_5d_yi": 3.66,
-      "nt_activity_score": 82,
+      "nt_est_flow_1d_yi": 3.99,
+      "nt_est_flow_5d_yi": 3.18,
+      "linked_futures": "IM",
+      "futures_citic_ns_chg_1d": -391,
+      "futures_citic_ns_chg_5d": 403,
+      "arb_offset_ratio_pct": 9.1,
+      "nt_purity_pct": 90.9,
+      "nt_purity_tag": "高纯度单边多头",
+      "nt_activity_score": 78,
       "nt_action_tag": "稳步净流入",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 2.642,
-          "amount_yi": 3.93,
-          "shares_yi": 10.24,
-          "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
-        },
         {
           "date": "2026-12-04",
           "close": 2.538,
           "amount_yi": 6.86,
           "shares_yi": 10.24,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -3179,7 +4798,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.87,
           "shares_yi": 10.24,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -3187,7 +4808,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.18,
           "shares_yi": 10.24,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -3195,7 +4818,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.55,
           "shares_yi": 10.24,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -3203,7 +4828,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 6.63,
           "shares_yi": 10.24,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -3211,7 +4838,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 8.23,
           "shares_yi": 10.24,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -3219,7 +4848,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.43,
           "shares_yi": 10.24,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -3227,7 +4858,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.05,
           "shares_yi": 10.24,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -3235,7 +4868,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.33,
           "shares_yi": 10.24,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -3243,7 +4878,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.11,
           "shares_yi": 10.24,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -3251,7 +4888,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.13,
           "shares_yi": 10.24,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -3259,7 +4898,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 9.77,
           "shares_yi": 10.24,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -3267,7 +4908,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 10.59,
           "shares_yi": 12.05,
           "share_delta_yi": 1.81,
-          "net_flow_yi": 4.66
+          "net_flow_yi": 4.66,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -3275,7 +4918,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.39,
           "shares_yi": 12.38,
           "share_delta_yi": 0.33,
-          "net_flow_yi": 0.83
+          "net_flow_yi": 0.83,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -3283,7 +4928,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.35,
           "shares_yi": 12.76,
           "share_delta_yi": 0.38,
-          "net_flow_yi": 0.97
+          "net_flow_yi": 0.97,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -3291,7 +4938,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 6.9,
           "shares_yi": 13.1,
           "share_delta_yi": 0.34,
-          "net_flow_yi": 0.85
+          "net_flow_yi": 0.85,
+          "late_30m_ratio_pct": 10.9,
+          "late_30m_amount_yi": 0.75
         },
         {
           "date": "2026-12-28",
@@ -3299,23 +4948,39 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 7.46,
           "shares_yi": 13.44,
           "share_delta_yi": 0.34,
-          "net_flow_yi": 0.84
+          "net_flow_yi": 0.84,
+          "late_30m_ratio_pct": 5.98,
+          "late_30m_amount_yi": 0.45
         },
         {
           "date": "2026-12-29",
           "close": 2.491,
           "amount_yi": 7.37,
-          "shares_yi": 16.57,
-          "share_delta_yi": 3.13,
-          "net_flow_yi": 7.8
+          "shares_yi": 13.95,
+          "share_delta_yi": 0.51,
+          "net_flow_yi": 1.28,
+          "late_30m_ratio_pct": 6.05,
+          "late_30m_amount_yi": 0.45
         },
         {
           "date": "2026-12-30",
           "close": 2.471,
-          "amount_yi": 14.21,
+          "amount_yi": 14.19,
+          "shares_yi": 16.57,
+          "share_delta_yi": 2.62,
+          "net_flow_yi": 6.48,
+          "late_30m_ratio_pct": 11.92,
+          "late_30m_amount_yi": 1.69
+        },
+        {
+          "date": "2026-12-31",
+          "close": 2.519,
+          "amount_yi": 7.18,
           "shares_yi": 16.57,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -3330,65 +4995,118 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金资管"
       ],
       "note": "双创成长头号风向标，尾盘脉冲放量频度居前",
-      "trade_date": "2026-12-30",
-      "share_data_date": "2026-12-29",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
+      "share_data_date": "2026-12-30",
       "has_today_official_shares": false,
-      "price": 2.212,
-      "prev_close": 2.215,
-      "change_1d_pct": -0.14,
-      "amount_1d_yi": 73.47,
-      "volume_wan_lots": 3327.2,
-      "turnover_pct": 4.87,
-      "avg_amount_5d_yi": 86.08,
-      "avg_amount_20d_yi": 102.33,
-      "vol_ratio_20d": 0.72,
-      "vol_ratio_5d": 0.83,
-      "intraday_dip_pct": -1.22,
-      "intraday_rebound_ratio": 0.53,
-      "change_5d_pct": -1.38,
-      "amount_5d_total_yi": 430.39,
-      "amount_5d_vs_20d_pct": -15.9,
+      "price": 2.229,
+      "prev_close": 2.212,
+      "change_1d_pct": 0.77,
+      "amount_1d_yi": 34.49,
+      "volume_wan_lots": 1555.97,
+      "turnover_pct": 2.27,
+      "avg_amount_5d_yi": 78.09,
+      "avg_amount_20d_yi": 98.22,
+      "vol_ratio_20d": 0.94,
+      "vol_ratio_5d": 1.07,
+      "intraday_dip_pct": -0.45,
+      "intraday_rebound_ratio": 0.87,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 6.18,
+      "late_15m_amount_yi": 3.22,
+      "late_30m_ratio_pct": 8.41,
+      "late_15m_ratio_pct": 4.38,
+      "late_30m_intensity": 0.67,
+      "late_30m_return_pct": -0.14,
+      "avg_late_30m_ratio_5d_pct": 13.56,
+      "sum_late_30m_5d_yi": 54.43,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 91.45,
+          "late_30m_amount_yi": 10.2,
+          "late_15m_amount_yi": 6.07,
+          "late_30m_ratio_pct": 11.16,
+          "late_15m_ratio_pct": 6.64,
+          "late_30m_intensity": 0.89,
+          "late_30m_return_pct": -0.36
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 121.95,
+          "late_30m_amount_yi": 32.5,
+          "late_15m_amount_yi": 18.39,
+          "late_30m_ratio_pct": 26.65,
+          "late_15m_ratio_pct": 15.08,
+          "late_30m_intensity": 2.13,
+          "late_30m_return_pct": 0.23
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 69.21,
+          "late_30m_amount_yi": 5.55,
+          "late_15m_amount_yi": 3.4,
+          "late_30m_ratio_pct": 8.01,
+          "late_15m_ratio_pct": 4.91,
+          "late_30m_intensity": 0.64,
+          "late_30m_return_pct": 0.0
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 73.47,
+          "late_30m_amount_yi": 6.18,
+          "late_15m_amount_yi": 3.22,
+          "late_30m_ratio_pct": 8.41,
+          "late_15m_ratio_pct": 4.38,
+          "late_30m_intensity": 0.67,
+          "late_30m_return_pct": -0.14
+        }
+      ],
+      "change_5d_pct": -1.15,
+      "amount_5d_total_yi": 390.44,
+      "amount_5d_vs_20d_pct": -20.5,
       "latest_shares_yi": 686.86,
-      "total_aum_yi": 1519.34,
-      "share_change_1d_yi": 10.27,
-      "share_change_1d_pct": 1.52,
-      "net_flow_1d_yi": 22.75,
-      "share_change_5d_yi": 52.68,
-      "share_change_5d_pct": 8.31,
-      "net_flow_5d_yi": 117.35,
+      "total_aum_yi": 1531.02,
+      "share_change_1d_yi": 4.11,
+      "share_change_1d_pct": 0.6,
+      "net_flow_1d_yi": 9.09,
+      "share_change_5d_yi": 43.01,
+      "share_change_5d_pct": 6.68,
+      "net_flow_5d_yi": 95.64,
       "share_change_20d_yi": 110.74,
-      "net_flow_20d_yi": 250.89,
-      "consecutive_flow_days": 6,
+      "net_flow_20d_yi": 250.87,
+      "consecutive_flow_days": 7,
       "baseline_nt_ratio_pct": 46.5,
       "disclosed_inst_ratio_pct": 63.2,
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 46.5,
       "nt_est_shares_yi": 319.39,
-      "nt_est_value_yi": 706.5,
+      "nt_est_value_yi": 711.92,
       "nt_est_value_range_yi": [
-        621.7,
-        791.3
+        626.5,
+        797.4
       ],
-      "nt_est_flow_1d_yi": 7.62,
-      "nt_est_flow_5d_yi": 66.3,
-      "nt_activity_score": 61,
+      "nt_est_flow_1d_yi": 3.28,
+      "nt_est_flow_5d_yi": 54.04,
+      "linked_futures": "IM",
+      "futures_citic_ns_chg_1d": -391,
+      "futures_citic_ns_chg_5d": 403,
+      "arb_offset_ratio_pct": 1.8,
+      "nt_purity_pct": 98.2,
+      "nt_purity_tag": "高纯度单边多头",
+      "nt_activity_score": 48,
       "nt_action_tag": "稳步净流入",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 2.479,
-          "amount_yi": 102.26,
-          "shares_yi": 576.12,
-          "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
-        },
         {
           "date": "2026-12-04",
           "close": 2.37,
           "amount_yi": 190.41,
           "shares_yi": 576.12,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -3396,7 +5114,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 155.2,
           "shares_yi": 576.12,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -3404,7 +5124,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 100.38,
           "shares_yi": 576.12,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -3412,7 +5134,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 82.78,
           "shares_yi": 576.12,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -3420,7 +5144,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 114.49,
           "shares_yi": 576.12,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -3428,7 +5154,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 144.75,
           "shares_yi": 576.12,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -3436,7 +5164,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 77.18,
           "shares_yi": 576.12,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -3444,7 +5174,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 71.71,
           "shares_yi": 576.12,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -3452,7 +5184,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 90.62,
           "shares_yi": 576.12,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -3460,7 +5194,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 73.36,
           "shares_yi": 576.12,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -3468,7 +5204,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 81.95,
           "shares_yi": 576.12,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -3476,7 +5214,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 67.3,
           "shares_yi": 576.12,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -3484,7 +5224,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 95.96,
           "shares_yi": 634.18,
           "share_delta_yi": 58.06,
-          "net_flow_yi": 133.54
+          "net_flow_yi": 133.54,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -3492,7 +5234,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 85.53,
           "shares_yi": 643.85,
           "share_delta_yi": 9.67,
-          "net_flow_yi": 21.69
+          "net_flow_yi": 21.69,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -3500,7 +5244,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 74.48,
           "shares_yi": 656.4,
           "share_delta_yi": 12.55,
-          "net_flow_yi": 28.3
+          "net_flow_yi": 28.3,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -3508,7 +5254,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 91.62,
           "shares_yi": 668.12,
           "share_delta_yi": 11.72,
-          "net_flow_yi": 25.85
+          "net_flow_yi": 25.85,
+          "late_30m_ratio_pct": 11.16,
+          "late_30m_amount_yi": 10.2
         },
         {
           "date": "2026-12-28",
@@ -3516,23 +5264,39 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 121.62,
           "shares_yi": 676.59,
           "share_delta_yi": 8.47,
-          "net_flow_yi": 18.76
+          "net_flow_yi": 18.76,
+          "late_30m_ratio_pct": 26.65,
+          "late_30m_amount_yi": 32.5
         },
         {
           "date": "2026-12-29",
           "close": 2.215,
           "amount_yi": 69.2,
-          "shares_yi": 686.86,
-          "share_delta_yi": 10.27,
-          "net_flow_yi": 22.75
+          "shares_yi": 682.75,
+          "share_delta_yi": 6.16,
+          "net_flow_yi": 13.64,
+          "late_30m_ratio_pct": 8.01,
+          "late_30m_amount_yi": 5.55
         },
         {
           "date": "2026-12-30",
           "close": 2.212,
-          "amount_yi": 73.47,
+          "amount_yi": 73.51,
+          "shares_yi": 686.86,
+          "share_delta_yi": 4.11,
+          "net_flow_yi": 9.09,
+          "late_30m_ratio_pct": 8.41,
+          "late_30m_amount_yi": 6.18
+        },
+        {
+          "date": "2026-12-31",
+          "close": 2.229,
+          "amount_yi": 34.49,
           "shares_yi": 686.86,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -3546,65 +5310,118 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金投资"
       ],
       "note": "汇金投资直接持有并逆势加仓的创业板品种",
-      "trade_date": "2026-12-30",
-      "share_data_date": "2026-12-29",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
+      "share_data_date": "2026-12-30",
       "has_today_official_shares": false,
-      "price": 1.147,
-      "prev_close": 1.15,
-      "change_1d_pct": -0.26,
-      "amount_1d_yi": 4.88,
-      "volume_wan_lots": 426.23,
-      "turnover_pct": 5.55,
-      "avg_amount_5d_yi": 4.09,
-      "avg_amount_20d_yi": 4.06,
-      "vol_ratio_20d": 1.2,
-      "vol_ratio_5d": 1.27,
-      "intraday_dip_pct": -1.3,
-      "intraday_rebound_ratio": 0.5,
-      "change_5d_pct": -1.55,
-      "amount_5d_total_yi": 20.46,
-      "amount_5d_vs_20d_pct": 0.7,
+      "price": 1.157,
+      "prev_close": 1.147,
+      "change_1d_pct": 0.87,
+      "amount_1d_yi": 2.28,
+      "volume_wan_lots": 198.06,
+      "turnover_pct": 2.57,
+      "avg_amount_5d_yi": 4.02,
+      "avg_amount_20d_yi": 4.07,
+      "vol_ratio_20d": 1.5,
+      "vol_ratio_5d": 1.49,
+      "intraday_dip_pct": -0.52,
+      "intraday_rebound_ratio": 0.94,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 0.28,
+      "late_15m_amount_yi": 0.09,
+      "late_30m_ratio_pct": 5.83,
+      "late_15m_ratio_pct": 1.78,
+      "late_30m_intensity": 0.47,
+      "late_30m_return_pct": -0.09,
+      "avg_late_30m_ratio_5d_pct": 11.52,
+      "sum_late_30m_5d_yi": 2.05,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 4.64,
+          "late_30m_amount_yi": 0.57,
+          "late_15m_amount_yi": 0.31,
+          "late_30m_ratio_pct": 12.28,
+          "late_15m_ratio_pct": 6.72,
+          "late_30m_intensity": 0.98,
+          "late_30m_return_pct": -0.43
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 3.74,
+          "late_30m_amount_yi": 0.35,
+          "late_15m_amount_yi": 0.18,
+          "late_30m_ratio_pct": 9.25,
+          "late_15m_ratio_pct": 4.77,
+          "late_30m_intensity": 0.74,
+          "late_30m_return_pct": 0.17
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 4.55,
+          "late_30m_amount_yi": 0.85,
+          "late_15m_amount_yi": 0.15,
+          "late_30m_ratio_pct": 18.7,
+          "late_15m_ratio_pct": 3.3,
+          "late_30m_intensity": 1.5,
+          "late_30m_return_pct": 0.09
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 4.88,
+          "late_30m_amount_yi": 0.28,
+          "late_15m_amount_yi": 0.09,
+          "late_30m_ratio_pct": 5.83,
+          "late_15m_ratio_pct": 1.78,
+          "late_30m_intensity": 0.47,
+          "late_30m_return_pct": -0.09
+        }
+      ],
+      "change_5d_pct": -1.11,
+      "amount_5d_total_yi": 20.11,
+      "amount_5d_vs_20d_pct": -1.1,
       "latest_shares_yi": 77.16,
-      "total_aum_yi": 88.5,
-      "share_change_1d_yi": 1.5,
-      "share_change_1d_pct": 1.98,
-      "net_flow_1d_yi": 1.72,
-      "share_change_5d_yi": 5.23,
-      "share_change_5d_pct": 7.27,
-      "net_flow_5d_yi": 6.03,
+      "total_aum_yi": 89.27,
+      "share_change_1d_yi": 0.38,
+      "share_change_1d_pct": 0.49,
+      "net_flow_1d_yi": 0.43,
+      "share_change_5d_yi": 4.36,
+      "share_change_5d_pct": 5.98,
+      "net_flow_5d_yi": 5.02,
       "share_change_20d_yi": 11.31,
       "net_flow_20d_yi": 13.3,
-      "consecutive_flow_days": 6,
+      "consecutive_flow_days": 7,
       "baseline_nt_ratio_pct": 54.0,
       "disclosed_inst_ratio_pct": 17.8,
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 39.5,
       "nt_est_shares_yi": 30.49,
-      "nt_est_value_yi": 34.97,
+      "nt_est_value_yi": 35.28,
       "nt_est_value_range_yi": [
-        30.8,
-        39.2
+        31.0,
+        39.5
       ],
-      "nt_est_flow_1d_yi": 0.49,
-      "nt_est_flow_5d_yi": 1.72,
-      "nt_activity_score": 66,
+      "nt_est_flow_1d_yi": 0.12,
+      "nt_est_flow_5d_yi": 1.43,
+      "linked_futures": "IM",
+      "futures_citic_ns_chg_1d": -391,
+      "futures_citic_ns_chg_5d": 403,
+      "arb_offset_ratio_pct": 1.3,
+      "nt_purity_pct": 98.7,
+      "nt_purity_tag": "常态低套利噪音",
+      "nt_activity_score": 47,
       "nt_action_tag": "底仓锁仓观望",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 1.287,
-          "amount_yi": 3.37,
-          "shares_yi": 65.85,
-          "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
-        },
         {
           "date": "2026-12-04",
           "close": 1.231,
           "amount_yi": 6.18,
           "shares_yi": 65.85,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -3612,7 +5429,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.04,
           "shares_yi": 65.85,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -3620,7 +5439,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.3,
           "shares_yi": 65.85,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -3628,7 +5449,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.97,
           "shares_yi": 65.85,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -3636,7 +5459,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 5.36,
           "shares_yi": 65.85,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -3644,7 +5469,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.65,
           "shares_yi": 65.85,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -3652,7 +5479,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.01,
           "shares_yi": 65.85,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -3660,7 +5489,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.54,
           "shares_yi": 65.85,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -3668,7 +5499,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.19,
           "shares_yi": 65.85,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -3676,7 +5509,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.32,
           "shares_yi": 65.85,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -3684,7 +5519,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.95,
           "shares_yi": 65.85,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -3692,7 +5529,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.36,
           "shares_yi": 65.85,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -3700,7 +5539,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.94,
           "shares_yi": 71.93,
           "share_delta_yi": 6.08,
-          "net_flow_yi": 7.27
+          "net_flow_yi": 7.27,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -3708,7 +5549,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.67,
           "shares_yi": 72.8,
           "share_delta_yi": 0.87,
-          "net_flow_yi": 1.01
+          "net_flow_yi": 1.01,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -3716,7 +5559,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 2.64,
           "shares_yi": 73.65,
           "share_delta_yi": 0.85,
-          "net_flow_yi": 0.99
+          "net_flow_yi": 0.99,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -3724,7 +5569,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 4.65,
           "shares_yi": 74.72,
           "share_delta_yi": 1.07,
-          "net_flow_yi": 1.23
+          "net_flow_yi": 1.23,
+          "late_30m_ratio_pct": 12.28,
+          "late_30m_amount_yi": 0.57
         },
         {
           "date": "2026-12-28",
@@ -3732,23 +5579,39 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 3.74,
           "shares_yi": 75.66,
           "share_delta_yi": 0.94,
-          "net_flow_yi": 1.08
+          "net_flow_yi": 1.08,
+          "late_30m_ratio_pct": 9.25,
+          "late_30m_amount_yi": 0.35
         },
         {
           "date": "2026-12-29",
           "close": 1.15,
           "amount_yi": 4.55,
-          "shares_yi": 77.16,
-          "share_delta_yi": 1.5,
-          "net_flow_yi": 1.72
+          "shares_yi": 76.78,
+          "share_delta_yi": 1.12,
+          "net_flow_yi": 1.29,
+          "late_30m_ratio_pct": 18.7,
+          "late_30m_amount_yi": 0.85
         },
         {
           "date": "2026-12-30",
           "close": 1.147,
-          "amount_yi": 4.88,
+          "amount_yi": 4.89,
+          "shares_yi": 77.16,
+          "share_delta_yi": 0.38,
+          "net_flow_yi": 0.43,
+          "late_30m_ratio_pct": 5.83,
+          "late_30m_amount_yi": 0.28
+        },
+        {
+          "date": "2026-12-31",
+          "close": 1.157,
+          "amount_yi": 2.28,
           "shares_yi": 77.16,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -3763,26 +5626,79 @@ window.__ETF_DASHBOARD_DATA__ = {
         "国新投资"
       ],
       "note": "硬科技流动性最大载体，近期增量资金流入核心品种",
-      "trade_date": "2026-12-30",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
       "share_data_date": "2026-12-30",
-      "has_today_official_shares": true,
-      "price": 1.29,
-      "prev_close": 1.289,
-      "change_1d_pct": 0.08,
-      "amount_1d_yi": 65.88,
-      "volume_wan_lots": 5129.68,
-      "turnover_pct": 4.74,
-      "avg_amount_5d_yi": 70.8,
-      "avg_amount_20d_yi": 89.43,
-      "vol_ratio_20d": 0.74,
-      "vol_ratio_5d": 0.89,
-      "intraday_dip_pct": -1.86,
-      "intraday_rebound_ratio": 0.63,
-      "change_5d_pct": -2.05,
-      "amount_5d_total_yi": 354.02,
-      "amount_5d_vs_20d_pct": -20.8,
+      "has_today_official_shares": false,
+      "price": 1.301,
+      "prev_close": 1.29,
+      "change_1d_pct": 0.85,
+      "amount_1d_yi": 29.59,
+      "volume_wan_lots": 2289.87,
+      "turnover_pct": 2.12,
+      "avg_amount_5d_yi": 60.67,
+      "avg_amount_20d_yi": 86.95,
+      "vol_ratio_20d": 0.91,
+      "vol_ratio_5d": 1.11,
+      "intraday_dip_pct": -0.7,
+      "intraday_rebound_ratio": 0.87,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 5.28,
+      "late_15m_amount_yi": 2.82,
+      "late_30m_ratio_pct": 8.02,
+      "late_15m_ratio_pct": 4.28,
+      "late_30m_intensity": 0.64,
+      "late_30m_return_pct": -0.08,
+      "avg_late_30m_ratio_5d_pct": 12.75,
+      "sum_late_30m_5d_yi": 35.89,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 81.61,
+          "late_30m_amount_yi": 15.75,
+          "late_15m_amount_yi": 5.89,
+          "late_30m_ratio_pct": 19.3,
+          "late_15m_ratio_pct": 7.21,
+          "late_30m_intensity": 1.54,
+          "late_30m_return_pct": -0.46
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 61.65,
+          "late_30m_amount_yi": 8.81,
+          "late_15m_amount_yi": 4.42,
+          "late_30m_ratio_pct": 14.29,
+          "late_15m_ratio_pct": 7.16,
+          "late_30m_intensity": 1.14,
+          "late_30m_return_pct": -0.31
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 64.31,
+          "late_30m_amount_yi": 6.05,
+          "late_15m_amount_yi": 3.78,
+          "late_30m_ratio_pct": 9.41,
+          "late_15m_ratio_pct": 5.88,
+          "late_30m_intensity": 0.75,
+          "late_30m_return_pct": 0.08
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 65.88,
+          "late_30m_amount_yi": 5.28,
+          "late_15m_amount_yi": 2.82,
+          "late_30m_ratio_pct": 8.02,
+          "late_15m_ratio_pct": 4.28,
+          "late_30m_intensity": 0.64,
+          "late_30m_return_pct": -0.08
+        }
+      ],
+      "change_5d_pct": -2.62,
+      "amount_5d_total_yi": 303.34,
+      "amount_5d_vs_20d_pct": -30.2,
       "latest_shares_yi": 1081.77,
-      "total_aum_yi": 1395.48,
+      "total_aum_yi": 1407.38,
       "share_change_1d_yi": 2.82,
       "share_change_1d_pct": 0.26,
       "net_flow_1d_yi": 3.64,
@@ -3797,31 +5713,31 @@ window.__ETF_DASHBOARD_DATA__ = {
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 35.0,
       "nt_est_shares_yi": 378.11,
-      "nt_est_value_yi": 487.76,
+      "nt_est_value_yi": 491.92,
       "nt_est_value_range_yi": [
-        429.2,
-        546.3
+        432.9,
+        550.9
       ],
-      "nt_est_flow_1d_yi": 0.92,
+      "nt_est_flow_1d_yi": 0.99,
       "nt_est_flow_5d_yi": 0.87,
+      "linked_futures": "IM",
+      "futures_citic_ns_chg_1d": -391,
+      "futures_citic_ns_chg_5d": 403,
+      "arb_offset_ratio_pct": 1.3,
+      "nt_purity_pct": 98.7,
+      "nt_purity_tag": "高纯度单边多头",
       "nt_activity_score": 33,
       "nt_action_tag": "稳步净流入",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 1.459,
-          "amount_yi": 88.26,
-          "shares_yi": 1047.66,
-          "share_delta_yi": 12.9,
-          "net_flow_yi": 18.82
-        },
         {
           "date": "2026-12-04",
           "close": 1.442,
           "amount_yi": 130.34,
           "shares_yi": 1041.84,
           "share_delta_yi": -5.82,
-          "net_flow_yi": -8.39
+          "net_flow_yi": -8.39,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -3829,7 +5745,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 105.24,
           "shares_yi": 1039.74,
           "share_delta_yi": -2.1,
-          "net_flow_yi": -2.94
+          "net_flow_yi": -2.94,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -3837,7 +5755,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 104.83,
           "shares_yi": 1037.79,
           "share_delta_yi": -1.95,
-          "net_flow_yi": -2.82
+          "net_flow_yi": -2.82,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -3845,7 +5765,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 90.38,
           "shares_yi": 1025.34,
           "share_delta_yi": -12.45,
-          "net_flow_yi": -18.21
+          "net_flow_yi": -18.21,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -3853,7 +5775,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 142.17,
           "shares_yi": 1035.12,
           "share_delta_yi": 9.78,
-          "net_flow_yi": 14.38
+          "net_flow_yi": 14.38,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -3861,7 +5785,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 102.8,
           "shares_yi": 1043.37,
           "share_delta_yi": 8.25,
-          "net_flow_yi": 11.77
+          "net_flow_yi": 11.77,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -3869,7 +5795,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 83.8,
           "shares_yi": 1059.21,
           "share_delta_yi": 15.84,
-          "net_flow_yi": 22.35
+          "net_flow_yi": 22.35,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -3877,7 +5805,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 74.45,
           "shares_yi": 1057.89,
           "share_delta_yi": -1.32,
-          "net_flow_yi": -1.87
+          "net_flow_yi": -1.87,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -3885,7 +5815,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 83.61,
           "shares_yi": 1057.59,
           "share_delta_yi": -0.3,
-          "net_flow_yi": -0.43
+          "net_flow_yi": -0.43,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -3893,7 +5825,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 69.45,
           "shares_yi": 1060.32,
           "share_delta_yi": 2.73,
-          "net_flow_yi": 3.87
+          "net_flow_yi": 3.87,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -3901,7 +5835,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 68.03,
           "shares_yi": 1059.84,
           "share_delta_yi": -0.48,
-          "net_flow_yi": -0.68
+          "net_flow_yi": -0.68,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -3909,7 +5845,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 66.83,
           "shares_yi": 1075.56,
           "share_delta_yi": 15.72,
-          "net_flow_yi": 22.13
+          "net_flow_yi": 22.13,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -3917,7 +5855,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 94.66,
           "shares_yi": 1083.24,
           "share_delta_yi": 7.68,
-          "net_flow_yi": 10.39
+          "net_flow_yi": 10.39,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -3925,7 +5865,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 80.07,
           "shares_yi": 1078.74,
           "share_delta_yi": -4.5,
-          "net_flow_yi": -5.93
+          "net_flow_yi": -5.93,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -3933,7 +5875,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 80.31,
           "shares_yi": 1070.13,
           "share_delta_yi": -8.61,
-          "net_flow_yi": -11.5
+          "net_flow_yi": -11.5,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -3941,7 +5885,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 81.82,
           "shares_yi": 1069.77,
           "share_delta_yi": -0.36,
-          "net_flow_yi": -0.47
+          "net_flow_yi": -0.47,
+          "late_30m_ratio_pct": 19.3,
+          "late_30m_amount_yi": 15.75
         },
         {
           "date": "2026-12-28",
@@ -3949,7 +5895,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 61.73,
           "shares_yi": 1078.05,
           "share_delta_yi": 8.28,
-          "net_flow_yi": 10.61
+          "net_flow_yi": 10.61,
+          "late_30m_ratio_pct": 14.29,
+          "late_30m_amount_yi": 8.81
         },
         {
           "date": "2026-12-29",
@@ -3957,15 +5905,29 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 64.28,
           "shares_yi": 1078.95,
           "share_delta_yi": 0.9,
-          "net_flow_yi": 1.16
+          "net_flow_yi": 1.16,
+          "late_30m_ratio_pct": 9.41,
+          "late_30m_amount_yi": 6.05
         },
         {
           "date": "2026-12-30",
           "close": 1.29,
-          "amount_yi": 65.88,
+          "amount_yi": 65.92,
           "shares_yi": 1081.77,
           "share_delta_yi": 2.82,
-          "net_flow_yi": 3.64
+          "net_flow_yi": 3.64,
+          "late_30m_ratio_pct": 8.02,
+          "late_30m_amount_yi": 5.28
+        },
+        {
+          "date": "2026-12-31",
+          "close": 1.301,
+          "amount_yi": 29.59,
+          "shares_yi": 1081.77,
+          "share_delta_yi": 0.0,
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -3980,26 +5942,79 @@ window.__ETF_DASHBOARD_DATA__ = {
         "中央汇金资管"
       ],
       "note": "汇金系科创板核心持仓品种，近期获百亿级净申购",
-      "trade_date": "2026-12-30",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
       "share_data_date": "2026-12-30",
-      "has_today_official_shares": true,
-      "price": 1.246,
-      "prev_close": 1.245,
-      "change_1d_pct": 0.08,
-      "amount_1d_yi": 24.41,
-      "volume_wan_lots": 1967.58,
-      "turnover_pct": 2.31,
-      "avg_amount_5d_yi": 44.84,
-      "avg_amount_20d_yi": 55.32,
-      "vol_ratio_20d": 0.44,
-      "vol_ratio_5d": 0.51,
-      "intraday_dip_pct": -1.93,
-      "intraday_rebound_ratio": 0.63,
-      "change_5d_pct": -1.97,
-      "amount_5d_total_yi": 224.22,
-      "amount_5d_vs_20d_pct": -18.9,
+      "has_today_official_shares": false,
+      "price": 1.256,
+      "prev_close": 1.246,
+      "change_1d_pct": 0.8,
+      "amount_1d_yi": 13.14,
+      "volume_wan_lots": 1052.84,
+      "turnover_pct": 1.24,
+      "avg_amount_5d_yi": 25.74,
+      "avg_amount_20d_yi": 54.7,
+      "vol_ratio_20d": 0.64,
+      "vol_ratio_5d": 0.78,
+      "intraday_dip_pct": -0.8,
+      "intraday_rebound_ratio": 0.87,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 1.87,
+      "late_15m_amount_yi": 0.82,
+      "late_30m_ratio_pct": 7.67,
+      "late_15m_ratio_pct": 3.34,
+      "late_30m_intensity": 0.61,
+      "late_30m_return_pct": -0.08,
+      "avg_late_30m_ratio_5d_pct": 11.44,
+      "sum_late_30m_5d_yi": 13.93,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 39.97,
+          "late_30m_amount_yi": 6.46,
+          "late_15m_amount_yi": 2.29,
+          "late_30m_ratio_pct": 16.17,
+          "late_15m_ratio_pct": 5.73,
+          "late_30m_intensity": 1.29,
+          "late_30m_return_pct": -0.39
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 24.44,
+          "late_30m_amount_yi": 2.68,
+          "late_15m_amount_yi": 1.42,
+          "late_30m_ratio_pct": 10.97,
+          "late_15m_ratio_pct": 5.79,
+          "late_30m_intensity": 0.88,
+          "late_30m_return_pct": -0.56
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 26.7,
+          "late_30m_amount_yi": 2.92,
+          "late_15m_amount_yi": 1.69,
+          "late_30m_ratio_pct": 10.95,
+          "late_15m_ratio_pct": 6.32,
+          "late_30m_intensity": 0.88,
+          "late_30m_return_pct": 0.08
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 24.41,
+          "late_30m_amount_yi": 1.87,
+          "late_15m_amount_yi": 0.82,
+          "late_30m_ratio_pct": 7.67,
+          "late_15m_ratio_pct": 3.34,
+          "late_30m_intensity": 0.61,
+          "late_30m_return_pct": -0.08
+        }
+      ],
+      "change_5d_pct": -2.71,
+      "amount_5d_total_yi": 128.72,
+      "amount_5d_vs_20d_pct": -52.9,
       "latest_shares_yi": 851.09,
-      "total_aum_yi": 1060.45,
+      "total_aum_yi": 1068.96,
       "share_change_1d_yi": -0.51,
       "share_change_1d_pct": -0.06,
       "net_flow_1d_yi": -0.64,
@@ -4014,31 +6029,31 @@ window.__ETF_DASHBOARD_DATA__ = {
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 49.5,
       "nt_est_shares_yi": 421.29,
-      "nt_est_value_yi": 524.92,
+      "nt_est_value_yi": 529.14,
       "nt_est_value_range_yi": [
-        461.9,
-        587.9
+        465.6,
+        592.6
       ],
       "nt_est_flow_1d_yi": -0.23,
       "nt_est_flow_5d_yi": 45.28,
-      "nt_activity_score": 40,
+      "linked_futures": "IM",
+      "futures_citic_ns_chg_1d": -391,
+      "futures_citic_ns_chg_5d": 403,
+      "arb_offset_ratio_pct": 2.3,
+      "nt_purity_pct": 97.7,
+      "nt_purity_tag": "高纯度单边多头",
+      "nt_activity_score": 37,
       "nt_action_tag": "稳步净流入",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 1.416,
-          "amount_yi": 24.72,
-          "shares_yi": 526.58,
-          "share_delta_yi": 3.09,
-          "net_flow_yi": 4.38
-        },
         {
           "date": "2026-12-04",
           "close": 1.395,
           "amount_yi": 111.2,
           "shares_yi": 573.74,
           "share_delta_yi": 47.16,
-          "net_flow_yi": 65.79
+          "net_flow_yi": 65.79,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
@@ -4046,7 +6061,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 33.47,
           "shares_yi": 574.58,
           "share_delta_yi": 0.84,
-          "net_flow_yi": 1.14
+          "net_flow_yi": 1.14,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
@@ -4054,7 +6071,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 55.14,
           "shares_yi": 587.33,
           "share_delta_yi": 12.75,
-          "net_flow_yi": 17.85
+          "net_flow_yi": 17.85,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
@@ -4062,7 +6081,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 108.56,
           "shares_yi": 631.58,
           "share_delta_yi": 44.25,
-          "net_flow_yi": 62.44
+          "net_flow_yi": 62.44,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
@@ -4070,7 +6091,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 48.79,
           "shares_yi": 631.91,
           "share_delta_yi": 0.33,
-          "net_flow_yi": 0.47
+          "net_flow_yi": 0.47,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
@@ -4078,7 +6101,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 59.01,
           "shares_yi": 651.05,
           "share_delta_yi": 19.14,
-          "net_flow_yi": 26.43
+          "net_flow_yi": 26.43,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
@@ -4086,7 +6111,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 61.87,
           "shares_yi": 678.41,
           "share_delta_yi": 27.36,
-          "net_flow_yi": 37.32
+          "net_flow_yi": 37.32,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
@@ -4094,7 +6121,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 60.61,
           "shares_yi": 698.18,
           "share_delta_yi": 19.77,
-          "net_flow_yi": 27.16
+          "net_flow_yi": 27.16,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
@@ -4102,7 +6131,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 69.63,
           "shares_yi": 723.35,
           "share_delta_yi": 25.17,
-          "net_flow_yi": 34.53
+          "net_flow_yi": 34.53,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
@@ -4110,7 +6141,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 65.15,
           "shares_yi": 747.56,
           "share_delta_yi": 24.21,
-          "net_flow_yi": 33.22
+          "net_flow_yi": 33.22,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
@@ -4118,7 +6151,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 46.04,
           "shares_yi": 758.84,
           "share_delta_yi": 11.28,
-          "net_flow_yi": 15.46
+          "net_flow_yi": 15.46,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
@@ -4126,7 +6161,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 23.79,
           "shares_yi": 764.45,
           "share_delta_yi": 5.61,
-          "net_flow_yi": 7.64
+          "net_flow_yi": 7.64,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
@@ -4134,7 +6171,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 62.24,
           "shares_yi": 784.19,
           "share_delta_yi": 19.74,
-          "net_flow_yi": 25.8
+          "net_flow_yi": 25.8,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
@@ -4142,7 +6181,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 39.6,
           "shares_yi": 792.11,
           "share_delta_yi": 7.92,
-          "net_flow_yi": 10.07
+          "net_flow_yi": 10.07,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
@@ -4150,7 +6191,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 108.64,
           "shares_yi": 850.22,
           "share_delta_yi": 58.11,
-          "net_flow_yi": 75.02
+          "net_flow_yi": 75.02,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
@@ -4158,7 +6201,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 40.08,
           "shares_yi": 851.87,
           "share_delta_yi": 1.65,
-          "net_flow_yi": 2.09
+          "net_flow_yi": 2.09,
+          "late_30m_ratio_pct": 16.17,
+          "late_30m_amount_yi": 6.46
         },
         {
           "date": "2026-12-28",
@@ -4166,7 +6211,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 24.44,
           "shares_yi": 856.64,
           "share_delta_yi": 4.77,
-          "net_flow_yi": 5.9
+          "net_flow_yi": 5.9,
+          "late_30m_ratio_pct": 10.97,
+          "late_30m_amount_yi": 2.68
         },
         {
           "date": "2026-12-29",
@@ -4174,7 +6221,9 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 26.65,
           "shares_yi": 851.6,
           "share_delta_yi": -5.04,
-          "net_flow_yi": -6.27
+          "net_flow_yi": -6.27,
+          "late_30m_ratio_pct": 10.95,
+          "late_30m_amount_yi": 2.92
         },
         {
           "date": "2026-12-30",
@@ -4182,7 +6231,19 @@ window.__ETF_DASHBOARD_DATA__ = {
           "amount_yi": 24.41,
           "shares_yi": 851.09,
           "share_delta_yi": -0.51,
-          "net_flow_yi": -0.64
+          "net_flow_yi": -0.64,
+          "late_30m_ratio_pct": 7.67,
+          "late_30m_amount_yi": 1.87
+        },
+        {
+          "date": "2026-12-31",
+          "close": 1.256,
+          "amount_yi": 13.14,
+          "shares_yi": 851.09,
+          "share_delta_yi": 0.0,
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     },
@@ -4197,209 +6258,308 @@ window.__ETF_DASHBOARD_DATA__ = {
         "稳市资金潜在扩展池"
       ],
       "note": "新一代核心宽基龙头，作为国家队配置扩展方向观察哨",
-      "trade_date": "2026-12-30",
-      "share_data_date": "2026-12-29",
+      "trade_date": "2026-12-31",
+      "is_intraday": true,
+      "intraday_last_hhmm": "1100",
+      "share_data_date": "2026-12-30",
       "has_today_official_shares": false,
-      "price": 1.016,
-      "prev_close": 1.006,
-      "change_1d_pct": 0.99,
-      "amount_1d_yi": 62.03,
-      "volume_wan_lots": 6130.84,
-      "turnover_pct": 24.14,
-      "avg_amount_5d_yi": 54.84,
-      "avg_amount_20d_yi": 54.43,
-      "vol_ratio_20d": 1.14,
-      "vol_ratio_5d": 1.13,
+      "price": 1.023,
+      "prev_close": 1.016,
+      "change_1d_pct": 0.69,
+      "amount_1d_yi": 33.46,
+      "volume_wan_lots": 3283.62,
+      "turnover_pct": 12.64,
+      "avg_amount_5d_yi": 51.26,
+      "avg_amount_20d_yi": 54.68,
+      "vol_ratio_20d": 1.63,
+      "vol_ratio_5d": 1.63,
       "intraday_dip_pct": -0.3,
-      "intraday_rebound_ratio": 0.81,
-      "change_5d_pct": 0.3,
-      "amount_5d_total_yi": 274.18,
-      "amount_5d_vs_20d_pct": 0.7,
+      "intraday_rebound_ratio": 0.83,
+      "late_session_date": "2026-12-30",
+      "late_30m_amount_yi": 6.14,
+      "late_15m_amount_yi": 3.3,
+      "late_30m_ratio_pct": 9.89,
+      "late_15m_ratio_pct": 5.33,
+      "late_30m_intensity": 0.79,
+      "late_30m_return_pct": -0.2,
+      "avg_late_30m_ratio_5d_pct": 7.17,
+      "sum_late_30m_5d_yi": 16.22,
+      "late_history_5d": [
+        {
+          "date": "2026-12-25",
+          "full_amount_yi": 53.3,
+          "late_30m_amount_yi": 2.71,
+          "late_15m_amount_yi": 0.89,
+          "late_30m_ratio_pct": 5.08,
+          "late_15m_ratio_pct": 1.67,
+          "late_30m_intensity": 0.41,
+          "late_30m_return_pct": -0.1
+        },
+        {
+          "date": "2026-12-28",
+          "full_amount_yi": 54.04,
+          "late_30m_amount_yi": 3.46,
+          "late_15m_amount_yi": 0.65,
+          "late_30m_ratio_pct": 6.4,
+          "late_15m_ratio_pct": 1.21,
+          "late_30m_intensity": 0.51,
+          "late_30m_return_pct": -0.1
+        },
+        {
+          "date": "2026-12-29",
+          "full_amount_yi": 53.46,
+          "late_30m_amount_yi": 3.91,
+          "late_15m_amount_yi": 0.81,
+          "late_30m_ratio_pct": 7.32,
+          "late_15m_ratio_pct": 1.51,
+          "late_30m_intensity": 0.59,
+          "late_30m_return_pct": -0.2
+        },
+        {
+          "date": "2026-12-30",
+          "full_amount_yi": 62.03,
+          "late_30m_amount_yi": 6.14,
+          "late_15m_amount_yi": 3.3,
+          "late_30m_ratio_pct": 9.89,
+          "late_15m_ratio_pct": 5.33,
+          "late_30m_intensity": 0.79,
+          "late_30m_return_pct": -0.2
+        }
+      ],
+      "change_5d_pct": 0.99,
+      "amount_5d_total_yi": 256.3,
+      "amount_5d_vs_20d_pct": -6.3,
       "latest_shares_yi": 259.7,
-      "total_aum_yi": 263.86,
-      "share_change_1d_yi": 0.0,
-      "share_change_1d_pct": 0.0,
-      "net_flow_1d_yi": 0.0,
-      "share_change_5d_yi": 0.0,
-      "share_change_5d_pct": 0.0,
-      "net_flow_5d_yi": 0.0,
-      "share_change_20d_yi": 0.0,
-      "net_flow_20d_yi": 0.0,
-      "consecutive_flow_days": 0,
+      "total_aum_yi": 265.67,
+      "share_change_1d_yi": 5.7,
+      "share_change_1d_pct": 2.24,
+      "net_flow_1d_yi": 5.79,
+      "share_change_5d_yi": 5.7,
+      "share_change_5d_pct": 2.24,
+      "net_flow_5d_yi": 5.79,
+      "share_change_20d_yi": 5.7,
+      "net_flow_20d_yi": 5.79,
+      "consecutive_flow_days": 1,
       "baseline_nt_ratio_pct": 25.0,
       "disclosed_inst_ratio_pct": 72.9,
       "disclosed_inst_date": "2026-06-30",
       "nt_est_ratio_pct": 25.0,
-      "nt_est_shares_yi": 64.93,
-      "nt_est_value_yi": 65.96,
+      "nt_est_shares_yi": 64.92,
+      "nt_est_value_yi": 66.42,
       "nt_est_value_range_yi": [
-        58.0,
-        73.9
+        58.4,
+        74.4
       ],
-      "nt_est_flow_1d_yi": 0.0,
-      "nt_est_flow_5d_yi": 0.0,
-      "nt_activity_score": 9,
-      "nt_action_tag": "底仓锁仓观望",
+      "nt_est_flow_1d_yi": 2.31,
+      "nt_est_flow_5d_yi": 1.04,
+      "linked_futures": "IF",
+      "futures_citic_ns_chg_1d": -147,
+      "futures_citic_ns_chg_5d": -1564,
+      "arb_offset_ratio_pct": 0.0,
+      "nt_purity_pct": 100.0,
+      "nt_purity_tag": "高纯度单边多头",
+      "nt_activity_score": 46,
+      "nt_action_tag": "稳步净流入",
       "chart_20d": [
-        {
-          "date": "2026-12-03",
-          "close": 1.048,
-          "amount_yi": 46.37,
-          "shares_yi": 259.7,
-          "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
-        },
         {
           "date": "2026-12-04",
           "close": 1.03,
           "amount_yi": 51.9,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-07",
           "close": 1.025,
           "amount_yi": 56.01,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-08",
           "close": 1.038,
           "amount_yi": 50.29,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-09",
           "close": 1.032,
           "amount_yi": 53.72,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-10",
           "close": 1.039,
           "amount_yi": 52.63,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-11",
           "close": 1.03,
           "amount_yi": 55.44,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-14",
           "close": 1.034,
           "amount_yi": 48.87,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-15",
           "close": 1.033,
           "amount_yi": 54.66,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-16",
           "close": 1.035,
           "amount_yi": 54.72,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-17",
           "close": 1.034,
           "amount_yi": 53.12,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-18",
           "close": 1.032,
           "amount_yi": 58.1,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-21",
           "close": 1.034,
           "amount_yi": 60.72,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-22",
           "close": 1.023,
           "amount_yi": 61.01,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-23",
           "close": 1.013,
           "amount_yi": 61.98,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-24",
           "close": 1.013,
           "amount_yi": 51.26,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         },
         {
           "date": "2026-12-25",
           "close": 1.007,
           "amount_yi": 53.36,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": 5.08,
+          "late_30m_amount_yi": 2.71
         },
         {
           "date": "2026-12-28",
           "close": 1.004,
           "amount_yi": 54.08,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": 6.4,
+          "late_30m_amount_yi": 3.46
         },
         {
           "date": "2026-12-29",
           "close": 1.006,
           "amount_yi": 53.45,
-          "shares_yi": 259.7,
+          "shares_yi": 254.0,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": 7.32,
+          "late_30m_amount_yi": 3.91
         },
         {
           "date": "2026-12-30",
           "close": 1.016,
-          "amount_yi": 62.03,
+          "amount_yi": 61.95,
+          "shares_yi": 259.7,
+          "share_delta_yi": 5.7,
+          "net_flow_yi": 5.79,
+          "late_30m_ratio_pct": 9.89,
+          "late_30m_amount_yi": 6.14
+        },
+        {
+          "date": "2026-12-31",
+          "close": 1.023,
+          "amount_yi": 33.46,
           "shares_yi": 259.7,
           "share_delta_yi": 0.0,
-          "net_flow_yi": 0.0
+          "net_flow_yi": 0.0,
+          "late_30m_ratio_pct": null,
+          "late_30m_amount_yi": null
         }
       ]
     }

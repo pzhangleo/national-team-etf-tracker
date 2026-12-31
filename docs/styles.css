@@ -170,8 +170,8 @@ body {
 /* KPI Strip */
 .kpi-strip {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
   margin-bottom: 22px;
 }
 
@@ -179,12 +179,12 @@ body {
   background: var(--bg-surface);
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-md);
-  padding: 16px 18px;
+  padding: 15px 16px;
   box-shadow: var(--shadow-sm);
 }
 
 .kpi-label {
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 500;
   color: var(--ink-secondary);
   margin-bottom: 6px;
@@ -193,7 +193,7 @@ body {
 .kpi-value {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
-  font-size: 23px;
+  font-size: 21px;
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.2;
@@ -201,8 +201,68 @@ body {
 
 .kpi-sub {
   margin-top: 7px;
-  font-size: 11.5px;
+  font-size: 11px;
   color: var(--ink-muted);
+}
+
+/* CFFEX Futures Panel */
+.futures-section {
+  margin-bottom: 22px;
+}
+
+.futures-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.fut-card {
+  background: var(--bg-hover);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  padding: 13px 15px;
+  cursor: pointer;
+  transition: background-color 0.14s ease;
+}
+
+.fut-card:hover {
+  background: var(--bg-subtle);
+}
+
+.fut-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+
+.fut-title {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.fut-track {
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.fut-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 10px;
+  font-size: 12px;
+}
+
+.fut-contracts {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border-strong);
+  font-size: 11.5px;
+  display: none;
+}
+
+.fut-card.expanded .fut-contracts {
+  display: block;
 }
 
 /* Two-column Analytics Section */
@@ -672,8 +732,11 @@ table.etf-table {
 }
 
 /* Responsive */
-@media (max-width: 1100px) {
+@media (max-width: 1220px) {
   .kpi-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .futures-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .analytics-grid {
@@ -685,7 +748,8 @@ table.etf-table {
   .container {
     padding: 16px 14px 40px;
   }
-  .kpi-strip {
+  .kpi-strip,
+  .futures-grid {
     grid-template-columns: 1fr;
   }
   .alert-list {

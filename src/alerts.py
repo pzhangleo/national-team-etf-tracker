@@ -290,6 +290,125 @@ def evaluate_alerts(
                 }
             )
 
+        # (E) Factor 1: Late-Session 30-Minute (14:30-15:00) Raid / Pulse Signal
+        late_cfg = rules.get("late_session_surge", {})
+        l30_ratio = float(r.get("late_30m_ratio_pct") or 0.0)
+        l15_ratio = float(r.get("late_15m_ratio_pct") or 0.0)
+        l30_amt = float(r.get("late_30m_amount_yi") or 0.0)
+        l30_ret = float(r.get("late_30m_return_pct") or 0.0)
+        min_l_amt = float(late_cfg.get("min_late_30m_amount_yi", 3.0))
+
+        if l30_amt >= min_l_amt and l30_ratio >= float(late_cfg.get("critical_30m_ratio_pct", 32.0)):
+            act_lbl = "尾盘突击扫货" if l30_ret >= -0.08 else "尾盘剧烈放量"
+            alerts.append(
+                {
+                    "id": f"{trade_date}-{code}-LATE30-CRIT",
+                    "level": "CRITICAL",
+                    "category": act_lbl,
+                    "code": code,
+                    "name": name,
+                    "title": f"{name}({code}) 尾盘30分钟成交占比达 {l30_ratio:.1f}%（{l30_amt:.2f}亿元 / 强度 {r.get('late_30m_intensity', 0):.2f}x）",
+                    "detail": (
+                        f"样本日 {r.get('late_session_date', trade_date)}：14:30-15:00 成交 {l30_amt:.2f} 亿元，"
+                        f"最后15分钟占比 {l15_ratio:.1f}%，尾盘涨跌 {l30_ret:+.2f}%，近5日尾盘均值 {r.get('avg_late_30m_ratio_5d_pct', 0):.1f}%。"
+                    ),
+                    "metrics": {"late_30m_ratio_pct": l30_ratio, "late_30m_amount_yi": l30_amt},
+                }
+            )
+        elif l30_amt >= min_l_amt and (
+            l30_ratio >= float(late_cfg.get("warning_30m_ratio_pct", 24.0))
+            or l15_ratio >= float(late_cfg.get("warning_15m_ratio_pct", 16.0))
+        ):
+            alerts.append(
+                {
+                    "id": f"{trade_date}-{code}-LATE30-WARN",
+                    "level": "WARNING",
+                    "category": "尾盘脉冲异动",
+                    "code": code,
+                    "name": name,
+                    "title": f"{name}({code}) 尾盘30分钟放量占比 {l30_ratio:.1f}%（最后15分钟 {l15_ratio:.1f}%）",
+                    "detail": (
+                        f"样本日 {r.get('late_session_date', trade_date)} 尾盘30分钟成交 {l30_amt:.2f} 亿元"
+                        f"（常态均匀基准 12.5%），尾盘价格变动 {l30_ret:+.2f}%。"
+                    ),
+                    "metrics": {"late_30m_ratio_pct": l30_ratio, "late_15m_ratio_pct": l15_ratio},
+                }
+            )
+
+    # 3. Factor 2: CFFEX Index Futures Hedging & Purity Resonance Signals
+    fut_cfg = rules.get("futures_hedging", {})
+    fut_summary = summary.get("futures") or {}
+    fut_products = fut_summary.get("products") or {}
+    tot_ns_chg_1d = int(fut_summary.get("total_citic_net_short_chg_1d") or 0)
+    shift_thresh = int(fut_cfg.get("total_net_short_shift_lots", 1400))
+
+    if tot_ns_chg_1d <= -shift_thresh and (pool_flow_1d > 0 or pool_flow_5d > 30.0):
+        alerts.append(
+            {
+                "id": f"{trade_date}-FUT-BULL-RESONANCE",
+                "level": "WARNING",
+                "category": "期现多头共振",
+                "code": "POOL",
+                "name": "中金所四大期指 × 核心宽基池",
+                "title": f"中信期指四品种净空单单日大减 {tot_ns_chg_1d:+d} 手，宽基申购呈高纯度单边多头特征",
+                "detail": (
+                    f"期指结算日 {fut_summary.get('trade_date', '')}：IH/IF/IC/IM 中信席位净空单合计 {fut_summary.get('total_citic_net_short', 0):,} 手"
+                    f"（单日 {tot_ns_chg_1d:+d} 手，折合空头对冲盘减少约 {abs(fut_summary.get('total_est_hedge_1d_yi', 0)):.1f} 亿元），排除大规模期现套利水分。"
+                ),
+                "metrics": {"total_citic_net_short_chg_1d": tot_ns_chg_1d},
+            }
+        )
+    elif tot_ns_chg_1d >= shift_thresh and pool_flow_1d >= 20.0:
+        alerts.append(
+            {
+                "id": f"{trade_date}-FUT-ARB-WARN",
+                "level": "WARNING",
+                "category": "期现套利水分提示",
+                "code": "POOL",
+                "name": "中金所四大期指 × 核心宽基池",
+                "title": f"中信期指四品种净空单同步激增 {tot_ns_chg_1d:+d} 手，部分 ETF 净申购含套保/套利对冲盘",
+                "detail": (
+                    f"单日新增净空单折合约 {fut_summary.get('total_est_hedge_1d_yi', 0):+.1f} 亿元对冲市值，"
+                    f"模型已自动按赛道折减国家队纯多头归因系数。"
+                ),
+                "metrics": {"total_citic_net_short_chg_1d": tot_ns_chg_1d},
+            }
+        )
+
+    prod_spike = int(fut_cfg.get("product_net_short_spike_lots", 800))
+    prod_drop = int(fut_cfg.get("product_net_short_drop_lots", -800))
+    for p_code, p_data in fut_products.items():
+        ns_1d = int(p_data.get("citic_net_short_chg_1d") or 0)
+        if ns_1d <= prod_drop:
+            alerts.append(
+                {
+                    "id": f"{trade_date}-FUT-{p_code}-DROP",
+                    "level": "INFO",
+                    "category": "期指空单回补",
+                    "code": p_code,
+                    "name": p_data["name"],
+                    "title": f"{p_data['name']}({p_code}) 中信席位净空单大幅回落 {ns_1d:+d} 手（现净空 {p_data['citic_net_short']:,} 手）",
+                    "detail": (
+                        f"对应赛道（{'/'.join(p_data['index_groups'])}）空头套保压力减轻"
+                        f"（单日折合 {p_data['est_hedge_notional_1d_yi']:+.1f} 亿元，近5日累计 {p_data['citic_net_short_chg_5d']:+d} 手）。"
+                    ),
+                    "metrics": {"citic_net_short_chg_1d": ns_1d},
+                }
+            )
+        elif ns_1d >= prod_spike:
+            alerts.append(
+                {
+                    "id": f"{trade_date}-FUT-{p_code}-SPIKE",
+                    "level": "WARNING",
+                    "category": "期指套保加空",
+                    "code": p_code,
+                    "name": p_data["name"],
+                    "title": f"{p_data['name']}({p_code}) 中信席位净空单增加 {ns_1d:+d} 手（折合对冲 {p_data['est_hedge_notional_1d_yi']:+.1f} 亿元）",
+                    "detail": f"注意甄别 {'/'.join(p_data['index_groups'])} ETF 申购中的期现套利对冲盘占比。",
+                    "metrics": {"citic_net_short_chg_1d": ns_1d},
+                }
+            )
+
     alerts.sort(key=lambda a: (LEVEL_RANK.get(a["level"], 0), abs(next(iter(a["metrics"].values()), 0))), reverse=True)
     return alerts
 
@@ -309,12 +428,14 @@ def format_alert_markdown(summary: dict[str, Any], alerts: list[dict[str, Any]])
     td = summary.get("trade_date", "")
     crit_cnt = sum(1 for a in alerts if a["level"] == "CRITICAL")
     warn_cnt = sum(1 for a in alerts if a["level"] == "WARNING")
+    fut = summary.get("futures") or {}
     lines = [
         f"## 国家队 ETF 异动预警日报 ({td})",
         "",
         f"- **监控标的规模**：{summary['total_aum_yi']:,.1f} 亿元（预计国家队持仓 **{summary['nt_total_value_yi']:,.1f} 亿元**，占比约 {summary['nt_pool_share_pct']:.1f}%）",
-        f"- **当日全池成交**：{summary['total_amount_1d_yi']:,.1f} 亿元（20日量比 **{summary['pool_vol_ratio_20d']:.2f}x**）",
-        f"- **全池估算净申赎**：单日 **{summary['total_flow_1d_yi']:+.1f} 亿元** ｜ 近5日 **{summary['total_flow_5d_yi']:+.1f} 亿元** ｜ 近20日 **{summary['total_flow_20d_yi']:+.1f} 亿元**",
+        f"- **全池成交与尾盘因子**：当日成交 {summary['total_amount_1d_yi']:,.1f} 亿元（20日量比 **{summary['pool_vol_ratio_20d']:.2f}x**）｜ 最新完整日尾盘30分钟成交 **{summary.get('total_late_30m_yi', 0):,.1f} 亿元（占比 {summary.get('pool_late_30m_ratio_pct', 0):.1f}%）**",
+        f"- **全池估算净申赎**：单日 **{summary['total_flow_1d_yi']:+.1f} 亿元** ｜ 近5日 **{summary['total_flow_5d_yi']:+.1f} 亿元**（剔除套利后国家队5日预计 **{summary['nt_total_flow_5d_yi']:+.1f} 亿元**）",
+        f"- **中金所期指辅助因子**：IH/IF/IC/IM 中信席位净空单合计 **{fut.get('total_citic_net_short', 0):,} 手**（单日 **{fut.get('total_citic_net_short_chg_1d', 0):+d} 手** ｜ 近5日 **{fut.get('total_citic_net_short_chg_5d', 0):+d} 手**）",
         f"- **触发预警统计**：一级预警（CRITICAL）**{crit_cnt}** 条 ｜ 二级预警（WARNING）**{warn_cnt}** 条",
         "",
         "### 核心异动信号明细",
@@ -325,7 +446,7 @@ def format_alert_markdown(summary: dict[str, Any], alerts: list[dict[str, Any]])
         lines.append(f"- **{badge} [{a['category']}] {a['title']}**")
         lines.append(f"  - {a['detail']}")
     lines.append("")
-    lines.append("> 注：份额变动来自沪深交易所官方每日披露，国家队持仓与归因为基于定期报告披露基准的高频量化估算，不构成投资建议。")
+    lines.append("> 注：份额取自沪深交易所官方披露，期指持仓取自中金所官方前20会员排名，国家队持仓与申购纯度为量化高频估算，不构成投资建议。")
     return "\n".join(lines)
 
 
