@@ -1,5 +1,5 @@
 window.__ETF_DASHBOARD_DATA__ = {
-  "updated_at": "2027-01-01 04:55:10",
+  "updated_at": "2027-01-01 15:38:45",
   "meta": {
     "version": "2026.12",
     "baseline_report_period": "2025年报 / 2026中报校准",
